@@ -5,13 +5,25 @@ on:
 permissions: { contents: write }
 concurrency: { group: qushu, cancel-in-progress: true }
 jobs:
-  sources:
+  get:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 240
+    strategy: { fail-fast: false, matrix: { i: [0, 1] } }
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q duckdb numpy --break-system-packages; mkdir -p out; python3 tools/qushu/sources.py 2>&1 | tee out/log.txt
+      - run: pip install -q duckdb numpy pyarrow --break-system-packages; mkdir -p out; LIMIT=1 python3 -u tools/qushu/p1.py ${{ matrix.i }} 2 2>&1 | tee out/log${{ matrix.i }}.txt
       - if: always()
-        run: |
+        uses: actions/upload-artifact@v4
+        with: { name: "p1-${{ matrix.i }}", path: out, retention-days: 3, compression-level: 1 }
+  save:
+    needs: get
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'p1-*', path: out, merge-multiple: true }
+      - run: |
+          ls -la out | head -50; du -sh out
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan raw-sources; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw-sources
+          git checkout --orphan raw-p1; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw-p1
