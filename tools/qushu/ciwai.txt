@@ -1,0 +1,25 @@
+勉强显著|marginally significant;marginal significance;borderline significant;borderline significance
+接近显著|approached significance;approaching significance;approached statistical significance;close to significance;nearly significant;almost significant
+显著的趋势|trend toward significance;trend towards significance;trend to significance;trend toward statistical significance
+未达显著|failed to reach significance;did not reach significance;did not reach statistical significance;not statistically significant;no significant difference;no statistically significant
+高度显著|highly significant;extremely significant;very significant
+统计上显著|statistically significant
+显著|significant;significantly
+新颖|novel
+稳健|robust;robustness;robustly
+Stata|stata
+MATLAB|matlab
+Excel|microsoft excel;excel
+Minitab|minitab
+GraphPad|graphpad;graphpad prism
+JMP|jmp
+Python|python
+Julia|julia language;julia package
+证明|proof;prove;proves;proved;proven
+可能|may;might;could
+首次|first time
+相关不是因果|correlation does not imply causation;correlation is not causation;correlation does not equal causation;correlation not causation
+提高功效|underpowered;low statistical power;lack of statistical power;low power
+样本量小|small sample size;small sample;limited sample size;small number of patients
+有待进一步研究|further research is needed;further studies are needed;more research is needed;further research;future research;further studies;further investigation
+统计学|statistical;statistics;statistically

@@ -1,0 +1,23 @@
+韦伯–费希纳定律|Weber–Fechner law|1860|韦伯、费希纳|理|weber fechner;weber law;psychophysic*;just noticeable difference|||手里一百克，添两克才觉得出；手里一公斤，要添二十克。感觉第一次有了刻度。
+因子分析|Factor analysis|1904|斯皮尔曼|法|factor analy*|相关||法语好的孩子，数学多半也好。他说背后有个看不见的东西，叫 g。
+信度|Reliability|1910|斯皮尔曼、布朗|念|spearman brown;test retest;reliability coefficient;interrater reliability;inter rater|相关,因子分析||同一个人考两次，分数一样吗？不一样，就先别谈考的是什么。
+智力测验|Intelligence test|1905|比内、西蒙|数|intelligence quotient;intelligence test;iq score;binet|||法国教育部要找出跟不上班的孩子，好帮他们。比内反复说，它量的不是一个固定的东西。后来的人没听。
+比较判断律|Law of comparative judgment|1927|瑟斯顿|型|bradley terry;thurston*;paired comparison;comparative judgment|正态曲线||“偷窃有多坏”打不出分，“偷窃和造谣哪个更坏”答得出来。比得够多，自己就排成一把尺。
+李克特量表|Likert scale|1932|李克特|法|likert|||非常同意、同意、不好说、不同意、非常不同意。你这辈子填得最多的统计学发明。
+多因素分析与旋转|Factor rotation|1931|瑟斯顿、凯泽|法|varimax;factor rotation;multiple factor analysis;oblique rotation;simple structure|因子分析|因子分析|瑟斯顿说不是一个 g，是七种能力。把坐标轴转一转，两种说法都对得上数据。转到哪里算完？没有答案。
+四种尺度|Levels of measurement|1946|史蒂文斯|念|ordinal scale;level of measurement;levels of measurement;scale of measurement;ordinal data|||门牌号不能相加，名次不能取平均。听着有理，可是天天有人这么干，也没出什么大事。
+潜类别分析|Latent class analysis|1950|拉扎斯菲尔德|型|latent class;latent profile|混合分布,因子分析||问卷后面藏着几种人？他们自己也不知道自己是哪一种。
+克龙巴赫 α|Cronbach's alpha|1951|克龙巴赫|法|cronbach alpha;coefficient alpha;internal consistency|信度||一份问卷里的题是不是在问同一件事？几十万篇论文报过它。本人晚年说，它不怎么适合当信度用。
+构念效度|Construct validity|1955|克龙巴赫、米尔|念|construct validity;convergent validity;discriminant validity|信度||你说你量的是焦虑，凭什么？没有原物可比，只能看它跟别的东西的关系对不对。
+科恩 κ|Cohen's kappa|1960|科恩|法|cohen kappa;kappa coefficient;weighted kappa;kappa statistic;interrater agreement;inter rater agreement|信度||两位医生看片子，八成说法一样。可是瞎猜也能碰上六成，要先扣掉。
+拉希模型|Rasch model|1960|拉希|型|rasch|逻辑斯谛回归||人有本事，题有难度，两样摆在同一把尺子上。谁考都一样难，才算好题。
+概化理论|Generalizability theory|1963|克龙巴赫等|理|generalizability theory|信度,方差分析||分数晃动，多少怪题目，多少怪阅卷老师，多少怪那天肚子疼？
+项目反应理论|Item response theory|1968|洛德、伯恩鲍姆|型|item response|拉希模型||每道题有一条曲线：本事多大的人，有几成机会答对。托福、GRE 都靠它算分。
+结构方程模型|Structural equation model|1970|约雷斯科格|型|structural equation|因子分析,路径分析||看不见的焦虑影响看不见的成绩，各用几道题去够它们。画一张满是圈和箭头的图。
+验证性因子分析|Confirmatory factor analysis|1969|约雷斯科格|法|confirmatory factor|因子分析||不再由着数据自己冒出因子。先说好哪几题归哪一个，再看对不对得上。
+自适应测验|Adaptive testing|1971|洛德、韦斯|法|adaptive test*;computerized adaptive|项目反应理论||答对了给难的，答错了给容易的。二十题抵得上六十题。
+测验等值|Test equating|1971|安戈夫|法|test equating;equating;test score linking|项目反应理论||今年的卷子难，去年的卷子容易，考 600 分的人，本事一样吗？
+埃洛等级分|Elo rating|1960|埃洛|型|elo rating|比较判断律||赢了强的多加分，赢了弱的少加分。从国际象棋到交友软件，再到给 AI 模型排名。
+弗林效应|Flynn effect|1984|弗林|数|flynn effect|智力测验||一代人比一代人聪明？照今天的标准，曾祖父那辈平均只有七十来分。变的多半不是脑子，是学会了抽象地想事。
+认知诊断模型|Cognitive diagnosis model|2001|容克、谢茨马|型|cognitive diagnos*;dina model;diagnostic classification|潜类别分析,项目反应理论||别只给一个 72 分。告诉他：分数会通分，不会约分。
+增值评价|Value-added model|1994|桑德斯|型|value added model*;value added estimat*;teacher value added|混合效应模型||好老师不是班上分数高，是分数长得多。美国有的州拿它定去留，统计学会出来劝过。

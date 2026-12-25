@@ -1,0 +1,27 @@
+时间线图|Chart of Biography|1765|普里斯特利|图|priestley chart|||把两千个名人画成两千条横线，谁和谁同时活着，一眼就看见。
+折线图与条形图|Line and bar charts|1786|普莱费尔|图|line chart;bar chart;bar graph;line graph|时间线图||普莱费尔把进出口的数字画成线，自己说：看图五分钟，胜过背一整天的表。那时的读书人觉得这不够庄重。
+饼图|Pie chart|1801|普莱费尔|图|pie chart|折线图与条形图||同一个人的发明。后来的统计学家大多劝你别用：人眼分不清角度。
+分级统计地图|Choropleth map|1826|迪潘|图|choropleth;thematic map|||法国各省识字的人多少，涂成深浅。一条线把“开明的法国”和“蒙昧的法国”分开了。
+散点图|Scatterplot|1833|赫歇尔|图|scatter plot;scatterplot;scatter diagram|折线图与条形图||为了算双星的轨道，赫歇尔把点撒在方格纸上，再顺着它们画一条曲线。科学论文里最常用的图。
+霍乱地图|Snow's cholera map|1854|斯诺|图|broad street pump;john snow|分级统计地图||伦敦苏豪区，死的人一条一条画在门口，围着宽街那口水泵。他卸掉了泵的把手，那时疫情其实已经在退。
+玫瑰图|Rose diagram|1858|南丁格尔|图|polar area diagram;rose diagram;coxcomb;nightingale rose|饼图||克里米亚的英军，死于肮脏的远比死于刀枪的多。她把它画成一朵花，寄给能管事的人。
+米纳尔的东征图|Minard's map|1869|米纳尔|图|minard map;minard chart;joseph minard;minard graphic|折线图与条形图||四十二万人出发，一万人回来。一条带子越走越细，旁边一行是气温。有人说这是史上最好的一张图。
+列线图|Nomogram|1884|多卡涅|图|nomogram;nomograph|||拿尺子连两个点，第三根轴上就是答案。计算器出来以后本该死掉，现在医生靠它算复发风险。
+标准差|Standard deviation|1893|皮尔逊|念|standard deviation|正态曲线||散得有多开，给一个数。皮尔逊在讲课时取的名字。
+直方图|Histogram|1891|皮尔逊|图|histogram|折线图与条形图||把数分箱，看堆成什么形状。箱子的宽窄换一换，山峰会冒出来又没掉。
+中位数与百分位|Median and percentiles|1881|高尔顿|念|median;percentile;quantile|||全村人排成一队，中间那个是中位数。高尔顿不必量每个人，只要会排队。
+杜波依斯的数据画像|Du Bois data portraits|1900|杜波依斯|图|data portrait;du bois data|折线图与条形图||巴黎博览会上六十来张手绘的图，讲黑奴的后代四十年里挣下了什么。红的、黑的、金的、绿的，像现代画。
+概率纸|Probability paper|1914|黑曾|图|probability plot;probability paper;q q plot;qq plot;quantile quantile|正态曲线,中位数与百分位||把纵轴拉成钟形曲线的比例，正态的数据画上去就是一条直线。本图的经纬线，用的就是这种纸。
+图像统计|Isotype|1925|纽拉特、阿恩茨|图|vienna method of pictorial;pictorial statistics;pictogram|折线图与条形图||维也纳的工人不识字也看得懂：一个小人代表一万个人，多就多画几个，不把小人画大。
+茎叶图|Stem-and-leaf plot|1972|图基|图|stem and leaf|直方图||不用计算器，拿铅笔就能画的直方图，每个数还都留在上面。
+安斯科姆四重奏|Anscombe's quartet|1973|安斯科姆|数|anscombe quartet;anscombe|散点图||四组数，平均、方差、相关、回归线全都一样，画出来四个样子。先看图，再算数。
+切尔诺夫脸|Chernoff faces|1973|切尔诺夫|图|chernoff face|||把十几个变量画成一张脸，嘴角是利润，眉毛是负债。人认脸最在行。好看，但没人真用。
+箱线图|Box plot|1977|图基|图|box plot;boxplot;box and whisker|中位数与百分位||五个数画成一只盒子两根须，几十组数据并排一站就能比。
+探索性数据分析|Exploratory data analysis|1977|图基|念|exploratory data analysis|箱线图,茎叶图|内曼–皮尔逊引理|图基说，别急着审案子，先像侦探一样到现场看看。数据会说出你没想到要问的事。
+数据墨水比|Data-ink ratio|1983|塔夫特|念|data ink;chartjunk|折线图与条形图||图上每一滴墨都该在说数据，别的都可以擦掉。
+图形感知|Graphical perception|1984|克利夫兰、麦吉尔|念|graphical perception|饼图||拿人做实验：比位置最准，比长度次之，比角度、面积、颜色越来越不准。饼图输在这里。
+平行坐标|Parallel coordinates|1985|因塞尔伯格|图|parallel coordinate|||二十个变量画不成二十维空间，就把轴一根根竖起来，每个样本是一条折线。
+树图|Treemap|1991|施奈德曼|图|treemap|饼图||硬盘满了，谁占的地方？他把文件夹画成大大小小的方块。
+热图|Heat map|1998|艾森|图|heat map;heatmap|系统聚类||几千个基因乘几十个病人，红绿一片，再把相似的排到一起。基因组时代的标准像。
+图形语法|Grammar of graphics|1999|威尔金森、威克姆|具|grammar of graphics;ggplot2;ggplot|散点图,R 语言||图不该一种一种地背。数据、坐标、形状、分面，像造句一样拼出来。ggplot2 照着它写成。
+恐龙十二图|Datasaurus Dozen|2017|开罗、马特伊卡|数|datasaurus|安斯科姆四重奏||平均数、标准差、相关系数到小数点后两位都一样，画出来有一张是恐龙。

@@ -1,0 +1,20 @@
+控制图|Control chart|1924|休哈特|图|control chart;statistical process control;shewhart|正态曲线||一张便条，一页纸，画了三条线。点落在线里是天生的晃动，别去管它；落到线外，才去找毛病。
+抽样检验|Acceptance sampling|1929|道奇、罗米格|法|acceptance sampling;sampling plan|二项的道理||一箱灯泡，总不能一个个点到坏。抽几个，坏了几个就整箱退回？
+二项的道理|Binomial distribution|1713|雅各布·伯努利|型|binomial distribution;binomial proportion;binomial|期望||同样的事做许多次，每次只有成和不成。最简单的随机，后面一大半的检验都站在它上头。
+战时质量标准|Wartime quality control|1941|美国标准协会|具|statistical quality control|控制图,抽样检验||三万多名工程师和工头上了八天的课，学画控制图。教材战时管控，战后送到了日本。
+德国坦克问题|German tank problem|1943|盟军经济战情处|法|german tank|最大似然法||抄下缴获坦克上的编号，猜一个月造了多少辆。情报员说一千四，统计员说二百四十六，战后翻德国人的账本：二百四十五。
+戴明在日本|Deming in Japan|1950|戴明|念|deming;total quality|战时质量标准||他在箱根给日本的大老板们讲了一天课：别靠检验，把过程管住。三十年后美国人问，日本车为什么不坏？
+帕累托图|Pareto chart|1951|朱兰|图|pareto chart;pareto principle;pareto diagram|帕累托分布,控制图||毛病有几十种，其中两三种占了八成。先修那两三种。
+指数寿命|Life testing|1953|爱泼斯坦、索贝尔|型|life test*;exponential life;failure time data;lifetime data;lifetime distribution|泊松过程||用过的灯泡和新的一样好，因为坏不坏全凭运气。电子管真有点像这样，人不像。
+累积和图|CUSUM|1954|佩奇|图|cusum;cumulative sum|控制图,序贯检验||偏了一点点，单看哪天都不显眼，一天天加起来就藏不住了。
+指数加权移动平均图|EWMA chart|1959|罗伯茨|图|ewma;exponentially weighted moving average|控制图,指数平滑||越久的越不算数，用来抓那种慢慢走偏的毛病。
+田口方法|Taguchi method|1960|田口玄一|法|taguchi;robust parameter design|正交表||瓷砖烧出来大小不一，因为窑里有冷有热。与其改窑，不如改配方，让它冷热都不怕。统计学家嫌他算得糙，工厂照用。
+加速寿命试验|Accelerated life testing|1970|纳尔逊|法|accelerated life;accelerated test;accelerated degradation|韦布尔分布||要保证用十年，不能等十年。加热、加压、加电，让它三个月老死，再推回去。
+过程能力指数|Process capability index|1974|朱兰、凯恩|法|process capability;capability ind*;cpk|控制图||机器晃的宽窄，和图纸许可的宽窄，比一比。一个数就交差，所以人人爱用。
+多元控制图|Multivariate control chart|1947|霍特林|图|multivariate control chart;multivariate process|控制图,霍特林 T²||轰炸瞄准器有十几个尺寸，个个合格，合在一起却不对劲。
+六西格玛|Six Sigma|1986|史密斯|念|six sigma|过程能力指数||百万次里只许错三四次。严格照正态算，那其实是四点五个西格玛。
+挑战者号的 O 形圈|Challenger O-rings|1986|达拉尔等|数|space shuttle challenger;challenger disaster;challenger accident;challenger o ring|逻辑斯谛回归||发射前夜，工程师们看温度和漏气的图，只画了漏过的那七次，看不出名堂。把没漏的十六次添上去，谁都看得出来：天冷不能飞。
+退化模型|Degradation model|1993|卢、米克|型|degradation model;degradation data;degradation process;wiener process degradation|加速寿命试验,布朗运动||不等它坏，看它一天天怎么旧下去。
+轮廓监控|Profile monitoring|2004|伍德尔等|法|profile monitoring|多元控制图,多元回归||要管住的不是一个数，是一整条曲线。
+测量系统分析|Gauge R&R|1960|美国汽车业|法|gauge repeatability;gage repeatability;gauge r r;gage r r;measurement system analysis;repeatability and reproducibility|方差分析,控制图||零件不合格，先问问卡尺合不合格。
+应力强度模型|Stress–strength model|1956|伯恩鲍姆|型|stress strength;reliability estimat*;system reliability|曼–惠特尼检验,韦布尔分布||力气比担子大的机会有多少？

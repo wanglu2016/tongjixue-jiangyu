@@ -1,0 +1,24 @@
+路径分析|Path analysis|1921|赖特|法|path analysis;path coefficient|相关,多元回归||豚鼠身上的花斑，几成来自父母，几成来自胎里的运气？他画上箭头，一条条写系数。因果第一次能画出来。
+潜在结果|Potential outcomes|1923|内曼、鲁宾|念|potential outcome;rubin causal|期望||吃药的你和没吃药的你，只能看见一个。因果推断就是在补那个永远看不见的格子。
+工具变量|Instrumental variables|1928|菲利普·赖特|法|instrumental variable;two stage least squares|路径分析||油价和销量一起动，分不清谁推谁。找一样只推一头的东西，比如下雨。藏在一本讲关税的书的附录里，过了几十年才有人当回事。
+伯克森悖论|Berkson's paradox|1946|伯克森|谬|berkson bias;berkson paradox;collider bias;collider stratification|||为什么好看的人脾气都坏？又难看又坏脾气的，你根本没跟他约会过。
+辛普森悖论|Simpson's paradox|1951|尤尔、辛普森|谬|simpson paradox|卡方检验,虚假相关||每个科室都是甲医院强，加到一起变成乙医院强。因为甲医院专收重病人。
+希尔的九条|Bradford Hill criteria|1965|希尔|念|bradford hill;hill criteria|吸烟与肺癌||相关什么时候可以当因果？强不强，先后对不对，量越大越明显吗……他说这不是打分表。大家还是拿它打分。
+混杂|Confounding|1959|康菲尔德、米耶蒂宁|念|confounding;confounder;unmeasured confounding|吸烟与肺癌||喝咖啡的人肺癌多，因为喝咖啡的人也抽烟。费希尔拿这一招替烟草辩护，康菲尔德算给他看：要有这样一个原因，它得比香烟还厉害九倍。
+伯克利录取案|Berkeley admissions|1975|比克尔、哈默尔、奥康奈尔|数|graduate admissions;berkeley admission|辛普森悖论||男生录取 44%，女生 35%，看着像歧视。一个系一个系看，多半的系女生还占点便宜：她们报的都是难进的系。
+缺失数据|Missing data|1976|鲁宾|念|missing data;missing at random;missing not at random;incomplete data|潜在结果||空着的格子为什么空？忘了填，和不愿意填，是两回事。
+多重插补|Multiple imputation|1978|鲁宾|法|multiple imputation;multiply imputed|缺失数据,贝叶斯定理||空格不能只填一个数，那是假装知道。填五份不一样的，各算一遍，再合起来。
+倾向评分|Propensity score|1983|罗森鲍姆、鲁宾|法|propensity score;propensity matching|潜在结果,逻辑斯谛回归||不能抽签分组，就先算每个人“本来会吃药”的机会，机会一样的两个人拿来比。
+中介分析|Mediation analysis|1986|巴伦、肯尼、罗宾斯、珀尔|法|mediation analysis;mediation effect;mediated effect;causal mediation;mediation model|路径分析||读书让人长寿，是因为懂得多，还是因为挣得多？
+边际结构模型|Marginal structural model|2000|罗宾斯、埃尔南|法|marginal structural model;inverse probability weight*;inverse probability of treatment;inverse propensity;g computation;g formula|霍维茨–汤普森估计,倾向评分||病重了才加药，加了药又影响病。像抽样那样给人加权，造出一群仿佛抽过签的人。
+双重稳健|Doubly robust estimation|1994|罗宾斯、罗特尼茨基、赵|法|doubly robust;double robust*;augmented inverse probability|倾向评分,半参数效率||两个模型，只要有一个对了就行。
+因果图|Causal diagrams|1995|珀尔|型|directed acyclic graph;causal diagram;do calculus;causal graph;causal dag;structural causal model|贝叶斯网络,路径分析,因果发现||哪些变量要控制，哪些千万别碰？画张箭头图，照规则走。控制得越多不一定越好。
+依从者因果效应|Complier average causal effect|1996|安格里斯特、因本斯、鲁宾|理|local average treatment;complier;principal stratification;noncompliance|工具变量,潜在结果||征兵抽签抽中了，有人去，有人躲。工具变量量到的，只是那些“抽中才去”的人。2021 年得了诺贝尔奖。
+孟德尔随机化|Mendelian randomization|2003|卡坦、戴维·史密斯|法|mendelian randomi*|工具变量,随机化||受精那一刻，基因已经替你抽过签了。喝酒护心脏？天生不能喝酒的人，心脏也没有更差。
+动态治疗方案|Dynamic treatment regime|2003|墨菲|法|dynamic treatment regime;individualized treatment;treatment regime;precision medicine|边际结构模型||药不灵就加量，还是换一种？要学的是一套走一步看一步的规矩。
+目标学习|Targeted learning|2006|范德兰|法|targeted maximum likelihood;targeted minimum loss;targeted learning|双重稳健,半参数效率||先让机器尽管去拟合，最后朝着你真想知道的那个数，轻轻推一把。
+因果发现|Causal discovery|1993|斯珀茨、格利穆尔、沙因斯|法|causal discovery;causal structure learning;structure learning|贝叶斯网络,高斯图模型||只看数据，能不能猜出箭头朝哪边？有时能猜一半。
+目标试验模拟|Target trial emulation|2016|埃尔南、罗宾斯|法|target trial|随机对照试验,不朽时间偏倚||没法真做试验，就先把那场试验的方案写出来，再到病历里去找。许多老笑话，一写方案就露馅。
+E 值|E-value (sensitivity)|2017|范德维勒、丁鹏|法|unmeasured confounder;sensitivity analysis for;e value for|混杂||要推翻这个结论，藏着的那个原因得有多强？报一个数，让读者自己掂量。
+双重机器学习|Double machine learning|2018|切尔诺茹科夫等|法|double machine learning;debiased machine learning;double debiased;orthogonal machine learning|双重稳健,随机森林||把两边能猜的都交给机器猜掉，剩下的渣子回归一下，就是因果。
+因果森林|Causal forest|2018|韦杰、阿西|法|causal forest;heterogeneous treatment effect;conditional average treatment;treatment effect heterogeneity|随机森林,潜在结果||平均有效，对谁有效？

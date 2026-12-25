@@ -1,0 +1,32 @@
+汉平帝户口|Han census|2|班固记|数||||《汉书·地理志》：户一千二百二十三万三千零六十二，口五千九百五十九万四千九百七十八。留到今天的最早一次全国人口数。
+末日审判书|Domesday Book|1086|威廉一世|数|domesday|||征服者威廉派人把英格兰一村一庄都问过：几张犁，几头猪，值多少钱。为的是收税。
+黄册|Yellow Registers|1381|朱元璋|数||汉平帝户口||明朝每十年把全国人口田产重造一遍，存在南京后湖的岛上，怕火也怕人。后来越抄越假。
+死亡公报的观察|Graunt's Observations|1662|格朗特|数|bills of mortality;graunt|||伦敦的布商翻了几十年的死亡单子，发现男孩生得比女孩多，城里死的比生的多。没人想到从那堆纸里能看出规律。
+政治算术|Political arithmetic|1690|配第|念|political arithmetic|死亡公报的观察||配第说，他要用数目、重量和尺度来谈国事，不用形容词。
+生命表|Life table|1693|哈雷|型|life table;mortality table|死亡公报的观察||哈雷用布雷斯劳一个牧师送来的生死簿，算出各个年纪还能活几年。年金第一次可以照着算价钱。
+国势学|Statistik|1749|阿亨瓦尔|念||||“统计学”原是讲国家的学问：疆域、物产、兵员、官制，多半不带数字。这门学问本来就是一张疆域图。
+十年一次的人口普查|Decennial census|1790|美国宪法|数|decennial census;population census;census bureau|||宪法规定，每十年数一次人，照数分议席。黑奴一个算五分之三。
+平均人|Average man|1835|凯特勒|念|average man;quetelet|正态曲线||比利时的天文学家量了五千多个苏格兰兵的胸围，也是一口钟。他说大自然瞄准的是一个“平均人”，我们都是射偏的箭。
+伦敦统计学会|Statistical Society of London|1834|凯特勒、巴贝奇、马尔萨斯|具|statistical society|政治算术||会徽是一捆麦子，题词的意思是“留给别人去打”：我们只收集事实，不发表意见。后来把题词去掉了。
+物价指数|Price index|1871|拉斯拜尔、帕舍、费雪|法|price index;price indices;consumer price index;index number|||今年的篮子里买什么，去年的篮子里买什么？选哪个篮子，物价就涨得不一样。
+穿孔卡片|Punched cards|1890|霍列瑞斯|具|punched card;punch card;hollerith|十年一次的人口普查||上一次普查用手数，数了七年多。这次一人一张卡，打上孔，电流穿过去就记一笔。他的公司后来叫 IBM。
+代表性抽样|Representative sampling|1895|凯尔|法|representative sampling;representative sample|十年一次的人口普查||挪威的凯尔说，不必人人都问，挑一群像样的就行。同行大怒：哪有不数全就叫统计的。
+随机数表|Random number table|1927|蒂皮特|具|random number table;table of random;random digits|代表性抽样||从普查报告里抄下四万多个数字，印成一本书，专供人随手翻。
+国民收入|National income accounts|1934|库兹涅茨|数|national income;gross domestic product;national accounts|物价指数||大萧条时国会想知道，美国究竟穷了多少。他交了报告，同时警告：一国的福利，很难从国民收入里推出来。
+随机抽样与分层|Stratified random sampling|1934|内曼|法|stratified sampling;stratified random;neyman allocation;stratified sample;simple random sampling|代表性抽样,随机化|代表性抽样|不要“挑”像样的，要让签来定。散得开的层多抽，花钱的层少抽。凯尔的办法从此退场。
+文学文摘的惨败|Literary Digest poll|1936|《文学文摘》、盖洛普|谬|literary digest|代表性抽样||寄出一千万张明信片，收回两百多万张，说罗斯福要输。盖洛普只问了几万人，说他会赢。人多不管用，要看漏了谁。
+马哈拉诺比斯的大调查|Large-scale sample surveys|1937|马哈拉诺比斯|法|cluster sampling;multistage sampling;two stage sampling;cluster sample|随机抽样与分层||孟加拉的黄麻收成年年靠猜。他派人随机下田割一小块称一称，又便宜又准。印度的统计从这里起家。
+失业率|Unemployment rate|1940|美国公共事业振兴署|数|labor force survey;labour force survey;current population survey;unemployment rate|随机抽样与分层||大萧条过了十年，才有人每个月敲门去问：上星期你干活了吗？没干，找了吗？
+配额抽样的翻车|Dewey defeats Truman|1948|盖洛普等|谬|quota sampling;quota sample|文学文摘的惨败,随机抽样与分层||每个访员要凑够几个男人、几个穷人，具体找谁自己定。他们都挑好说话的人问。结果全猜错了总统。
+霍维茨–汤普森估计|Horvitz–Thompson estimator|1952|霍维茨、汤普森|法|horvitz thompson;unequal probability sampling;inclusion probabilit*|随机抽样与分层||谁被抽中的机会小，他的话就该算得重。机会是千分之一，他就代表一千人。
+中国第一次人口普查|China's first modern census|1953|国家统计局|数|census of china;china census|十年一次的人口普查||两百五十多万人上门登记，得 601,938,035 人，比谁猜的都多出一亿来口。
+设计效应|Design effect|1965|基什|念|design effect|马哈拉诺比斯的大调查||一家五口都问，不如问五家各一口，因为一家人像。一千个样本，也许只顶三百个用。
+随机应答|Randomized response|1965|沃纳|法|randomized response;randomised response|随机抽样与分层||问“你吸毒吗”没人说实话。先让他背着你抛一枚硬币，正面就随便答是。单个人的话不可信，总数却算得出来。
+标记重捕|Capture–recapture|1896|彼得森、林肯|法|capture recapture;mark recapture;capture mark recapture|||湖里多少条鱼？捞一百条做上记号放回去，再捞一百条，看有几条见过。后来也用来数漏登的人和无名的死者。
+小域估计|Small area estimation|1979|费伊、赫里奥特|法|small area estimation;small area estimator|斯坦因悖论,随机抽样与分层||全国抽了五万人，落到一个县只有七个。向邻县和相似的县借一点力气，再下结论。
+校准加权|Calibration weighting|1992|德维尔、萨恩达尔|法|calibration estimator;calibration weight*;generalized regression estimator;raking ratio;raking method|霍维茨–汤普森估计||样本里老人多了，就把老人的话压轻，直到各项合计和普查对得上。
+受访者驱动抽样|Respondent-driven sampling|1997|赫卡索恩|法|respondent driven sampling;snowball sampling|马尔可夫链||没有名单的人怎么抽？让找到的人去带他认识的人，一环一环，当成马尔可夫链来算。
+多层回归与事后分层|Multilevel regression and poststratification|1997|格尔曼、利特尔|法|poststratification;post stratification|分层贝叶斯,校准加权||拿一批全是游戏机玩家的歪样本，照样算准了 2012 年的美国大选。
+差分隐私|Differential privacy|2006|德沃克等|法|differential privacy;differentially private|随机应答||往结果里掺一点刚刚好的噪声，使得有你没你，看上去都一样。2020 年美国普查用了它，吵得很凶。
+非概率样本|Nonprobability samples|2013|贝克等|谬|nonprobability sample;non probability sample;nonprobability sampling;opt in panel;web survey|随机抽样与分层,文学文摘的惨败||电话没人接了，调查搬到网上，来的都是自愿的。八十年前的老问题，换了件衣服又站在门口。
+大数据悖论|Big data paradox|2018|孟晓犁|谬|big data paradox;data defect|非概率样本,中心极限定理||两百多万份自愿答卷，偏一点点，准确程度只抵四百来个随机抽的人。数据越大，越有把握地错。

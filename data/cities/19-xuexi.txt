@@ -1,0 +1,35 @@
+维数灾难|Curse of dimensionality|1957|贝尔曼|念|curse of dimensionality|||线上一百个点够密了，十维里要十的二十次方个才一样密。人人都住在角落里，谁也没有邻居。
+感知机|Perceptron|1958|罗森布拉特|型|perceptron|随机逼近||《纽约时报》说它将来会走路、说话、知道自己存在。十年后有人证明它连异或都学不会。
+岭回归|Ridge regression|1970|霍尔、肯纳德|法|ridge regression;ridge estimator;tikhonov|斯坦因悖论,多重共线性|无偏估计|给矩阵对角线垫上一道小山脊，系数就不疯跑了。偏了一点，稳了很多。
+VC 维|VC dimension|1971|瓦普尼克、切尔沃年基斯|理|vc dimension;vapnik chervonenkis;statistical learning theory;empirical risk|格里文科–坎泰利定理,集中不等式||一族函数能把几个点随便怎样分都分得开？这个数有限，才学得会。
+分类回归树|CART|1984|布莱曼、弗里德曼等|法|classification and regression tree;regression tree;decision tree;classification tree|||一连串是非题问到底：血压低于 91 吗？年纪过了 62 吗？医生看得懂，所以肯用。
+反向传播|Backpropagation|1986|鲁梅尔哈特、欣顿、威廉斯|法|backpropagation;back propagation;artificial neural network;multilayer perceptron|感知机,随机逼近||错在最后一层，把责任一层层往回分摊，每个旋钮都知道自己该拧多少。
+偏差与方差|Bias–variance trade-off|1992|吉曼等|念|bias variance;variance tradeoff;variance trade off|过拟合,斯坦因悖论||模型太笨，回回错得一样；太灵，回回错得不一样。最好的在中间。
+过拟合|Overfitting|1974|众人|谬|overfit*;over fitting|交叉验证||把题目和答案一起背下来，考试换了题就不会了。
+支持向量机|Support vector machine|1992|博泽、居永、瓦普尼克|法|support vector|VC 维,判别分析||两堆点中间修一条路，越宽越好。路宽只由紧靠路边的那几个点决定。
+提升法|Boosting|1995|弗罗因德、夏皮雷|法|boosting;adaboost|分类回归树||一群只比瞎猜强一点的人，后一个专攻前一个答错的题，凑在一起就成了高手。
+LASSO|LASSO|1996|蒂布希拉尼|法|lasso;l1 penalty;l1 regulari*;l1 penalized|岭回归|逐步回归|把系数的绝对值一起捆紧，绳子一收，没用的直接变成零。估计和挑变量，一步做完。
+两种文化|The two cultures|2001|布莱曼|念|two cultures;algorithmic modeling|随机森林,分类回归树|最大似然法|一派先假定数据怎样来，一派只管猜得准。布莱曼说统计学家百分之九十八都待在第一派，快把自己饿死了。考克斯和埃弗龙当场反驳。
+随机森林|Random forest|2001|布莱曼|法|random forest*|分类回归树,自助法||种五百棵树，每棵只给看一部分数据、一部分变量，然后投票。不用怎么调就很好用。
+SCAD 与神谕性质|SCAD and the oracle property|2001|范剑青、李润泽|法|scad;smoothly clipped;oracle property;nonconcave penal*;adaptive lasso;minimax concave penalty|LASSO|LASSO|LASSO 把大的系数也压小了。他们的办法对大的手下留情，像有神谕先告诉你哪些是真的。
+梯度提升|Gradient boosting|2001|弗里德曼、陈天奇|法|gradient boosting;gradient boosted;xgboost;lightgbm|提升法||每一棵新树，只学上一轮剩下的误差。表格数据的比赛，十场有七八场是它赢。
+主题模型|Topic model|2003|布雷、吴恩达、乔丹|型|latent dirichlet allocation;topic model*|狄利克雷过程,混合分布||一篇文章是几个话题掺起来的，一个话题是一把词。丢给它一百万篇，它自己分出门类。
+弹性网|Elastic net|2005|邹晖、哈斯蒂|法|elastic net|LASSO,岭回归||几个相像的变量，LASSO 随便留一个，它把一家子一起留下。
+共形预测|Conformal prediction|2005|沃夫克等|法|conformal predict*;conformal inference|可交换性,置换检验||不管你的模型是什么，哪怕是黑箱，都能给它套上一个说话算数的区间：说九成，就是九成。
+压缩感知|Compressed sensing|2006|坎代斯、龙伯格、陶哲轩、多诺霍|理|compressed sensing;compressive sensing;restricted isometry|LASSO||核磁共振只扫一部分，照样还原整张图，因为图里大半是空的。孩子不用憋那么久的气了。
+图 LASSO|Graphical lasso|2008|弗里德曼、哈斯蒂、蒂布希拉尼|法|graphical lasso|高斯图模型,LASSO||几千个基因，谁和谁直接相连？让多数的线断掉，只留几根。
+确定独立筛选|Sure independence screening|2008|范剑青、吕金翅|法|sure independence screening;sure screening;feature screening;variable screening|SCAD 与神谕性质||一万个变量，先一个个单独看，粗粗筛到几百个，再细算。真的几乎必定留得下。
+矩阵补全|Matrix completion|2009|坎代斯、雷希特|理|matrix completion;netflix|低秩近似,压缩感知||几十万人给几万部片子打分，九十九个格子是空的。奈飞悬赏一百万美元，看谁填得准。
+高维推断|High-dimensional statistics|2006|比尔曼、范德吉尔、范剑青等|理|high dimensional data;high dimensional regression;high dimensional linear;ultrahigh dimensional;ultra high dimensional;high dimensional inference;debiased lasso|LASSO,随机矩阵||基因两万个，病人一百个。教科书上的定理，条件一条都不满足。
+深度学习|Deep learning|2012|克里热夫斯基、苏茨克维、欣顿|型|deep learning;deep neural network;convolutional neural|反向传播||一百二十万张图片，两块游戏显卡，错误率从 26% 掉到 15%。统计学界花了几年才肯相信。
+仿冒变量|Knockoffs|2015|巴伯、坎代斯|法|knockoff|错误发现率,LASSO||给每个变量造一个假的替身，一起放进去比。真的比不过自己的替身，就淘汰。
+选择之后的推断|Selective inference|2013|伯克、泰勒、蒂布希拉尼|理|selective inference;post selection inference;post selection|LASSO,多重比较|逐步回归|先挑出最好看的，再检验它好不好看，当然好看。要把挑过这件事也算进去。
+算法公平|Algorithmic fairness|2016|克莱因伯格、丘德乔娃等|念|algorithmic fairness;fair machine learning;fairness in machine learning;group fairness|灵敏度与特异度||一个给犯人打分的程序，两边都说自己有理。后来证明：两种公平，除非两群人本来一样，否则不能同时满足。
+沙普利解释值|SHAP values|2017|伦德伯格、李秀仁|法|shapley additive;shap value;shap;shapley value|梯度提升||黑箱说你贷不到款。拆开看：收入扣三分，年龄加一分。分账的办法来自合作博弈。
+双重下降|Double descent|2019|贝尔金等|理|double descent;benign overfitting;overparameteri*;over parameteri*|过拟合,偏差与方差|偏差与方差|参数多到把每个点都背下来，照理该一败涂地，结果错误率又往下掉了。教科书那条 U 形曲线只画了左半边。
+协变量漂移|Covariate shift|2000|下平英寿|念|covariate shift;distribution shift;domain adaptation;transfer learning|||在甲医院学的，搬到乙医院就不灵了，因为来看病的人不一样。
+生成扩散模型|Diffusion models|2015|索尔-迪克斯坦、宋飏、何等|型|denoising diffusion;score based generative;diffusion probabilistic;generative model;generative adversarial|朗之万动力学,得分匹配||往照片里一点点撒沙子，直到全是沙子，再学怎样一粒粒捡回来。学会了，就能从一把沙子里捡出没有存在过的照片。
+得分匹配|Score matching|2005|许韦里宁|法|score matching|费希尔信息||概率的总量算不出来？只学它往哪个方向升得快，总量就消掉了。
+朗之万动力学|Langevin dynamics|1996|罗伯茨、特威迪|法|langevin|梅特罗波利斯算法,布朗运动||顺着坡往上走，每步再随便抖一下。走久了，就是在照那个分布抽样。
+大语言模型|Large language model|2017|瓦斯瓦尼等|型|large language model;language model;chatgpt|马尔可夫链,深度学习||马尔可夫一百多年前数过普希金的字母，猜下一个是元音还是辅音。这是同一件事，只是数的字多了几万亿倍。
+预测驱动的推断|Prediction-powered inference|2023|安杰洛普洛斯等|法|prediction powered|双重稳健,大语言模型||让模型标一百万条，再请人标一千条。用人标的去算模型偏了多少，两样加起来，省钱，而且不骗人。

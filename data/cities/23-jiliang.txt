@@ -1,0 +1,20 @@
+计量经济学会|Econometric Society|1930|弗里希、费雪|具|econometric*|多元回归||经济理论、统计、数学，三样要一起上。这个词是弗里希起的，“随机对照”之前，他们靠方程。
+识别问题|Identification|1927|沃金、库普曼斯|念|identification problem;identifiability;partial identification;partially identified;nonidentifiab*;unidentifiab*|||价格和销量的一团点，画出来的那条线，是需求还是供给？可能都不是。数据再多也没用。
+联立方程模型|Simultaneous equations|1943|哈维尔莫、考尔斯委员会|型|simultaneous equation*|识别问题,最大似然法|多元回归|收入决定消费，消费又变成收入。一条一条地回归，全是偏的。
+托宾模型|Tobit model|1958|托宾|型|tobit|概率单位模型,删失||多数家庭今年没买车，花的钱是零。零不是“少”，是没有到要买的地步。
+设计效应与聚类误差|Clustered standard errors|1986|莫尔顿、梁赓义|法|clustered standard error;cluster robust;clustered data;clustered error*|加权最小二乘与稳健标准误,设计效应||全省同一个政策，一百万人的数据，其实只有三十一个样本。
+离散选择模型|Discrete choice|1974|麦克法登|型|discrete choice;multinomial logit;conditional logit;mixed logit|逻辑斯谛回归||坐车、开车还是走路？旧金山要修地铁，官方估 15% 的人会坐，他说 6.3%。开通以后，6.2%。
+卢卡斯批判|Lucas critique|1976|卢卡斯|念|lucas critique|联立方程模型|联立方程模型|政策一变，人就改了打算，用老数据估的系数也跟着变。拿它来试算新政策，试的是空气。
+随机前沿|Stochastic frontier|1977|艾格纳、洛弗尔、施密特|型|stochastic frontier;technical efficiency|||农场产量低，几分是运气，几分是懒？
+面板数据|Panel data|1978|芒德拉克、豪斯曼|型|panel data;fixed effects model;hausman test;individual effects;fixed effects regression|混合效应模型,多元回归||同一个人自己跟自己比，天生的聪明和懒就都消掉了。
+样本选择模型|Sample selection|1979|赫克曼|型|sample selection;heckman;selection model|托宾模型,概率单位模型||只看得见上班的女人挣多少。不上班的，多半是因为给她的工钱太低。
+广义矩方法|Generalized method of moments|1982|汉森|法|generalized method of moments;generalised method of moments;moment condition|矩估计,工具变量||不必写出全部的分布，只要理论告诉你几样东西平均应该是零。
+两重差分|Difference-in-differences|1994|斯诺、卡德、克鲁格|法|difference in difference*;differences in differences;event study|自然实验,面板数据||新泽西涨了最低工资，隔河的宾州没涨。两州的快餐店前后各数一遍，差里再减一次差：雇的人没有变少。
+自然实验|Natural experiment|1990|安格里斯特|法|natural experiment;quasi experiment*|工具变量,随机化,断点回归||越战征兵按生日抽签。老天爷替你做了实验，就看你认不认得出来。
+断点回归|Regression discontinuity|1960|西斯尔思韦特、坎贝尔|法|regression discontinuity|多元回归||考 60 分的拿到奖学金，59 分的没有。这一分之差的两拨人，本来差不多。
+弱工具变量|Weak instruments|1997|斯泰格、斯托克|谬|weak instrument;weak identification;many instruments|工具变量||拿出生的季度当工具，三十多万人的数据。有人把季度换成瞎编的，算出来一样漂亮。
+合成控制法|Synthetic control|2003|阿巴迪、加德亚萨瓦尔|法|synthetic control|两重差分||加州禁烟，拿哪个州来比？哪个都不像。那就掺一个：几分犹他，几分内华达，几分科罗拉多。
+实地随机实验|Randomized field experiments|2003|班纳吉、迪弗洛、克雷默|法|field experiment;randomized evaluation;randomised evaluation|随机对照试验||印度的村子里，打疫苗送一袋扁豆，来的人多出好几倍。经济学家也下田抽签了。
+可信性革命|Credibility revolution|2010|安格里斯特、皮施克|念|credibility revolution;mostly harmless|断点回归,两重差分,自然实验,实地随机实验|联立方程模型|别再给我看一整套方程，先告诉我，你的数据凭什么像一场实验。
+交错两重差分|Staggered difference-in-differences|2021|古德曼-贝肯、卡拉韦等|谬|staggered adoption;staggered treatment;two way fixed effect;twoway fixed effect;parallel trends|两重差分|两重差分|各地先后上马一项政策，大家照老办法算了二十年。拆开一看，早上马的被拿去给晚上马的当对照，正负号都可能反过来。
+面板单位根|Panel unit roots|1992|莱文、林、佩萨兰|法|panel unit root;panel cointegration;cross sectional dependence;interactive fixed effect;factor model|单位根检验,面板数据||一国六十年的数据太短，那就三十国一起看。

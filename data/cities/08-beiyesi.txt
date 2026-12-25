@@ -1,0 +1,23 @@
+贝叶斯定理|Bayes' theorem|1763|贝叶斯|理|bayes theorem;bayes rule;bayes formula|期望||看见结果，倒推原因。牧师贝叶斯没有发表，死后朋友普赖斯从遗稿里翻出来，寄给了皇家学会。
+逆概率|Inverse probability|1774|拉普拉斯|法|principle of indifference;rule of succession;laplace rule|贝叶斯定理||太阳升起过这么多天，明天还升起的机会是多少？拉普拉斯给了个式子，又说：懂天文的人把握要大得多。
+主观概率|Subjective probability|1926|拉姆齐、德菲内蒂|念|subjective probability;personal probability;subjective probabilities|贝叶斯定理|大数定律|概率不在骰子里，在你心里：你肯押几块钱赌它？德菲内蒂用大写字母写道：概率不存在。
+可交换性|Exchangeability|1931|德菲内蒂|理|exchangeability;exchangeable random;exchangeable sequence;exchangeable prior;exchangeable variable;partially exchangeable;partial exchangeability|主观概率||只要你觉得先后次序无所谓，数学上你就等于承认，背后有一个你不知道的参数。
+伯恩斯坦–冯·米塞斯定理|Bernstein–von Mises theorem|1917|伯恩斯坦、冯·米塞斯|理|bernstein von mises|贝叶斯定理,中心极限定理||出发时各信各的，数据够多，最后都会走到一处。两派在这里握手。
+贝叶斯因子|Bayes factor|1935|杰弗里斯|法|bayes factor|逆概率|p 值|两种说法，数据偏向谁，偏多少倍？杰弗里斯是研究地震的，跟费希尔客客气气地吵了两年。
+破译恩尼格玛|Banburismus|1941|图灵、古德|法|weight of evidence;banburismus|贝叶斯因子||每条线索给猜测加几分，分数够了就去开机器试。图灵给证据的分量起了单位，叫“班”。
+杰弗里斯先验|Jeffreys prior|1946|杰弗里斯|念|jeffreys prior;noninformative prior;non informative prior;objective bayes*;objective prior|费希尔信息,逆概率||什么都不知道，该怎么写成概率？至少换个单位，不该换出个不同的答案。
+萨维奇公理|Savage's axioms|1954|萨维奇|理|savage axiom;subjective expected utility|主观概率,期望||只要你的选择不自相矛盾，你心里就藏着一套概率，自己知道不知道都一样。
+经验贝叶斯|Empirical Bayes|1956|罗宾斯|法|empirical bayes|贝叶斯定理,负二项分布||先验从哪里来？从成千上万个相似的问题里学。一次车祸也没出过的司机，明年出事的机会也算得出来。
+共轭先验|Conjugate prior|1961|雷法、施莱弗|法|conjugate prior;conjugate family|贝叶斯定理,指数族||挑一种先验，算完还是同一种样子，加几个数就行。没有计算机的年代，贝叶斯派只能这样过日子。
+贝叶斯搜索|Bayesian search theory|1968|克雷文|法|bayesian search|贝叶斯定理,主观概率||核潜艇“天蝎号”沉在大西洋。让各路专家各押各的赌注，画成一张概率图，每找空一格就改一遍，最后离图上的高点只差两百来米。
+分层贝叶斯|Bayesian hierarchical model|1972|林德利、史密斯|型|bayesian hierarchical;hierarchical bayes*;hierarchical model|经验贝叶斯,可交换性||八所学校八个小实验，各算各的太抖，全混在一起又太粗。让它们互相借一点。
+狄利克雷过程|Dirichlet process|1973|弗格森|型|dirichlet process;bayesian nonparametric;nonparametric bayes*;chinese restaurant process|可交换性||分成几类？不用先说。像进一家中餐馆，新客人多半坐到人多的桌，偶尔另开一桌。
+参考先验|Reference prior|1979|伯纳多|念|reference prior;reference analysis|杰弗里斯先验||让数据说的话尽量多、先验说的话尽量少的那一种先验。
+贝叶斯信息准则|Bayesian information criterion|1978|施瓦茨|法|bayesian information criteri*;schwarz criteri*;schwarz bayesian|贝叶斯因子,赤池信息量|赤池信息量|样本越大，罚得越重。赤池要的是预测得准，他要的是挑出真的那个。
+贝叶斯网络|Bayesian network|1985|珀尔|型|bayesian network;belief network;bayes net|贝叶斯定理||把“草湿了”“下雨了”“洒水器开着”连成一张图，知道一处，别处跟着改。
+尖峰平板先验|Spike-and-slab prior|1988|米切尔、博尚|型|spike and slab|分层贝叶斯||每个系数先抛一枚硬币：要么就是零，要么随便多大。
+后验预测检查|Posterior predictive check|1984|鲁宾、格尔曼|法|posterior predictive|分层贝叶斯||拿学好的模型编一批假数据，跟真的摆在一起。看得出哪张是假的，模型就还不行。
+贝叶斯模型平均|Bayesian model averaging|1994|拉夫特里、马迪根|法|bayesian model averaging;model averaging|贝叶斯因子||不必押宝在一个模型上，让它们照着可信的程度一起投票。
+偏差信息准则|Deviance information criterion|2002|斯皮格尔霍尔特等|法|deviance information criterion;waic;widely applicable information|赤池信息量,分层贝叶斯||分层模型到底有几个参数？借来借去，常常不是整数。
+弱信息先验|Weakly informative prior|2006|格尔曼|念|weakly informative|分层贝叶斯|杰弗里斯先验|不必假装一无所知。身高不会是三十米，把这点常识写进去，模型就不发疯了。
+马蹄先验|Horseshoe prior|2009|卡瓦略、波尔森、斯科特|型|horseshoe prior;global local shrinkage|尖峰平板先验,LASSO||小的狠狠压到零，大的一点不碰。画出来像一只马蹄。

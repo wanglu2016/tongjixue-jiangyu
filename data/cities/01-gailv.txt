@@ -1,0 +1,28 @@
+点数分配|Problem of points|1654|帕斯卡、费马|念|problem of points|||赌局打到一半停了，桌上的钱怎么分？两人写信商量，办法是把还没发生的结局一个一个数出来。概率论从这几封信开始。
+期望|Expectation|1657|惠更斯|念|expected value;mathematical expectation|点数分配||惠更斯把信里的办法写成一本讲赌博的小册子。没有发生的事，第一次有了一个可以算的价钱。
+圣彼得堡悖论|St. Petersburg paradox|1738|丹尼尔·伯努利|谬|st petersburg paradox;saint petersburg paradox|期望||一场期望赢无穷多钱的赌局，没有人肯花大价钱去玩。伯努利说，人算的不是钱，是钱带来的好处。
+大数定律|Law of large numbers|1713|雅各布·伯努利|理|law of large numbers|期望||抛得越多，频率越靠近概率。他想了二十年，死后八年才印出来。统计学敢从一部分说到全体，底气在这里。
+正态曲线|Normal curve|1733|棣莫弗|型|normal distribution;gaussian distribution;normal curve|大数定律||棣莫弗靠教书和替人算赌局过日子。他发现硬币抛得够多，正面的次数会堆成一口钟。这条曲线第一次露面。
+赌徒谬误|Gambler's fallacy|1814|拉普拉斯|谬|gambler fallacy|大数定律||连开五把红，下一把总该黑了吧？硬币没有记性。拉普拉斯说，连想要儿子的父亲也这样算。
+中心极限定理|Central limit theorem|1810|拉普拉斯|理|central limit theorem|正态曲线||许多小偶然加在一起，不管每个原来是什么脾气，总和都长成一口钟。到 1901 年，李雅普诺夫才把证明补严。
+泊松分布|Poisson distribution|1837|泊松|型|poisson distribution|大数定律||稀罕事的次数服从它。泊松那本书本来算的，是陪审团判错案的机会。
+切比雪夫不等式|Chebyshev's inequality|1867|比埃奈梅、切比雪夫|理|chebyshev inequality;tchebycheff inequality;chebychev inequality;tchebychev inequality|大数定律||只知道平均数和方差，就能担保离得太远的不会太多。对什么分布都成立，代价是总说得偏松。
+高尔顿板|Galton board|1874|高尔顿|具|galton board;quincunx|中心极限定理||小球从钉子阵里掉下来，左一下右一下，最后堆成钟形。高尔顿把中心极限定理做成了一件玩具。
+伯特兰悖论|Bertrand paradox|1889|伯特兰|谬|bertrand paradox|期望||在圆里“随便”画一条弦，它比内接三角形的边长的机会是多少？三种随便法，三个答案。没说清怎么随机，就没有概率。
+本福特定律|Benford's law|1881|纽科姆、本福特|型|benford law|正态曲线||对数表的前几页总是更脏。世上的数，打头是 1 的占三成，是 9 的不到半成。查假账的人爱用它。
+林德伯格条件|Lindeberg condition|1922|林德伯格、费勒|理|lindeberg condition;lindeberg feller;lindeberg|中心极限定理||什么时候能指望中心极限定理？只要没有哪一项大到独自说了算。
+重对数律|Law of the iterated logarithm|1924|辛钦|理|law of the iterated logarithm;iterated logarithm|大数定律||随机游走能荡多远？有一条刚刚好的边界：它会无数次逼近，稍宽一点就再也够不着。
+稳定分布|Stable distribution|1925|莱维|型|stable distribution;stable law;alpha stable|中心极限定理||方差无穷大的时候，加起来也不成钟形，成了另一族曲线。股价的大跌常常像它。
+强大数定律|Strong law of large numbers|1930|博雷尔、柯尔莫哥洛夫|理|strong law of large numbers|大数定律||频率不只是“多半”靠近概率，是几乎必然走到那里，并且留下来。
+柯尔莫哥洛夫公理|Kolmogorov axioms|1933|柯尔莫哥洛夫|理|kolmogorov axiom;axioms of probability;probability axiom|强大数定律,期望||概率到底是什么，吵了两百多年。他说先别吵，写下几条公理，当成总量为一的测度。概率论从此算是数学。
+格里文科–坎泰利定理|Glivenko–Cantelli theorem|1933|格里文科、坎泰利|理|glivenko cantelli|强大数定律||把样本从小到大画成一道阶梯，样本越多，整道阶梯就越贴着真的那条线。有人叫它统计学的基本定理。
+大偏差|Large deviations|1938|克拉默|理|large deviation|中心极限定理||罕见的事有多罕见，而且一旦发生，会以什么样子发生。起因是保险公司怕赔破产。
+生日问题|Birthday problem|1939|冯·米塞斯|谬|birthday problem;birthday paradox|点数分配||一屋子只要 23 个人，就有一半机会两人同一天生日。巧合比人以为的多得多。
+鞅|Martingale|1939|维尔、杜布|型|martingale|柯尔莫哥洛夫公理||公平赌局的数学：明天的期望，就是今天的手头。任你换什么下注法，也赢不了公平。
+贝里–埃森定理|Berry–Esseen theorem|1941|贝里、埃森|理|berry esseen|林德伯格条件||正态近似差多少？误差按样本量的平方根往下掉，样本翻四倍，误差才减一半。
+经验过程|Empirical process|1952|杜布、东斯克|理|empirical process|格里文科–坎泰利定理,布朗运动||把样本的阶梯线减去真的那条，放大了看，剩下的是一座两头拴住的布朗桥。
+混合条件|Mixing conditions|1956|罗森布拉特|念|strong mixing;alpha mixing;mixing condition;beta mixing|中心极限定理||数据前后有牵连，定理还能用吗？只要隔得越远越不相干，就还能用。
+集中不等式|Concentration inequality|1963|霍夫丁|理|hoeffding inequality;concentration inequality;bernstein inequality|切比雪夫不等式||不必等样本趋于无穷。就这一百个数，平均数跑偏超过一点的机会最多多大，当场给上限。机器学习的地基。
+斯坦因方法|Stein's method|1972|斯坦因|理|stein method|贝里–埃森定理||要证一堆东西近似正态，不去算它的分布，只验一个小等式差多少。
+蒙提霍尔问题|Monty Hall problem|1975|塞尔文|谬|monty hall|期望||三扇门后有一辆车，主持人开掉一扇空门，你换不换？换。1990 年专栏作家莎凡特这样说，收到上万封信，许多是博士写来骂她的。
+最优传输|Optimal transport|1781|蒙日、坎托罗维奇|理|wasserstein;optimal transport;earth mover|期望||把一堆土搬成另一个形状，最少费多少力？蒙日想的是修工事，如今用来量两团数据隔得多远。

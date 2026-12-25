@@ -1,0 +1,20 @@
+竞争风险|Competing risks|1760|丹尼尔·伯努利|法|competing risk*;cumulative incidence function;subdistribution|生命表||要是没有天花，人能多活几年？没死于天花的，也会死于别的。他算出来：多三年。
+冈珀茨定律|Gompertz law|1825|冈珀茨|型|gompertz|生命表||成年以后，每过八年左右，死的机会就翻一倍。人寿保险靠它定价，两百年了还差不多。
+删失|Censoring|1949|博格、伯克森|念|right censored;censored data;censored observation;censoring;random censorship|||研究结束了，这个人还活着。不知道他能活多久，只知道比这久。扔掉他，就白白冤枉了疗效。
+幸存者偏差|Survivorship bias|1943|瓦尔德|谬|survivorship bias;survivor bias;survival bias|||飞回来的轰炸机，弹孔多在机翼。瓦尔德说，该加固的是没有弹孔的地方：打中那里的，没有回来。
+卡普兰–迈耶曲线|Kaplan–Meier curve|1958|卡普兰、迈耶|法|kaplan meier;product limit estimat*|删失,生命表||一级一级往下走的楼梯，每死一个人下一级。两人各写了一篇，杂志让他们合成一篇，用了四年。全部科学里被引用最多的论文之一。
+对数秩检验|Log-rank test|1966|曼特尔|法|log rank test;logrank test;logrank;log rank|卡普兰–迈耶曲线,曼特尔–亨塞尔法||两条楼梯，哪条下得慢，慢得算不算数？
+纳尔逊–阿伦估计|Nelson–Aalen estimator|1969|纳尔逊、阿伦|法|nelson aalen;cumulative hazard|删失||把每一刻的危险加起来，看加得多快。
+考克斯模型|Cox proportional hazards model|1972|考克斯|型|proportional hazard*;cox regression;cox model;proportional hazards regression|卡普兰–迈耶曲线,逻辑斯谛回归||不必知道危险随时间怎样起落，只问吃药的比不吃药的低几成。这篇论文几乎重画了整个临床医学。
+偏似然|Partial likelihood|1975|考克斯|法|partial likelihood|考克斯模型,最大似然法||每次有人出事，只问一句：为什么偏偏是他，不是当时还在场的别人？
+区间删失|Interval censoring|1976|特恩布尔|法|interval censored;interval censoring;current status data|删失||去年查没有，今年查有了，到底是哪一天得的？只知道在中间。
+计数过程|Counting processes|1978|阿伦|理|counting process*|鞅,点过程,考克斯模型||每出一次事就跳一格。用鞅来看，几十种生存分析的办法忽然成了同一件事。
+脆弱模型|Frailty model|1979|沃佩尔等|型|frailty model;shared frailty;gamma frailty|混合效应模型,考克斯模型||弱的人先死，留下来的越来越结实，于是老人的死亡率看上去升得慢了。并不是谁变年轻了。
+不朽时间偏倚|Immortal time bias|1972|盖尔、苏伊萨|谬|immortal time bias|幸存者偏差||得过奥斯卡奖的演员更长寿？要活到得奖那天才算得奖的人，那几十年是白送的。
+加速失效模型|Accelerated failure time model|1974|米勒、巴克利|型|accelerated failure time|考克斯模型,韦布尔分布||狗的一年顶人的七年。药不是降低危险，是把钟拨慢。
+治愈模型|Cure model|1949|博格、伯克森、盖奇|型|cure model;cure rate model;mixture cure;long term survivor|混合分布,删失||楼梯最后走平了，不再往下。剩下的人不是活得久，是好了。
+多状态模型|Multi-state model|1978|阿伦、约翰森|型|multistate model;multi state model|计数过程,马尔可夫链||健康、患病、住院、出院、死。人在几间屋子里走来走去，只有最后一间进去不出来。
+C 指数|Concordance index|1982|哈雷尔|法|concordance index;c index;harrell c;c statistic|ROC 曲线,删失||随便挑两个病人，模型说谁先出事，说中的有几成？
+复发事件|Recurrent events|1982|安德森、吉尔|型|recurrent event|计数过程||一个病人住院三次，不能只算第一次。
+联合模型|Joint model|1997|伍尔夫松、齐亚蒂斯|型|joint model*|纵向数据分析,考克斯模型||指标一路变坏的人先退出了，剩下的看着越来越好。指标和生死，要放在一起算。
+限制平均生存时间|Restricted mean survival time|2011|罗伊斯顿、帕马、魏立人|法|restricted mean survival;rmst|卡普兰–迈耶曲线|考克斯模型|“危险比 0.7”没人听得懂。换成“五年里平均多活四个月”，就懂了。

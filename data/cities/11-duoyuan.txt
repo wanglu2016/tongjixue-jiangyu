@@ -1,0 +1,23 @@
+多元正态分布|Multivariate normal|1886|布拉维、高尔顿、迪克森|型|multivariate normal;bivariate normal;multivariate gaussian;multinormal|正态曲线||父母的身高和孩子的身高画在一张表上，数目相同的格子连起来，是一圈套一圈的椭圆。
+主成分分析|Principal component analysis|1901|皮尔逊、霍特林|法|principal component;principal components analysis|相关,最小二乘法||一团豆芽似的点，哪个方向拉得最长？把二十个变量压成两根轴，丢掉的尽量少。
+威沙特分布|Wishart distribution|1928|威沙特|型|wishart|多元正态分布,卡方分布||一个样本方差照卡方走，一整张协方差表照什么走？
+霍特林 T²|Hotelling's T-squared|1931|霍特林|法|hotelling t|t 检验,威沙特分布||身高、体重、血压一起比，不要分三次。
+判别分析|Discriminant analysis|1936|费希尔|法|discriminant analysis;linear discriminant;discriminant function|方差分析,多元正态分布||量了花瓣和花萼，怎样加加减减，能把两种鸢尾分得最开？
+鸢尾花|Iris data|1936|安德森、费希尔|数|iris data;iris dataset;iris flower|判别分析||150 朵花，三种，四个尺寸。植物学家安德森在加斯佩半岛的草地上一朵朵量的，九十年来每个学分类的人都从它开始。
+马氏距离|Mahalanobis distance|1936|马哈拉诺比斯|念|mahalanobis|相关,多元正态分布||一米九、五十公斤，单看哪个都不算怪，合起来很怪。量距离要把相关算进去。
+典型相关|Canonical correlation|1936|霍特林|法|canonical correlation|相关,主成分分析||一边是读书算数的成绩，一边是体能，两组东西之间最紧的那根绳子在哪里？
+低秩近似|Low-rank approximation|1936|埃卡特、扬|理|singular value decomposition;low rank approximation;low rank matrix;reduced rank|主成分分析||一张大表，用几行几列的乘积去凑，凑得最像的是哪一个？推荐电影的算法从这里来。
+多维尺度|Multidimensional scaling|1952|托格森、克鲁斯卡尔|法|multidimensional scaling|马氏距离,低秩近似||只告诉你城市两两之间多远，它能把地图画出来，只是分不清南北。
+系统聚类|Hierarchical clustering|1963|沃德、索卡尔、斯尼思|法|cluster analysis;hierarchical clustering;hierarchical cluster;agglomerative|马氏距离||最像的两个先并成一家，一家家并上去，画出来是一棵倒长的树。
+K 均值|k-means|1957|斯坦豪斯、劳埃德、麦奎因|法|k means|取平均||先随便插 K 面旗，各人投奔最近的一面；旗子移到人群正中，再投奔一次，直到没人动。
+双标图|Biplot|1971|加布里埃尔|图|biplot|主成分分析||行是点，列是箭头，一张表的人和事画在同一张图上。
+高斯图模型|Gaussian graphical model|1972|登普斯特|型|graphical model;covariance selection;conditional independence;concentration matrix|多元正态分布||两个变量看着相关，知道了第三个，就不相关了？那它们之间就不画线。
+对应分析|Correspondence analysis|1973|本泽克里|法|correspondence analysis|卡方检验,主成分分析||职业和口味的一张大表，画成一张地图。布迪厄拿它画出了法国人的品味。
+投影寻踪|Projection pursuit|1974|弗里德曼、图基|法|projection pursuit|主成分分析||拿手电从各个方向照一团高维的点，找影子最有意思的那一面。
+成分数据|Compositional data|1982|艾奇逊|型|compositional data;log ratio transformation;logratio|虚假相关||百分比加起来总是一百，一个多了，别的只好少。先取比值的对数，再谈相关。
+统计形状分析|Statistical shape analysis|1984|肯德尔、布克斯坦|法|shape analysis;procrustes;landmark data|主成分分析||把位置、大小、方向都去掉，剩下的才叫形状。颅骨和手写数字都能这样比。
+切片逆回归|Sliced inverse regression|1991|李克昭|法|sliced inverse regression;sufficient dimension reduction;central subspace|主成分分析,多元回归||倒过来想：别问 x 怎样决定 y，按 y 切成片，看每片里 x 的中心往哪边挪。
+基于模型的聚类|Model-based clustering|1993|班菲尔德、拉夫特里|法|model based clustering|混合分布,EM 算法,贝叶斯信息准则||分几类、什么形状，不再凭眼睛，交给似然去比。
+独立成分分析|Independent component analysis|1994|科蒙|法|independent component analysis;blind source separation|主成分分析,峰度||鸡尾酒会上几个人同时说话，几支话筒录下来，能把每个人的声音拆开。
+随机矩阵|Random matrix theory|1967|马尔琴科、帕斯图尔|理|marchenko pastur;random matri*;spiked covariance|威沙特分布||变量和样本一样多的时候，纯噪声的主成分也会大得像真的。这条曲线告诉你噪声能大到哪里。
+大协方差阵估计|Covariance shrinkage|2004|勒杜瓦、沃尔夫|法|ledoit wolf;covariance matrix estimat*;large covariance;precision matrix;sparse covariance|斯坦因悖论,随机矩阵||五百只股票，一年二百五十天，算出的协方差阵根本不能用。往一个简单的样子缩一缩就好了。
