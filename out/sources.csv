@@ -1,0 +1,858 @@
+id,display_name,issn_l,type,works_count,cited_by_count,h
+https://openalex.org/S4210201558,Proceedings of the Royal Society of Medicine,0035-9157,journal,36912,121920,100
+https://openalex.org/S4363604083,AEA Randomized Controlled Trials,,repository,36870,7963,36
+https://openalex.org/S24688465,Physica A Statistical Mechanics and its Applications,0378-4371,journal,33626,736880,235
+https://openalex.org/S133646729,Microelectronics Reliability,0026-2714,journal,31108,206958,133
+https://openalex.org/S4306463862,Royal Society of Chemistry eBooks,,ebook platform,29085,157985,150
+https://openalex.org/S4394736638,Journal of the American Statistical Association,0162-1459,journal,22133,2408993,632
+https://openalex.org/S4210224030,"Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics",1063-651X,journal,21312,1025394,326
+https://openalex.org/S129317210,Transactions of the Royal Society of Tropical Medicine and Hygiene,0035-9203,journal,20163,406525,179
+https://openalex.org/S49645005,Journal of the Royal Society of Medicine,0141-0768,journal,18501,210220,164
+https://openalex.org/S7407052775,Statistics Canada Dissemination,,repository,17131,2076,15
+https://openalex.org/S55189604,Statistics in Medicine,0277-6715,journal,14523,677076,307
+https://openalex.org/S128350725,Communication in Statistics- Theory and Methods,0361-0926,journal,14343,159391,123
+https://openalex.org/S7407050822,The Broad Institute - Data Science Platform,,repository,13673,161,3
+https://openalex.org/S4210180650,Springer proceedings in mathematics & statistics,2194-1009,book series,12389,36604,50
+https://openalex.org/S202403813,Reliability Engineering & System Safety,0951-8320,journal,11974,459512,226
+https://openalex.org/S185067381,Journal of Statistical Physics,0022-4715,journal,11712,350666,212
+https://openalex.org/S8265502,Biometrics,0006-341X,journal,11324,1153771,404
+https://openalex.org/S9424914,Statistics & Probability Letters,0167-7152,journal,10538,123478,105
+https://openalex.org/S39307421,Technological Forecasting and Social Change,0040-1625,journal,10268,598075,293
+https://openalex.org/S4210212881,Proceedings of the Royal Society of London A Mathematical and Physical Sciences,0080-4630,journal,10219,739398,335
+https://openalex.org/S172180718,Biometrika,0006-3444,journal,9805,872189,353
+https://openalex.org/S985303,Technometrics,0040-1706,journal,9144,1435345,494
+https://openalex.org/S97042997,Jahrbücher für Nationalökonomie und Statistik,0021-4027,journal,9113,16835,46
+https://openalex.org/S4306419646,International Conference on Machine Learning and Cybernetics,,conference,8555,47590,65
+https://openalex.org/S4210177916,Philosophical Transactions of the Royal Society of London,0261-0523,journal,8543,84753,109
+https://openalex.org/S148561398,Scientometrics,0138-9130,journal,8536,323101,198
+https://openalex.org/S25707077,Journal of Statistical Planning and Inference,0378-3758,journal,8346,143058,120
+https://openalex.org/S87725633,IEEE Transactions on Reliability,0018-9529,journal,8314,189009,163
+https://openalex.org/S132362803,Computational Statistics & Data Analysis,0167-9473,journal,7969,224719,177
+https://openalex.org/S180061323,The Review of Economics and Statistics,0034-6535,journal,7654,713534,367
+https://openalex.org/S4210221721,World statistics pocketbook,2411-8915,book series,7634,703,9
+https://openalex.org/S160779208,Journal of Applied Probability,0021-9002,journal,7614,145819,134
+https://openalex.org/S153329750,Communications in Statistics - Simulation and Computation,0361-0918,journal,7372,79147,89
+https://openalex.org/S95464858,Econometrica,0012-9682,journal,7338,1682676,551
+https://openalex.org/S4179095,The American Statistician,0003-1305,journal,7322,243993,205
+https://openalex.org/S4306509389,Encyclopedia of Statistical Sciences,,journal,7092,52488,76
+https://openalex.org/S4306534814,Wiley StatsRef: Statistics Reference Online,,journal,7000,32633,63
+https://openalex.org/S4306401328,"The Royal Society of Chemistry’s Journals, Books and Databases (The Royal Society of Chemistry)",,repository,6864,957,10
+https://openalex.org/S4210188905,Wiley series in probability and statistics,1940-6347,book series,6765,416355,211
+https://openalex.org/S161248890,Risk Analysis,0272-4332,journal,6721,281578,214
+https://openalex.org/S126457381,Biometrical Journal,0323-3847,journal,6655,79355,101
+https://openalex.org/S182850260,Stochastic Processes and their Applications,0304-4149,journal,6608,129291,130
+https://openalex.org/S127742747,Journal of Econometrics,0304-4076,journal,6484,735876,341
+https://openalex.org/S119757635,The Annals of Statistics,0090-5364,journal,6432,689766,321
+https://openalex.org/S69755223,Chemometrics and Intelligent Laboratory Systems,0169-7439,journal,6414,221036,178
+https://openalex.org/S167943036,Journal of Statistical Mechanics Theory and Experiment,1742-5468,journal,6392,161917,136
+https://openalex.org/S4210238090,IEEE International Reliability Physics Symposium proceedings,0735-0791,conference,6036,67603,86
+https://openalex.org/S188551233,Journal of Statistical Computation and Simulation,0094-9655,journal,5978,73755,95
+https://openalex.org/S3006142753,Proceedings of the Royal Society of London,0370-1662,journal,5850,41268,75
+https://openalex.org/S133905466,Journal of Multivariate Analysis,0047-259X,journal,5570,138846,138
+https://openalex.org/S134988049,Econometric Reviews,0747-4938,journal,5530,68386,106
+https://openalex.org/S165633816,Quality and Reliability Engineering International,0748-8017,journal,5497,69949,89
+https://openalex.org/S177771411,Theory of Probability and Its Applications,0040-585X,journal,5324,81891,105
+https://openalex.org/S105693234,Probability Theory and Related Fields,0178-8051,journal,5266,184035,168
+https://openalex.org/S4210183264,Royal Society of Health Journal,0035-9130,journal,5259,4462,24
+https://openalex.org/S167117542,Journal of Applied Statistics,0266-4763,journal,5258,81150,101
+https://openalex.org/S4210220452,Proceedings of the Royal Society of Edinburgh,0370-1646,journal,5194,16381,48
+https://openalex.org/S180803011,Advances in Applied Probability,0001-8678,journal,5105,100746,131
+https://openalex.org/S40212770,The Annals of Probability,0091-1798,journal,4873,210167,187
+https://openalex.org/S5762857,The Annals of Mathematical Statistics,0003-4851,journal,4756,396587,268
+https://openalex.org/S4210171405,Proceedings of the Royal Society of Edinburgh Section A Mathematics,0308-2105,journal,4573,66583,100
+https://openalex.org/S2764642956,Journal of the Royal Statistical Society Series C (Applied Statistics),0035-9254,journal,4572,207129,193
+https://openalex.org/S4306420871,SIAM International Conference on Data Mining,,conference,4510,67260,123
+https://openalex.org/S4210219149,National accounts statistics : main aggregates and detailed tables,0259-3025,book series,4391,892,12
+https://openalex.org/S84962792,Controlled Clinical Trials,0197-2456,journal,4345,148755,126
+https://openalex.org/S21438581,Biometric Technology Today,0969-4765,journal,4245,3431,24
+https://openalex.org/S186480540,Psychometrika,0033-3123,journal,4234,401095,223
+https://openalex.org/S145009937,Journal of the Royal Statistical Society Series B (Statistical Methodology),1369-7412,journal,4225,756916,308
+https://openalex.org/S2764952351,Journal of the Institute of Actuaries,0020-2681,journal,4119,8562,39
+https://openalex.org/S185328345,Journal of the Royal Statistical Society Series A (Statistics in Society),0964-1998,journal,4092,204993,181
+https://openalex.org/S63040059,Contemporary Clinical Trials,1551-7144,journal,4086,78308,93
+https://openalex.org/S4363608767,ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD),,conference,4053,36169,75
+https://openalex.org/S62148650,Machine Learning,0885-6125,journal,3928,607740,255
+https://openalex.org/S4210171523,"Proceedings, annual Reliability and Maintainability Symposium/Proceedings. Annual Reliability and Maintainability Symposium",0149-144X,conference,3872,21728,51
+https://openalex.org/S81024170,Stochastic Environmental Research and Risk Assessment,1436-3240,journal,3830,90871,107
+https://openalex.org/S39841227,International Journal of Forecasting,0169-2070,journal,3741,269997,191
+https://openalex.org/S4210188322,Proceedings of the Royal Society of London Series A Containing Papers of a Mathematical and Physical Character,0950-1207,journal,3658,173932,165
+https://openalex.org/S203100778,Weather and Forecasting,0882-8156,journal,3591,139606,156
+https://openalex.org/S4210239914,Journal of the Royal Statistical Society Series A (General),0035-9238,journal,3565,401889,261
+https://openalex.org/S4210230868,Special publication - Royal Society of Chemistry/Special publication,0260-6291,book series,3519,13977,45
+https://openalex.org/S166831694,Journal of Quality Technology,0022-4065,journal,3484,130090,162
+https://openalex.org/S13624874,Quality Engineering,0898-2112,journal,3466,32344,68
+https://openalex.org/S4387290649,Journal and proceedings of the Royal Society of New South Wales,0035-9173,journal,3454,9013,29
+https://openalex.org/S989097277,Annals of the Institute of Statistical Mathematics,0020-3157,journal,3434,68832,94
+https://openalex.org/S4393917997,"TPM Testing, psychometrics, methodology in applied psychology",1972-6325,journal,3417,7,1
+https://openalex.org/S2764528117,International Journal for Population Data Science,2399-4908,journal,3353,4895,28
+https://openalex.org/S4393918563,IEEE ... International Conference on Data Mining workshops,2375-9259,conference,3315,34095,67
+https://openalex.org/S2764999920,International Journal of Machine Learning and Cybernetics,1868-8071,journal,3295,54412,87
+https://openalex.org/S18095783,Journal of Business and Economic Statistics,0735-0015,journal,3287,258459,227
+https://openalex.org/S61773069,Journal of Chemometrics,0886-9383,journal,3278,93236,130
+https://openalex.org/S4210190993,Monthly bulletin of statistics,0041-7432,book series,3271,216,5
+https://openalex.org/S4210181956,Philosophical Transactions of the Royal Society of London Series A Mathematical and Physical Sciences,0080-4614,journal,3236,196070,195
+https://openalex.org/S150263959,Statistical Methods in Medical Research,0962-2802,journal,3173,116339,139
+https://openalex.org/S8523651,Economie et Statistique / Economics and Statistics,0336-1454,journal,3168,26032,59
+https://openalex.org/S4210206909,Papers and proceedings of the Royal Society of Tasmania,0080-4703,journal,3040,10404,35
+https://openalex.org/S4210168925,Journal Of The Royal Statistical Society,0952-8385,journal,3020,70053,97
+https://openalex.org/S97293958,Metrika,0026-1335,journal,2974,28540,70
+https://openalex.org/S7407088418,ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD),,conference,2943,454193,284
+https://openalex.org/S4210230340,Lecture notes in statistics,0930-0325,book series,2924,87333,125
+https://openalex.org/S9093621,The Annals of Applied Probability,1050-5164,journal,2913,102339,136
+https://openalex.org/S122161766,Journal of Forecasting,0277-6693,journal,2908,68189,116
+https://openalex.org/S4210194094,"Studies in classification, data analysis, and knowledge organization",1431-8814,book series,2898,21036,62
+https://openalex.org/S17395904,International Statistical Review,0306-7734,journal,2863,110866,146
+https://openalex.org/S128536549,IEEE Transactions on Device and Materials Reliability,1530-4388,journal,2830,47964,90
+https://openalex.org/S181633058,Electronic Journal of Probability,1083-6489,journal,2806,39397,72
+https://openalex.org/S4210191701,"Philosophical transactions of the Royal Society of London. Series B, Biological sciences",0080-4622,journal,2769,216158,197
+https://openalex.org/S152229401,Statistica Neerlandica,0039-0402,journal,2744,27875,70
+https://openalex.org/S4210184815,Statistical Papers,0932-5026,journal,2714,28921,63
+https://openalex.org/S5437875,Statistics and Computing,0960-3174,journal,2700,121427,122
+https://openalex.org/S81159284,International Journal of Quality & Reliability Management,0265-671X,journal,2697,97650,136
+https://openalex.org/S4306558738,農林統計調査,,journal,2686,4,1
+https://openalex.org/S49389958,Econometric Theory,0266-4666,journal,2672,97892,138
+https://openalex.org/S2764763431,Transactions of the Royal Society of Edinburgh,0080-4568,journal,2667,29111,67
+https://openalex.org/S73550732,Statistics,0233-1888,journal,2659,23460,58
+https://openalex.org/S7407051513,Research Data Centres of the Statistical Offices of the Federation and the Federal States,,repository,2649,97,2
+https://openalex.org/S4210205343,International trade statistics yearbook,1010-447X,book series,2627,271,5
+https://openalex.org/S56946555,Journal of Biopharmaceutical Statistics,1054-3406,journal,2615,34001,71
+https://openalex.org/S85739584,Journal of Applied Econometrics,0883-7252,journal,2594,200317,188
+https://openalex.org/S8097788,Waves in Random and Complex Media,1745-5030,journal,2584,35172,65
+https://openalex.org/S4363608926,"International Conference on Availability, Reliability and Security (ARES)",,conference,2580,29679,60
+https://openalex.org/S76159266,Journal of Computational and Graphical Statistics,1061-8600,journal,2577,127283,140
+https://openalex.org/S125980181,Scandinavian Actuarial Journal,0346-1238,journal,2569,33991,80
+https://openalex.org/S2765066495,Journal of the Royal Statistical Society Series D (The Statistician),0039-0526,journal,2534,197566,176
+https://openalex.org/S4210218255,Korean Journal of Applied Statistics,1225-066X,journal,2501,1561,10
+https://openalex.org/S64250036,Multivariate Behavioral Research,0027-3171,journal,2491,185826,167
+https://openalex.org/S4210224318,Canadian Journal of Statistics,0319-5724,journal,2478,41518,85
+https://openalex.org/S92565720,Oxford Bulletin of Economics and Statistics,0305-9049,journal,2463,142970,142
+https://openalex.org/S4210187552,Springer series in statistics,0172-7397,book series,2449,371524,185
+https://openalex.org/S17114410,Environmetrics,1099-095X,journal,2428,47237,87
+https://openalex.org/S172538041,Bernoulli,1350-7265,journal,2423,63019,100
+https://openalex.org/S65748003,Transactions of the Royal Society of South Africa,0035-919X,journal,2399,19925,57
+https://openalex.org/S206595242,Journal of Time Series Analysis,0143-9782,journal,2379,73798,111
+https://openalex.org/S59378366,Clinical Trials,1740-7745,journal,2377,47756,92
+https://openalex.org/S202064188,Cataloging & Classification Quarterly,0163-9374,journal,2372,11936,38
+https://openalex.org/S23873141,Journal of Theoretical Probability,0894-9840,journal,2364,28386,63
+https://openalex.org/S4306556774,統計,,journal,2351,4,1
+https://openalex.org/S59667848,Random Structures and Algorithms,1042-9832,journal,2344,53839,101
+https://openalex.org/S4210178996,Livre de poche des statistiques mondiales,2664-2867,book series,2310,24,2
+https://openalex.org/S8500805,Computational Statistics,0943-4062,journal,2301,31426,69
+https://openalex.org/S4306419645,International Conference on Machine Learning and Applications,,conference,2264,16945,54
+https://openalex.org/S21590941,Journal of Machinery Manufacture and Reliability,1052-6188,journal,2264,6338,24
+https://openalex.org/S31195892,Stochastic Analysis and Applications,0736-2994,journal,2253,25516,61
+https://openalex.org/S4306533205,Transient Name Server Classification Report,,journal,2244,15,2
+https://openalex.org/S4363607923,"International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)",,conference,2238,13620,44
+https://openalex.org/S997959834,Electronic Journal of Statistics,1935-7524,journal,2237,37114,76
+https://openalex.org/S189810516,Probabilistic Engineering Mechanics,0266-8920,journal,2185,62613,110
+https://openalex.org/S112778392,The Annals of Applied Statistics,1932-6157,journal,2174,68610,113
+https://openalex.org/S4210198931,Wiadomości Statystyczne The Polish Statistician,0043-518X,journal,2165,3277,15
+https://openalex.org/S12967704,Statistical Science,0883-4237,journal,2160,176886,178
+https://openalex.org/S4210177441,Journal of the Royal Society of Health,0264-0325,journal,2149,7652,37
+https://openalex.org/S2764911580,Communications for Statistical Applications and Methods,1225-9500,journal,2105,4624,22
+https://openalex.org/S4306514067,International Journal of Statistics and Applied Mathematics,2456-1452,journal,2079,1356,12
+https://openalex.org/S57173539,Teaching Statistics,0141-982X,journal,2079,6583,33
+https://openalex.org/S4210188813,Mathematical Statistician and Engineering Applications,2094-0343,journal,2055,343,6
+https://openalex.org/S69248470,Journal of the Royal Society of New Zealand,0303-6758,journal,2028,34256,71
+https://openalex.org/S4306419644,International Conference on Machine Learning,,conference,2001,203494,197
+https://openalex.org/S4363607906,IEEE International Conference on Machine Learning and Applications (ICMLA),,conference,1996,27159,64
+https://openalex.org/S2737056322,Экономические и социальные перемены факты тенденции прогноз / Economic and social changes facts trends forecast,2307-0331,journal,1989,4966,21
+https://openalex.org/S178929932,Applied Stochastic Models in Business and Industry,1524-1904,journal,1986,20505,56
+https://openalex.org/S4210222836,Statistical yearbook,0082-8459,book series,1974,646,12
+https://openalex.org/S4306542286,中国计量,,journal,1942,0,0
+https://openalex.org/S72071028,Scandinavian Journal of Statistics,0303-6898,journal,1919,73184,95
+https://openalex.org/S23408671,Statistica Sinica,1017-0405,journal,1903,19755,57
+https://openalex.org/S2764706862,Journal of Statistics and Management Systems,0972-0510,journal,1875,8039,32
+https://openalex.org/S7407050747,European Centre for Medium-Range Weather Forecasts,,repository,1874,13257,36
+https://openalex.org/S190099528,British Journal of Mathematical and Statistical Psychology,0007-1102,journal,1869,65414,108
+https://openalex.org/S4363604199,The International Encyclopedia of Revolution and Protest,,journal,1855,430,8
+https://openalex.org/S4210228960,Annales de l Institut Henri Poincaré Probabilités et Statistiques,0246-0203,journal,1848,31587,75
+https://openalex.org/S4210230490,Statistics and Applications,2325-2251,journal,1829,528,6
+https://openalex.org/S2764812930,International Journal of Applied Mathematics & Statistics/International journal of applied mathematics and statistics,0973-1377,journal,1823,2126,15
+https://openalex.org/S40727808,Earth and Environmental Science Transactions of the Royal Society of Edinburgh,0263-5933,journal,1823,48078,99
+https://openalex.org/S141766756,Pharmaceutical Statistics,1539-1604,journal,1815,29528,61
+https://openalex.org/S4210222172,Springer texts in statistics,1431-875X,book series,1808,71789,95
+https://openalex.org/S4210176427,IEEE Design and Test,2168-2356,journal,1803,11883,48
+https://openalex.org/S7291079,Combinatorics Probability Computing,0963-5483,journal,1769,32525,75
+https://openalex.org/S4210233445,Eksploatacja i Niezawodnosc - Maintenance and Reliability,1507-2711,journal,1761,13173,39
+https://openalex.org/S4210167918,Proceedings of the Royal Society of London Series B Containing Papers of a Biological Character,0950-1193,journal,1740,41971,84
+https://openalex.org/S7407087147,IEEE International Workshop on Machine Learning for Signal Processing (MLSP),,conference,1708,14151,44
+https://openalex.org/S87494164,Electronic Communications in Probability,1083-589X,journal,1698,17649,51
+https://openalex.org/S4210191741,Medizinische Informatik und Statistik,0342-4103,book series,1694,2167,16
+https://openalex.org/S4306503685,Atest,,journal,1693,118,4
+https://openalex.org/S203441484,Probability in the Engineering and Informational Sciences,0269-9648,journal,1689,19835,60
+https://openalex.org/S4306523729,European Safety and Reliability Conference (ESREL),,conference,1687,2059,13
+https://openalex.org/S4210188591,Hacettepe Journal of Mathematics and Statistics,1303-5010,journal,1681,7682,33
+https://openalex.org/S2764853673,Calcutta Statistical Association Bulletin,0008-0683,journal,1677,5449,27
+https://openalex.org/S4210212543,Journal of the Australian Mathematical Society Series A Pure Mathematics and Statistics,0263-6115,journal,1669,16886,53
+https://openalex.org/S167961193,Journal of Statistical Software,1548-7660,journal,1652,496290,230
+https://openalex.org/S2764819467,Contemporary Clinical Trials Communications,2451-8654,journal,1647,15390,41
+https://openalex.org/S4210224994,Springer series in reliability engineering,1614-7839,book series,1633,10411,46
+https://openalex.org/S4306509329,Encyclopedia of Biometrics,,journal,1626,5138,22
+https://openalex.org/S190140075,Biostatistics,1465-4644,journal,1615,97858,129
+https://openalex.org/S2764412775,Statistics Optimization & Information Computing,2310-5070,journal,1600,4140,24
+https://openalex.org/S157569606,Journal of nonparametric statistics,1026-7654,journal,1599,21479,61
+https://openalex.org/S44484883,Biometrische Zeitschrift,0006-3452,journal,1569,14807,54
+https://openalex.org/S4210232279,Communications Faculty Of Science University of Ankara Series A1Mathematics and Statistics,1303-5991,journal,1538,3771,23
+https://openalex.org/S94688346,Methodology And Computing In Applied Probability,1387-5841,journal,1538,15841,51
+https://openalex.org/S4363608885,ACM International Conference on Web Search and Data Mining (WSDM),,conference,1503,89232,139
+https://openalex.org/S4210200687,Machine Learning Science and Technology,2632-2153,journal,1503,18361,55
+https://openalex.org/S2764463436,North American Actuarial Journal,1092-0277,journal,1490,24991,72
+https://openalex.org/S4386621846,International Journal of Artificial Intelligence and Machine Learning,2789-2557,journal,1486,237,8
+https://openalex.org/S2764680059,Statistical Journal of the IAOS,1874-7655,journal,1482,6104,30
+https://openalex.org/S24165732,Test,1133-0686,journal,1481,27884,64
+https://openalex.org/S88220793,The Stata Journal Promoting communications on statistics and Stata,1536-867X,journal,1468,120252,155
+https://openalex.org/S4210230369,Australian Journal of Statistics,0004-9581,journal,1468,12424,50
+https://openalex.org/S44500590,Handbook of statistics,0169-7161,book series,1448,28730,78
+https://openalex.org/S121920818,Data Mining and Knowledge Discovery,1384-5810,journal,1423,117228,143
+https://openalex.org/S4210230073,IEEE International Integrated Reliability Workshop final report,1930-8841,conference,1422,4723,22
+https://openalex.org/S4210179561,Cancer Research Statistics and Treatment,2590-3225,journal,1409,5500,29
+https://openalex.org/S170765028,Stochastic Models,0882-0287,journal,1392,23183,67
+https://openalex.org/S4210206610,Advances in data mining and database management book series,2327-1981,book series,1388,5460,29
+https://openalex.org/S4306509331,Encyclopedia of Biostatistics,,journal,1375,11699,43
+https://openalex.org/S4306513849,International Encyclopedia of Statistical Science,,journal,1354,15856,47
+https://openalex.org/S4210194518,Forecasting,2571-9394,journal,1351,5233,34
+https://openalex.org/S4363606990,IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW),,conference,1350,5324,27
+https://openalex.org/S2739160758,Statistics and Economics,2500-3925,journal,1324,1528,13
+https://openalex.org/S183395141,Transport Theory and Statistical Physics,0041-1450,journal,1323,13473,51
+https://openalex.org/S4210201415,Proceedings of the Institution of Mechanical Engineers Part O Journal of Risk and Reliability,1748-006X,journal,1320,13716,42
+https://openalex.org/S105764114,Australian & New Zealand Journal of Statistics,1369-1473,journal,1317,16117,54
+https://openalex.org/S4210239219,Proceedings of the ISCIE International Symposium on Stochastic Systems Theory and its Applications,2188-4730,journal,1316,1567,14
+https://openalex.org/S5407051256,International Journal of Data Science and IoT Management System,3068-272X,journal,1313,28,3
+https://openalex.org/S18122089,International Journal of Reliability Quality and Safety Engineering,0218-5393,journal,1303,9917,38
+https://openalex.org/S4210195017,International Journal of Data Science and Analytics,2364-415X,journal,1302,13610,52
+https://openalex.org/S4210167489,Abstracts of the Papers Printed in the Philosophical Transactions of the Royal Society of London,0365-5695,journal,1295,3619,27
+https://openalex.org/S180782769,Journal of Modern Applied Statistical Methods,1538-9472,journal,1282,16896,54
+https://openalex.org/S118988714,Journal of Machine Learning Research,1532-4435,journal,1269,152101,122
+https://openalex.org/S4210189360,Bulletin of the Oxford University Institute of Economics & Statistics,0140-5543,journal,1265,3717,26
+https://openalex.org/S4394708380,Scientific Journal of Actuarial Finance and Accounting,2181-1865,journal,1263,2,1
+https://openalex.org/S2764401795,Journal of Statistical Theory and Practice,1559-8608,journal,1260,6986,30
+https://openalex.org/S4210177143,Contributions to statistics,1431-1968,book series,1255,7394,32
+https://openalex.org/S4363608085,"IEEE International Conference on Software Quality, Reliability and Security Companion (QRS-C)",,conference,1254,5170,26
+https://openalex.org/S4306419781,"International Conference on Quality, Reliability, Risk, Maintenance, and Safety Engineering",,conference,1243,2842,18
+https://openalex.org/S4306524309,Proceedings of the Royal Society of London Series I,,journal,1235,55,3
+https://openalex.org/S4210170288,Proceedings of the Royal Society of Queensland,0080-469X,journal,1225,3617,21
+https://openalex.org/S7407087401,IEEE International Conference on High Performance Computing and Communications; IEEE International Conference on Smart City; IEEE International Conference on Data Science and Systems (HPCC/SmartCity/DSS),,conference,1214,7994,32
+https://openalex.org/S83624231,Software Testing Verification and Reliability,0960-0833,journal,1213,21638,68
+https://openalex.org/S53032298,Statistica,0390-590X,journal,1213,4618,28
+https://openalex.org/S155615518,Statistical Methods & Applications,1121-9130,journal,1211,12000,48
+https://openalex.org/S7407087926,"International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)",,conference,1207,728,9
+https://openalex.org/S185969502,Journal of Agricultural Biological and Environmental Statistics,1085-7117,journal,1206,28759,72
+https://openalex.org/S4210228228,International Trade by Commodity Statistics,1028-8376,journal,1187,409,9
+https://openalex.org/S4363604338,OECD Tax Statistics,,repository,1183,156,4
+https://openalex.org/S4306542192,中国统计,,journal,1180,0,0
+https://openalex.org/S43170165,Environmental and Ecological Statistics,1352-8505,journal,1171,24435,71
+https://openalex.org/S86794028,Journal of the Korean Statistical Society,1226-3192,journal,1153,7038,32
+https://openalex.org/S4210196311,Przegląd Statystyczny Statistical Review,0033-2372,journal,1152,2043,17
+https://openalex.org/S4363608340,IEEE International Conference on Data Science and Advanced Analytics (DSAA),,conference,1131,14626,44
+https://openalex.org/S2764518860,Annals of Economics and Statistics,1968-3863,journal,1131,7689,41
+https://openalex.org/S4306463834,Random House eBooks,,ebook platform,1124,8445,39
+https://openalex.org/S4210196070,Health Risk Analysis,2308-1155,journal,1119,5766,23
+https://openalex.org/S2764849349,International Journal of Machine Learning and Computing,2010-3700,journal,1119,11597,47
+https://openalex.org/S2764563884,Journal of the Staple Inn Actuarial Society,0020-269X,journal,1117,1184,17
+https://openalex.org/S47982532,International Journal of Business Intelligence and Data Mining,1743-8187,journal,1112,3904,27
+https://openalex.org/S4210179837,Revenue statistics,2522-7696,journal,1110,407,10
+https://openalex.org/S4306551390,日本統計学会誌,0389-5602,journal,1110,468,7
+https://openalex.org/S4306419788,"International Conference on Reliability, Maintainability and Safety",,conference,1108,2178,17
+https://openalex.org/S4363607881,IEEE International Conference on Data Science and Computer Application (ICDSCA),,conference,1105,1086,11
+https://openalex.org/S7407088489,ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD),,conference,1105,101396,143
+https://openalex.org/S4210198113,Statistiques des recettes publiques,2522-7084,journal,1101,14,2
+https://openalex.org/S4393919937,International Historical Statistics,2947-1583,journal,1099,236,4
+https://openalex.org/S127898559,Bayesian Analysis,1931-6690,journal,1098,42028,77
+https://openalex.org/S4306509369,Encyclopedia of Machine Learning and Data Mining,,journal,1098,15402,34
+https://openalex.org/S53135262,Journal of Educational and Behavioral Statistics,1076-9986,journal,1093,55489,97
+https://openalex.org/S15530466,Stochastics and Dynamics,0219-4937,journal,1091,9792,41
+https://openalex.org/S2765051288,Statistics & Risk Modeling,0721-2631,journal,1087,7903,40
+https://openalex.org/S4363608379,"International Conference on Image Processing, Computer Vision and Machine Learning (ICICML)",,conference,1080,1000,11
+https://openalex.org/S2764453775,Transactions of the Faculty of Actuaries,0071-3686,journal,1067,1344,15
+https://openalex.org/S4210195052,Energy statistics yearbook,0256-6400,book series,1053,223,8
+https://openalex.org/S73028643,Journal of Classification,0176-4268,journal,1052,43366,81
+https://openalex.org/S152786945,Stochastics,1744-2508,journal,1042,9477,41
+https://openalex.org/S104563881,Statistics in Biopharmaceutical Research,1946-6315,journal,1034,7728,38
+https://openalex.org/S4210231358,"Statistical papers - United Nations. Series A, Population and vital statistics report",0251-0030,book series,1024,9570,29
+https://openalex.org/S4210221998,SpringerBriefs in statistics,2191-544X,book series,1021,5089,28
+https://openalex.org/S62969111,Data Science Journal,1683-1470,journal,1019,13682,49
+https://openalex.org/S2764900385,British Actuarial Journal,1357-3217,journal,1018,6763,38
+https://openalex.org/S2597085352,Frontiers in Applied Mathematics and Statistics,2297-4687,journal,1010,7342,36
+https://openalex.org/S193530623,Studies in Nonlinear Dynamics and Econometrics,1081-1826,journal,1007,14689,54
+https://openalex.org/S207478012,Infinite Dimensional Analysis Quantum Probability and Related Topics,0219-0257,journal,1005,9974,41
+https://openalex.org/S2764553900,Journal of Data Science,1680-743X,journal,998,11118,43
+https://openalex.org/S35771696,International Journal of Data Mining and Bioinformatics,1748-5673,journal,998,4919,29
+https://openalex.org/S4210170029,Annales d Économie et de Statistique,0769-489X,journal,993,12454,56
+https://openalex.org/S4306422623,IEEE International Conference on Data Science in Cyberspace,,conference,991,4414,27
+https://openalex.org/S4210208439,Proceedings of the Royal Society of Edinburgh Section B Biological Sciences,0269-7270,journal,989,12279,49
+https://openalex.org/S40788348,Statistical Analysis and Data Mining The ASA Data Science Journal,1932-1864,journal,984,13451,50
+https://openalex.org/S2765037494,Spatial Statistics,2211-6753,journal,972,14302,51
+https://openalex.org/S2764434389,Electronic Product Reliability and Environmental Testing,,journal,969,278,5
+https://openalex.org/S2765020946,China Measurement & Test,,journal,961,242,5
+https://openalex.org/S4210194552,Journal of the Statistical Society of London,0959-5341,journal,957,6747,28
+https://openalex.org/S2764571228,Publications of the American Statistical Association,1522-5437,journal,956,5188,26
+https://openalex.org/S2764923031,Journal of Statistics Applications & Probability,2090-8423,journal,946,3936,26
+https://openalex.org/S4210211374,Asian Journal of Probability and Statistics,2582-0230,journal,942,2290,15
+https://openalex.org/S4210213891,Machine Learning and Knowledge Extraction,2504-4990,journal,936,15836,55
+https://openalex.org/S182681858,International Journal of Nursing Terminologies and Classifications,1541-5147,journal,934,6203,38
+https://openalex.org/S2764450071,Weather and Climate Extremes,2212-0947,journal,929,40310,97
+https://openalex.org/S131510807,Random Operators and Stochastic Equations,0926-6364,journal,928,3627,23
+https://openalex.org/S4306509349,Encyclopedia of Environmetrics,,journal,922,5705,29
+https://openalex.org/S57081574,International Journal of Stochastic Analysis,2090-3332,journal,921,8819,40
+https://openalex.org/S4210181640,The Egyptian Statistical Journal/The Egyptian Statistical Journal ,0542-1748,journal,920,393,10
+https://openalex.org/S2764648832,Application of Statistics and Management,1002-1566,journal,920,487,7
+https://openalex.org/S4210198260,Journal of Health Informatics and Statistics,2465-8014,journal,919,1172,12
+https://openalex.org/S7407087566,IEEE International Symposium on Software Reliability Engineering (ISSRE),,conference,918,15846,59
+https://openalex.org/S2764794781,Open Journal of Statistics,2161-718X,journal,916,7351,30
+https://openalex.org/S4210187851,Proceedings of the Royal Society of London Series A Mathematical and Physical Sciences,0962-8444,journal,909,44755,96
+https://openalex.org/S4210211153,Revue de l Institut International de Statistique / Review of the International Statistical Institute,0373-1138,journal,909,50620,83
+https://openalex.org/S164609936,Reviews on Recent Clinical Trials,1574-8871,journal,906,10032,43
+https://openalex.org/S2764534899,Coal Quality Technology,,journal,899,140,4
+https://openalex.org/S2502110258,Statistics and Its Interface,1938-7989,journal,898,10648,41
+https://openalex.org/S4306509368,Encyclopedia of Machine Learning,,journal,897,9576,33
+https://openalex.org/S79505318,Journal of Official Statistics,0282-423X,journal,896,13172,50
+https://openalex.org/S2764549733,Pakistan Journal of Statistics and Operation Research,1816-2711,journal,896,6331,34
+https://openalex.org/S4210181992,SIAM Journal on Scientific and Statistical Computing,0196-5204,journal,888,79625,117
+https://openalex.org/S4210211172,"OECD factbook ... Economy, environmental and social statistics",1814-7364,book series,873,1389,17
+https://openalex.org/S7407089141,International Conference on Machine Learning and Computer Application (ICMLCA),,conference,871,549,8
+https://openalex.org/S2489169438,The R Journal,2073-4859,journal,864,57037,78
+https://openalex.org/S2914179669,Statistics in Transition New Series,1234-7655,journal,863,2774,21
+https://openalex.org/S4210228426,African statistical yearbook,0252-5488,book series,860,379,9
+https://openalex.org/S206848516,Wiley Interdisciplinary Reviews Computational Statistics,1939-0068,journal,857,53504,82
+https://openalex.org/S2765031200,IRAQI JOURNAL OF STATISTICAL SCIENCES,1680-855X,journal,857,372,8
+https://openalex.org/S143413576,Behaviormetrika,0385-7417,journal,854,7566,35
+https://openalex.org/S4210201048,Machine Learning with Applications,2666-8270,journal,850,15786,59
+https://openalex.org/S2739182701,Empiria Revista de metodología de ciencias sociales,1139-5737,journal,846,4396,28
+https://openalex.org/S2764702482,Advances and Applications in Statistics,0972-3617,journal,841,1041,12
+https://openalex.org/S4363608464,"International Conference on Cloud Computing, Data Science & Engineering (Confluence)",,conference,841,9431,39
+https://openalex.org/S7407086586,Global Reliability and Prognostics and Health Management Conference (PHM),,conference,837,367,5
+https://openalex.org/S2765029160,Safety and Reliability,0961-7353,journal,837,1622,19
+https://openalex.org/S7407087521,International Conference on Data Science and Network Security (ICDSNS),,conference,836,1382,15
+https://openalex.org/S4210215673,Reliability and Quality of Complex Systems,2307-4205,journal,834,287,5
+https://openalex.org/S2475542964,Quality Technology & Quantitative Management,1684-3703,journal,834,11326,42
+https://openalex.org/S172526255,Finance and Stochastics,0949-2984,journal,833,43310,107
+https://openalex.org/S4387281089,Innovative Economy Information Analytics Forecasts,2411-9520,journal,826,359,9
+https://openalex.org/S7407088508,International Conference on Machine Learning and Computing (ICMLC),,conference,825,4812,31
+https://openalex.org/S2505707916,Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery,1942-4787,journal,824,49886,97
+https://openalex.org/S33519306,Econometrics Journal,1368-4221,journal,820,42866,90
+https://openalex.org/S175432185,Stochastics and stochastics reports,1026-7794,journal,818,18060,60
+https://openalex.org/S2764493858,Mathematics and Statistics,2332-2071,journal,817,2511,20
+https://openalex.org/S4210175646,Quantitative geology and geostatistics,0924-1973,book series,813,9312,44
+https://openalex.org/S176610847,Journal of Mathematics and Statistics,1549-3644,journal,812,5198,30
+https://openalex.org/S2764755811,Studies in Economics and Econometrics,0379-6205,journal,807,3477,25
+https://openalex.org/S1040244895,Synthesis lectures on mathematics and statistics,1938-1743,book series,805,1493,19
+https://openalex.org/S4306420232,"International Symposium on VLSI Design, Automation and Test",,conference,794,3487,24
+https://openalex.org/S13415641,HIV Clinical Trials,1528-4336,journal,793,16658,62
+https://openalex.org/S4306418235,Educational Data Mining,,conference,791,8454,40
+https://openalex.org/S4210233003,Advanced studies in theoretical and applied econometrics,1570-5811,book series,789,16350,55
+https://openalex.org/S4363608552,"IEEE International Conference on Software Quality, Reliability and Security (QRS)",,conference,782,5554,29
+https://openalex.org/S7407086022,IEEE International Joint Conference on Biometrics (IJCB),,conference,781,10862,49
+https://openalex.org/S2764961556,National Center for Education Statistics,,journal,775,23619,76
+https://openalex.org/S2764411241,Austrian Journal of Statistics,1026-597X,journal,773,5286,32
+https://openalex.org/S4306556961,统计与决策,,journal,770,1,1
+https://openalex.org/S4210175968,OECD insurance statistics,2307-8421,book series,768,163,5
+https://openalex.org/S2765034841,Statistical Journal of the United Nations Economic Commission for Europe,0167-8000,journal,767,2747,21
+https://openalex.org/S167168624,Journal of Statistics Education,1069-1898,journal,766,17023,63
+https://openalex.org/S7407089317,International Conference on Probabilistic Methods Applied to Power Systems (PMAPS),,conference,758,5919,32
+https://openalex.org/S4363605119,Global Reliability and Prognostics and Health Management (PHM),,conference,757,1231,10
+https://openalex.org/S4387288692,Epidemiology Biostatistics and Public Health,2282-0930,journal,754,3056,23
+https://openalex.org/S62401924,Quarterly Publications of the American Statistical Association,1522-5445,journal,753,6245,34
+https://openalex.org/S77188613,Statistical Applications in Genetics and Molecular Biology,1544-6115,journal,749,38145,64
+https://openalex.org/S7407086647,International Conference on Artificial Intelligence and Machine Learning Applications Theme: Healthcare and Internet of Things (AIMLA),,conference,749,809,10
+https://openalex.org/S4306523770,Proceedings of the 30th European Safety and Reliability Conference and 15th Probabilistic Safety Assessment and Management Conference,,conference,746,1098,12
+https://openalex.org/S7407052527,Axiom Data Science,,repository,744,56,2
+https://openalex.org/S2764364946,CiiT international journal of data mining and knowledge engineering,0974-9683,journal,743,522,8
+https://openalex.org/S4210224189,International Conference on Scientific and Statistical Database Management,1551-6393,conference,738,11860,50
+https://openalex.org/S4210205552,Seminar Nasional Official Statistics,2722-1970,journal,737,1537,13
+https://openalex.org/S7407086073,International Conference on System Reliability and Safety (ICSRS),,conference,734,1868,15
+https://openalex.org/S4210214724,Philosophical Transactions of the Royal Society of London Series A Physical and Engineering Sciences,0962-8428,journal,733,30006,89
+https://openalex.org/S2764617761,International Journal of Statistics and Probability,1927-7032,journal,730,2778,23
+https://openalex.org/S4210184788,Journal of Scientometric Research,2320-0057,journal,725,3791,22
+https://openalex.org/S4306511929,Harvard Data Science Review,2644-2353,journal,725,8675,40
+https://openalex.org/S4210180656,OECD international direct investment statistics,2307-4361,book series,721,129,6
+https://openalex.org/S198850791,Theory of Probability and Mathematical Statistics,0094-9000,journal,719,2806,20
+https://openalex.org/S177980064,Reliability Engineering,0143-8174,journal,712,4599,31
+https://openalex.org/S2504380752,EPJ Data Science,2193-1127,journal,711,18874,67
+https://openalex.org/S2765063436,Annals of Data Science,2198-5804,journal,710,12409,45
+https://openalex.org/S120391282,Extremes,1386-1999,journal,709,15472,61
+https://openalex.org/S207154782,Journal of Financial Econometrics,1479-8409,journal,705,34272,77
+https://openalex.org/S84409260,BioData Mining,1756-0381,journal,705,17509,57
+https://openalex.org/S4210175730,Advances in Data Analysis and Classification,1862-5355,journal,701,11901,52
+https://openalex.org/S4306506411,Clinical Research (Excluding Clinical Trials),,journal,695,175,5
+https://openalex.org/S14019644,Statistical Modelling,1471-082X,journal,693,15562,60
+https://openalex.org/S2765066696,Model Assisted Statistics and Applications,1574-1699,journal,693,2910,18
+https://openalex.org/S4363604563,OECD Environment Statistics,,repository,688,592,12
+https://openalex.org/S113607270,International Journal of Biometrics,1755-8301,journal,683,2739,21
+https://openalex.org/S7407088611,"IEEE International Conference on Biometrics: Theory, Applications and Systems (BTAS)",,conference,678,20517,74
+https://openalex.org/S4387997664,Journal of Artificial Intelligence Machine Learning and Data Science,2583-9888,journal,676,843,13
+https://openalex.org/S4363604590,OECD National Accounts Statistics,,repository,676,320,7
+https://openalex.org/S57455259,Statistische Hefte,0039-0631,journal,675,2481,19
+https://openalex.org/S4210208405,Journal of Applied Data Sciences,2723-6471,journal,669,2347,19
+https://openalex.org/S4306501656,AMSTAT news: the membership magazine of the American Statistical Association,,journal,665,245,7
+https://openalex.org/S70412728,ESAIM Probability and Statistics,1262-3318,journal,664,9252,44
+https://openalex.org/S4210188518,The Assurance Magazine and Journal of the Institute of Actuaries,2046-1658,journal,660,1094,15
+https://openalex.org/S2764910239,CiiT international journal of artificial intelligent systems and machine learning,0974-9667,journal,655,395,6
+https://openalex.org/S4377196124,Collection of Biostatistics Research Archive,,repository,654,3733,26
+https://openalex.org/S4210224010,Safety and Reliability of Power Industry,1999-5555,journal,649,398,7
+https://openalex.org/S4306512823,IEEE/SP Workshop on Statistical Signal Processing (SSP),,conference,642,6317,34
+https://openalex.org/S2764999107,Journal of Clinical Trials,2167-0870,journal,639,1356,18
+https://openalex.org/S4363608198,"International Conference on Machine Learning, Big Data and Business Intelligence (MLBDBI)",,conference,638,1644,17
+https://openalex.org/S7407087083,International Conference on System Reliability and Safety Engineering (SRSE),,conference,638,366,7
+https://openalex.org/S4306509390,Encyclopedia of Statistics in Behavioral Science,,journal,636,22443,34
+https://openalex.org/S7407087489,"International Conference on Data Science, Technology and Applications (DATA)",,conference,635,1744,16
+https://openalex.org/S4210212660,Etudes et conjoncture - Institut national de la statistique et des études économiques,0423-5681,journal,631,362,8
+https://openalex.org/S120888908,Statistical Methodology,1572-3127,journal,622,10643,49
+https://openalex.org/S4210204360,Journal of Survey Statistics and Methodology,2325-0984,journal,621,7497,36
+https://openalex.org/S3832347,Brazilian Journal of Probability and Statistics,0103-0752,journal,617,4433,29
+https://openalex.org/S4387285567,MALCOM Indonesian Journal of Machine Learning and Computer Science,2775-8575,journal,611,679,10
+https://openalex.org/S4210236235,Journal of Educational Statistics,0362-9791,journal,608,59059,90
+https://openalex.org/S2475989817,Latin American Journal of Probability and Mathematical Statistics,1980-0436,journal,605,2575,20
+https://openalex.org/S2764970177,Thailand Statistician Thailand,2351-0676,journal,600,343,8
+https://openalex.org/S7407086690,International Conference on Data Science and Its Applications (ICoDSA),,conference,595,1811,19
+https://openalex.org/S4210179079,OECD labour force statistics,2308-3379,book series,592,352,12
+https://openalex.org/S4363608473,International Conference on Applied Machine Learning (ICAML),,conference,592,898,10
+https://openalex.org/S2764710108,Journal of Biometrics & Biostatistics,2155-6180,journal,591,2900,23
+https://openalex.org/S96961628,The International Journal of Biostatistics,1557-4679,journal,579,14199,58
+https://openalex.org/S4210211129,Mathematische Operationsforschung und Statistik Series Optimization,0323-3898,journal,579,2217,20
+https://openalex.org/S7407065463,Jordan Journal of Mathematics and Statistics,2075-7905,journal,574,226,7
+https://openalex.org/S933803995,Synthesis lectures on artificial intelligence and machine learning,1939-4608,journal,573,15048,53
+https://openalex.org/S2482923289,IET Biometrics,2047-4938,journal,573,11197,51
+https://openalex.org/S2898486120,Matter and Radiation at Extremes,2468-080X,journal,572,9418,43
+https://openalex.org/S87887212,Annals of Improbable Research,1079-5146,journal,571,165,6
+https://openalex.org/S4210206405,Revenue statistics in Asia and the Pacific,2617-9172,journal,569,278,9
+https://openalex.org/S4210173340,Monthly Digest of Statistics,0308-6666,journal,569,310,7
+https://openalex.org/S2737431740,Econometrics,2225-1146,journal,564,6778,34
+https://openalex.org/S4210209367,IEEE Transactions on Biometrics Behavior and Identity Science,2637-6407,journal,563,7879,47
+https://openalex.org/S2764536971,Statistics Education Research Journal,1570-1824,journal,562,8969,47
+https://openalex.org/S2765073796,International journal of ecological economics and statistics,0973-1385,journal,560,1567,15
+https://openalex.org/S4210203012,Jurnal Matematika Statistika dan Komputasi,1858-1382,journal,557,1093,11
+https://openalex.org/S181700594,AStA Advances in Statistical Analysis,1863-8171,journal,556,7943,38
+https://openalex.org/S5407047515,International Journal of Artificial Intelligence Data Science and Machine Learning,3050-9254,journal,552,426,9
+https://openalex.org/S123688820,Waves in Random Media,0959-7174,journal,552,12559,48
+https://openalex.org/S4210180745,OECD Quarterly International Trade Statistics,2313-0849,journal,552,919,14
+https://openalex.org/S4210190425,Probability theory and stochastic modelling,2199-3130,book series,552,8637,31
+https://openalex.org/S7407086711,International Conference on Artificial Intelligence and Data Sciences (AiDAS),,conference,551,1163,14
+https://openalex.org/S4363608412,International Conference on Data Science and Business Analytics (ICDSBA),,conference,550,961,12
+https://openalex.org/S4210216710,Journal of the Institute of Actuaries and Assurance Magazine,2046-1674,journal,549,764,13
+https://openalex.org/S2764367334,Electronic journal of applied statistical analysis,2070-5948,journal,546,2390,20
+https://openalex.org/S4210233217,Japanese Journal of Biometrics,0918-4430,journal,546,764,10
+https://openalex.org/S4306419801,International Conference on Sampling Theory and Applications,,conference,545,2148,19
+https://openalex.org/S4210187487,Statisctics and computing/Statistics and computing,1431-8784,book series,545,50517,41
+https://openalex.org/S4363608353,International Conference on Computer Vision and Data Mining (ICCVDM),,conference,543,320,7
+https://openalex.org/S89613883,Statistics in Biosciences,1867-1764,journal,542,4390,29
+https://openalex.org/S136872191,"Rivista italiana di economia, demografia e statistica",0035-6832,journal,542,180,5
+https://openalex.org/S4306419146,International Conference on Artificial Intelligence and Statistics,,conference,535,9099,44
+https://openalex.org/S2898363556,Econometrics and Statistics,2452-3062,journal,534,4197,26
+https://openalex.org/S45247008,International Journal of Reliability and Safety,1479-389X,journal,534,2576,26
+https://openalex.org/S7407087307,IEEE International Conference on Information Reuse and Integration for Data Science (IRI),,conference,534,2606,22
+https://openalex.org/S4210234300,Inference International Review of Science,2576-4403,journal,533,541,7
+https://openalex.org/S4210168337,"Panorama des statistiques de l'OCDE ... Economie, environnement et société/Panorama des statistiques de l'OCDE. Economie, environnement et société",1814-7372,book series,531,58,2
+https://openalex.org/S151276642,Statistical Inference for Stochastic Processes,1387-0874,journal,530,6276,37
+https://openalex.org/S4210226417,ICSA book series in statistics,2199-0980,book series,529,1763,16
+https://openalex.org/S7407088819,"IEEE International Conference on Cybernetics, Cognition and Machine Learning Applications (ICCCMLA)",,conference,527,1183,15
+https://openalex.org/S4210198549,Monographs on statistics and applied probability,2154-3038,book series,526,7017,24
+https://openalex.org/S4210229272,Philosophical Transactions of the Royal Society of London Series A Containing Papers of a Mathematical or Physical Character,0264-3952,journal,525,56686,81
+https://openalex.org/S4306556966,统计研究,,journal,520,39,4
+https://openalex.org/S4363608615,International Conference on Machine Learning and Intelligent Systems Engineering (MLISE),,conference,519,755,10
+https://openalex.org/S4210232795,Statistics in the health sciences,1431-8776,book series,518,29655,45
+https://openalex.org/S4306417807,Automation of Software Test,,conference,518,421,10
+https://openalex.org/S56188350,Tribotest,1354-4063,journal,514,2231,22
+https://openalex.org/S4210179407,Jurnal Lebesgue Jurnal Ilmiah Pendidikan Matematika Matematika dan Statistika,2721-8929,journal,513,970,13
+https://openalex.org/S2764541843,Chinese Journal of Applied Probability and Statisties,1001-4268,journal,513,391,6
+https://openalex.org/S4210239032,Globally harmonized system of classification and labelling of chemicals,2412-155X,book series,510,1228,12
+https://openalex.org/S2764994790,International Journal of Clinical Trials,2349-3240,journal,508,1554,16
+https://openalex.org/S2765005121,Journal of Statistical Theory and Applications,1538-7887,journal,507,3443,24
+https://openalex.org/S4363608293,International Conference on Data Science and Information Technology (DSIT),,conference,505,1190,13
+https://openalex.org/S4363604583,The SAGE Dictionary of Statistics,,journal,505,343,8
+https://openalex.org/S2764541676,American Journal of Theoretical and Applied Statistics,2326-8999,journal,503,13807,20
+https://openalex.org/S2764823410,Annals of Actuarial Science,1748-4995,journal,500,3839,28
+https://openalex.org/S2764864476,Biometrics & Biostatistics International Journal,2378-315X,journal,500,4384,24
+https://openalex.org/S4210208107,Sankhya A,0976-836X,journal,498,2500,20
+https://openalex.org/S4210176393,Proceedings of the Royal Society of Edinburgh Section B Biology,0080-455X,journal,498,4259,33
+https://openalex.org/S4210204595,OECD statistics on international trade in services,2225-7993,book series,498,38,3
+https://openalex.org/S4210185107,Communications in Mathematics and Statistics,2194-6701,journal,495,5477,24
+https://openalex.org/S200069243,Applied Stochastic Models and Data Analysis,1099-0747,journal,492,3847,30
+https://openalex.org/S4363604628,Encyclopedia of Measurement and Statistics,,journal,490,28543,45
+https://openalex.org/S4210232547,Financial Statistics,0015-203X,journal,490,77,3
+https://openalex.org/S42848612,International Journal of Data Mining Modelling and Management,1759-1163,journal,489,1630,18
+https://openalex.org/S4210233505,Conference on Applied Statistics in Agriculture,2475-7772,journal,489,2417,15
+https://openalex.org/S4306556963,统计与管理,,journal,488,0,0
+https://openalex.org/S4306556775,統計学,,journal,486,42,2
+https://openalex.org/S4393248858,Journal of Geophysical Research Machine Learning and Computation,2993-5210,journal,483,1139,13
+https://openalex.org/S4210201160,International studies in economics and econometrics,0924-5170,book series,478,2446,25
+https://openalex.org/S7407087818,"European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning (ESANN)",,conference,477,384,7
+https://openalex.org/S4210208745,Chapman & Hall/CRC biostatistics series,2154-4298,book series,476,489,12
+https://openalex.org/S22421200,Transactions of the Royal Society of South Australia,0372-1426,journal,474,2983,22
+https://openalex.org/S4306544416,労働統計調査月報,,journal,473,3,1
+https://openalex.org/S174752802,Law Probability and Risk,1470-8396,journal,471,5518,37
+https://openalex.org/S4210206799,Journal of Applied Reliability,1738-9895,journal,471,307,6
+https://openalex.org/S4210186945,Statistics for biology and health,2197-5663,journal,464,31394,43
+https://openalex.org/S47559716,Journal of Probability and Statistics,1687-952X,journal,464,3822,28
+https://openalex.org/S2764805351,European Actuarial Journal,2190-9733,journal,464,3882,31
+https://openalex.org/S4210220077,Life Cycle Reliability and Safety Engineering,2520-1352,journal,460,2025,19
+https://openalex.org/S4306418705,IEEE International Conference on Probabilistic Methods Applied to Power Systems,,conference,459,3908,28
+https://openalex.org/S4306558167,計算機統計学,,journal,459,3,1
+https://openalex.org/S2764578466,International Journal of Statistics in Medical Research,1929-6029,journal,458,1611,15
+https://openalex.org/S2764694309,Brazilian Review of Econometrics,1980-2447,journal,457,2455,23
+https://openalex.org/S4210175724,"Topics in safety, risk, reliability and quality",1566-0443,book series,455,1847,19
+https://openalex.org/S4363604899,Encyclopedia of Actuarial Science,,journal,455,2654,14
+https://openalex.org/S4210194754,Series Statistics,0323-3944,journal,455,2777,27
+https://openalex.org/S2764846277,Collnet Journal of Scientometrics and Information Management,0973-7766,journal,453,2493,22
+https://openalex.org/S2764934235,INTERNATIONAL RESEARCH JOURNAL OF AGRICULTURAL ECONOMICS AND STATISTICS,2229-7278,journal,453,528,8
+https://openalex.org/S2764748404,Marine Forecasts,,journal,452,332,6
+https://openalex.org/S4210184467,Communications on Stochastic Analysis,0973-9599,journal,449,2421,20
+https://openalex.org/S4210173292,Chapman & Hall/CRC data mining and knowledge discovery series,2154-5286,book series,449,3667,26
+https://openalex.org/S4210227944,Statistiques de l'OCDE sur les échanges internationaux de services,2225-8841,book series,448,4,1
+https://openalex.org/S4210230121,Advances in econometrics,0731-9053,book series,447,15597,43
+https://openalex.org/S112489639,International Journal of Computational Economics and Econometrics,1757-1170,journal,447,1360,14
+https://openalex.org/S4210174115,Regional Statistics,2063-9538,journal,445,2994,24
+https://openalex.org/S4210228365,Stochastic Partial Differential Equations Analysis and Computations,2194-0401,journal,445,3194,27
+https://openalex.org/S4363608269,"Asia Conference on Algorithms, Computing and Machine Learning (CACML)",,conference,445,662,11
+https://openalex.org/S4210176714,Narcotic drugs. Estimated world requirements for... Statistics for ...,1013-3453,book series,443,528,5
+https://openalex.org/S4210215664,Stochastics,0090-9491,journal,442,12194,57
+https://openalex.org/S4210194703,International Journal of Business Forecasting and Marketing Intelligence,1744-6635,journal,441,1180,16
+https://openalex.org/S2764901554,Journal of risk analysis and crisis response,2210-8491,journal,439,1568,17
+https://openalex.org/S4306556776,統計数理,,journal,438,40,2
+https://openalex.org/S7407085934,International Conference on Machine Learning Technologies (ICMLT),,conference,437,1368,17
+https://openalex.org/S4306509391,Encyclopedia of Statistics in Quality and Reliability,,journal,436,1655,13
+https://openalex.org/S1039068550,International Journal of Agricultural and Statistical Sciences,0973-1903,journal,436,403,8
+https://openalex.org/S4306419176,International Conference on Biometrics,,conference,434,11700,55
+https://openalex.org/S5407049013,Historyka Studia Metodologiczne,0073-277X,journal,429,198,6
+https://openalex.org/S4306500969,Agricultural Outlook AO - United States Economics and Statistics Service.,,journal,428,388,8
+https://openalex.org/S4210220341,Proceedings/Proceedings - International Symposium on Software Reliability Engineering,1071-9458,conference,428,10964,51
+https://openalex.org/S4306503807,Australian Commodities: Forecasts and Issues,,journal,422,745,14
+https://openalex.org/S4210182306,Progress in probability,1050-6977,book series,422,3247,26
+https://openalex.org/S4210168572,Monthly Statistics of International Trade,1607-0623,journal,422,294,9
+https://openalex.org/S4210229038,Abstracts of the Papers Communicated to the Royal Society of London,0365-0855,journal,421,1280,16
+https://openalex.org/S4363604888,OECD Education Statistics,,repository,421,443,7
+https://openalex.org/S4210209060,Big Data Mining and Analytics,2096-0654,journal,418,10883,54
+https://openalex.org/S4210173347,Sankhya B,0976-8386,journal,418,2538,23
+https://openalex.org/S4210181421,Statistiques de l'OCDE de la population active,2308-3395,book series,417,1,1
+https://openalex.org/S4306401170,"Robust Assessment and Communication of Environmental Risk (RACER) under the Probability, Uncertainty & Risk in the Environment (PURE) Consortium (University of Reading Research Data Archive)",,repository,410,334,10
+https://openalex.org/S2734669121,Information and Inference A Journal of the IMA,2049-8764,journal,408,6987,46
+https://openalex.org/S2764529736,METRON,0026-1424,journal,404,4264,27
+https://openalex.org/S4210188473,Dynamic modeling and econometrics in economics and finance,1566-0419,book series,402,2517,24
+https://openalex.org/S4210220399,Bulletin of Pure & Applied Sciences- Mathematics and Statistics,0970-6577,journal,399,492,9
+https://openalex.org/S4393918177,IEEE International Workshop on Genomic Signal Processing and Statistics,2150-3001,conference,398,940,11
+https://openalex.org/S2764405874,Zeitschrift für schweizerische Statistik und Volkswirtschaft/Schweizerische Zeitschrift für Volkswirtschaft und Statistik/Swiss journal of economics and statistics,0303-9692,journal,397,6010,31
+https://openalex.org/S4210229561,SIAM Journal on Mathematics of Data Science,2577-0187,journal,396,5544,36
+https://openalex.org/S4306558355,计量与测试技术,,journal,396,0,0
+https://openalex.org/S7407088720,International Conference on Communication Networks and Machine Learning (CNML),,conference,392,164,7
+https://openalex.org/S2764403035,CiiT international journal of biometrics and bioinformatics,0974-9675,journal,390,205,6
+https://openalex.org/S4363604964,Wiley Encyclopedia of Clinical Trials,,journal,387,2015,16
+https://openalex.org/S4363605070,OECD Employment and Labour Market Statistics,,repository,386,533,12
+https://openalex.org/S4306528158,Revue d'économie et de statistique appliquée,,journal,383,20,2
+https://openalex.org/S4210197933,Statistiques de l'OCDE sur les assurances,2226-5791,book series,377,3,1
+https://openalex.org/S4210200169,Statistics of Ukraine,2519-1853,journal,376,554,8
+https://openalex.org/S4210173406,Japanese Journal of Statistics and Data Science,2520-8756,journal,376,1372,15
+https://openalex.org/S4210169430,Random Matrices Theory and Application,2010-3263,journal,375,3637,28
+https://openalex.org/S54546190,AStA Wirtschafts- und Sozialstatistisches Archiv,1863-8155,journal,372,1678,16
+https://openalex.org/S2764814544,Probabilistic Mechanics and Structural Reliability,,journal,367,464,10
+https://openalex.org/S5407038050,Advance Journal of Econometrics and Finance,2959-8982,journal,367,32,3
+https://openalex.org/S4210207228,British Journal of Statistical Psychology,0950-561X,journal,366,9614,40
+https://openalex.org/S60719375,International Journal of Metrology and Quality Engineering,2107-6839,journal,366,2526,23
+https://openalex.org/S4210240600,Proceedings of the Royal Society of Edinburgh Section A Mathematical and Physical Sciences,0080-4541,journal,365,2080,22
+https://openalex.org/S4387279290,Brazilian Journal of Biometrics,0102-0811,journal,363,1850,9
+https://openalex.org/S2486411021,Data Science and Engineering,2364-1185,journal,362,6657,39
+https://openalex.org/S2764853077,Transactions on Machine Learning and Artificial Intelligence,2054-7390,journal,362,1218,16
+https://openalex.org/S4306544470,化学分析计量,,journal,362,0,0
+https://openalex.org/S4210194045,Soziale Bewegung und Protest,2701-0473,book series,362,33,2
+https://openalex.org/S4306500684,Actuarios,,journal,361,46,3
+https://openalex.org/S4306525691,Reliability: Theory & Applications,1932-2321,journal,360,690,11
+https://openalex.org/S4210238644,Philosophical Transactions of the Royal Society of London Series B Containing Papers of a Biological Character,0264-3960,journal,359,16200,64
+https://openalex.org/S70377790,Mathematical Methods of Statistics,1066-5307,journal,359,2588,23
+https://openalex.org/S7407086285,International Conference on Intelligent Computing in Data Sciences (ICDS),,conference,358,1904,20
+https://openalex.org/S4210181406,JOURNAL OF THE JAPAN STATISTICAL SOCIETY,1348-6365,journal,355,2834,23
+https://openalex.org/S2764814617,Journal of Data Mining in Genomics & Proteomics,2153-0602,journal,355,1278,17
+https://openalex.org/S4210171878,"Statistics, a series of textbooks and monographs",2155-3688,book series,355,1049,14
+https://openalex.org/S2764593516,The Journal of Business Forecasting Methods & Systems,1930-126X,journal,353,1985,23
+https://openalex.org/S4210172954,Mathematische Operationsforschung Statistik,0047-6277,journal,353,2295,25
+https://openalex.org/S4210201515,Statistiques de l'OCDE sur l'investissement direct international,2223-6708,book series,352,2,1
+https://openalex.org/S4210179791,International Journal of Data Science,2053-0811,journal,351,521,11
+https://openalex.org/S4387278937,Bandung Conference Series Statistics,2828-206X,journal,349,127,5
+https://openalex.org/S4210207934,Probability and its applications,1431-7028,book series,349,18058,30
+https://openalex.org/S4210240868,Statistika učet i audit,1563-2415,journal,349,95,3
+https://openalex.org/S4210185343,Modern Stochastics Theory and Applications,2351-6046,journal,348,1008,12
+https://openalex.org/S7407086222,IEEE Symposium on Computational Intelligence and Data Mining (CIDM),,conference,348,6867,35
+https://openalex.org/S4210171739,Statistiques trimestrielles de l OCDE du commerce international,2313-0865,journal,346,39,2
+https://openalex.org/S2765052175,International Journal of Data Mining & Knowledge Management Process,2230-9608,journal,345,5876,27
+https://openalex.org/S4210238872,Advances in Artificial Intelligence and Machine Learning,2582-9793,journal,343,870,13
+https://openalex.org/S4210181946,Econometrics,1507-3866,journal,343,676,9
+https://openalex.org/S7407086153,"International Symposium on System Security, Safety, and Reliability (ISSSR)",,conference,341,243,6
+https://openalex.org/S4306503595,Astrobiology Science Conference 2010: Evolution and Life: Surviving Catastrophes and Extremes on Earth and Beyond,,conference,340,117,4
+https://openalex.org/S4306551530,日本計算機統計学会シンポジウム論文集,,journal,338,27,2
+https://openalex.org/S4210209882,Clinical Research and Clinical Trials,2693-4779,journal,333,105,5
+https://openalex.org/S7407086333,IEEE International Conference on Pattern Recognition and Machine Learning (PRML),,conference,332,618,10
+https://openalex.org/S4306560005,青海统计,,journal,332,0,0
+https://openalex.org/S4363608093,"International Conference on Statistics, Applied Mathematics, and Computing Science (CSAMCS)",,conference,331,223,4
+https://openalex.org/S7407088462,International Workshop on Biometrics and Forensics (IWBF),,conference,331,2947,28
+https://openalex.org/S4306420424,Knowledge Discovery and Data Mining,,conference,331,13764,35
+https://openalex.org/S7407086500,"International Conference on Data Science, Agents & Artificial Intelligence (ICDSAAI)",,conference,329,1306,14
+https://openalex.org/S7407088294,International Conference of the Biometrics Special Interest Group (BIOSIG),,conference,329,2868,25
+https://openalex.org/S4306532478,응용통계연구 = The Korean journal of applied statistics,,journal,324,0,0
+https://openalex.org/S4210189942,"Series on quality, reliability and engineering statistics",1793-0723,book series,323,3771,24
+https://openalex.org/S4210216072,Communications in Statistics Case Studies Data Analysis and Applications,2373-7484,journal,321,868,13
+https://openalex.org/S4306544022,内蒙古统计,,journal,321,0,0
+https://openalex.org/S4210187912,Machine learning for signal processing ...,1551-2541,conference,320,2718,24
+https://openalex.org/S4210194232,Proceedings of the Royal Society of Victoria,0035-9211,journal,319,1127,17
+https://openalex.org/S4363608457,"International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)",,conference,317,1354,18
+https://openalex.org/S4306509382,Encyclopedia of Quantitative Risk Analysis and Assessment,,journal,316,1929,16
+https://openalex.org/S4210203367,Journal of Mathematical Problems Equations and Statistics,2709-9393,journal,316,50,4
+https://openalex.org/S4306548178,工业计量,,journal,315,0,0
+https://openalex.org/S2764458368,American Journal of Applied Mathematics and Statistics,2328-7292,journal,314,5248,15
+https://openalex.org/S7407086561,"International Conference on Advancement in Data Science, E-learning and Information System (ICADEIS)",,conference,313,352,8
+https://openalex.org/S4306527002,Revista de matematica e estatistica,,journal,313,304,9
+https://openalex.org/S2764482822,Structural Safety and Reliability,,journal,313,1094,14
+https://openalex.org/S4210230692,Journal of the Indian Society for Probability and Statistics,2364-9569,journal,313,850,13
+https://openalex.org/S4210199431,Statistical Theory and Related Fields,2475-4269,journal,312,2742,16
+https://openalex.org/S7407088871,IEEE Workshop on Statistical Signal Processing (SSP),,conference,311,1945,21
+https://openalex.org/S4210199770,Statistiques de l'OCDE sur les dépenses en recherche et développement dans l'industrie,2223-7305,book series,311,0,0
+https://openalex.org/S4306559155,重庆统计,,journal,311,0,0
+https://openalex.org/S4306519839,Metodología de las ciencias del comportamiento,,journal,311,425,8
+https://openalex.org/S4210187355,Medical Journal of Clinical Trials & Case Studies,2578-4838,journal,310,266,5
+https://openalex.org/S4390296844,Statistique et société,2269-0271,journal,309,177,5
+https://openalex.org/S4387283721,IEEE Transactions on Machine Learning in Communications and Networking,2831-316X,journal,309,2611,27
+https://openalex.org/S4210196277,Hans Journal of Data Mining,2163-145X,journal,308,126,4
+https://openalex.org/S4210232382,Stochastic Systems,1946-5238,journal,307,4458,29
+https://openalex.org/S4210219886,Communications in Statistics,0090-3272,journal,306,11940,34
+https://openalex.org/S4210178722,Data Science,2451-8484,journal,306,1953,19
+https://openalex.org/S4306421295,Workshop on Statistical Machine Translation,,conference,305,14428,52
+https://openalex.org/S4210236412,The Journal of Financial Data Science,2640-3943,journal,305,2225,23
+https://openalex.org/S2764852000,Applied Econometrics,1993-7601,journal,304,591,9
+https://openalex.org/S4210219306,Advanced series on statistical science and applied probability,1793-091X,book series,304,4388,26
+https://openalex.org/S4210229953,Afrika Statistika,0852-0305,journal,303,528,10
+https://openalex.org/S4210238276,Metodologias e Aprendizado,2674-9009,journal,302,472,8
+https://openalex.org/S4210222416,OECD institutional investors statistics,2225-2061,book series,302,74,5
+https://openalex.org/S2764544156,Journal of Economic Theory And Econometrics,1229-2893,journal,301,226,5
+https://openalex.org/S4210217375,Annual Review of Statistics and Its Application,2326-8298,journal,299,19216,66
+https://openalex.org/S4210194290,Chapman & Hall/CRC machine learning & pattern recognition/Chapman & Hall/CRC machine learning & pattern recognition series,2154-5960,book series,299,609,7
+https://openalex.org/S64246154,South African Statistical Journal,0038-271X,journal,299,1939,16
+https://openalex.org/S4306515975,Journal of Polish Safety and Reliability Association,,journal,298,818,12
+https://openalex.org/S4210225428,Statistical science and interdisciplinary research,1793-6195,book series,295,1100,15
+https://openalex.org/S4306551392,日本統計学会講演報告集,,journal,294,63,4
+https://openalex.org/S7407088396,SPIE Applications of Machine Learning,,conference,293,706,13
+https://openalex.org/S4210224351,Emerging topics in statistics and biostatistics,2524-7735,book series,292,462,10
+https://openalex.org/S7407088721,International Conference on Data Analysis and Machine Learning (DAML),,conference,291,103,4
+https://openalex.org/S2764929012,Turkiye Klinikleri Journal of Biostatistics,1308-7894,journal,291,585,10
+https://openalex.org/S90788275,International Journal of Quality Engineering and Technology,1757-2177,journal,291,548,10
+https://openalex.org/S4210216111,Hydrometeorological research and forecasting,2618-9631,journal,290,358,7
+https://openalex.org/S4306556964,统计与经济,,journal,290,0,0
+https://openalex.org/S2898539291,Microbial Risk Analysis,2352-3522,journal,288,3206,30
+https://openalex.org/S3207474444,Journal of Statistics and Data Science Education,2693-9169,journal,287,2150,23
+https://openalex.org/S4306553361,江苏统计,,journal,287,0,0
+https://openalex.org/S4210185333,Statistiques de l'OCDE sur les investisseurs institutionnels,2225-2088,book series,287,4,2
+https://openalex.org/S4210181622,Scientific Bulletin of the National Academy of Statistics Accounting and Audit,2520-6834,journal,284,255,6
+https://openalex.org/S4210171624,Statistiques du commerce international par produit,2219-5084,journal,283,12,1
+https://openalex.org/S4387287287,APL Machine Learning,2770-9019,journal,281,1948,20
+https://openalex.org/S2764998283,American journal of mathematics and statistics,2162-8475,journal,281,976,15
+https://openalex.org/S4210169353,Journal of Causal Inference,2193-3677,journal,280,5211,34
+https://openalex.org/S4306530898,Stichting Mathematisch Centrum. Statistische Afdeling,,journal,280,40,3
+https://openalex.org/S4306516902,Jurnal Mahasiswa Statistik,,journal,280,99,4
+https://openalex.org/S4210210155,"QP-PQ, quantum probability and white noise analysis",1793-5121,book series,279,1161,17
+https://openalex.org/S4210182436,Issues of Risk Analysis,1812-5220,journal,278,353,7
+https://openalex.org/S4210191525,Probability and Mathematical Statistics,0208-4147,journal,276,887,14
+https://openalex.org/S7407087883,International Conference on Machine Learning and Soft Computing (ICMLSC),,conference,275,1722,18
+https://openalex.org/S7407087015,"International Conference on Smart Computing, IoT and Machine Learning (SIML)",,conference,275,253,6
+https://openalex.org/S4210208304,Far East Journal of Theoretical Statistics,0972-0863,journal,275,205,6
+https://openalex.org/S2764685691,International journal of statistics and applications,2168-5193,journal,274,1094,16
+https://openalex.org/S4363608203,"International Conference on Machine Learning, Big Data, Cloud and Parallel Computing (COM-IT-CON)",,conference,272,5027,30
+https://openalex.org/S4306523903,International Symposium on Reliability Engineering and Risk Management (ISRERM),,conference,272,114,4
+https://openalex.org/S4306517113,Jurnal Sains Matematika dan Statistika,2460-4542,journal,268,430,8
+https://openalex.org/S4387287437,UNP Journal of Statistics and Data Science,2985-475X,journal,267,77,3
+https://openalex.org/S4306558825,辽宁经济统计,,journal,266,0,0
+https://openalex.org/S4306523922,Annual Meeting of Risk Analysis Council of China Association for Disaster Prevention (RAC),,conference,266,92,4
+https://openalex.org/S4387289432,The Journal of Machine Learning for Biomedical Imaging,2766-905X,journal,265,2201,19
+https://openalex.org/S4210199867,IRE Transactions on Reliability and Quality Control,0097-4552,journal,265,879,12
+https://openalex.org/S4210217337,Indonesian Journal of Artificial Intelligence and Data Mining,2614-3372,journal,265,470,9
+https://openalex.org/S2764823463,Journal of the Japanese Society of Computational Statistics,0915-2350,journal,265,658,12
+https://openalex.org/S7407088375,International Conference on Biometrics and Kansei Engineering (ICBAKE),,conference,265,914,15
+https://openalex.org/S7407086916,International Conference on Public Health and Data Science (ICPHDS),,conference,263,207,6
+https://openalex.org/S4210203507,MEDIA STATISTIKA,1979-3693,journal,262,865,12
+https://openalex.org/S4210230521,Journal of Mathematics Computations and Statistics,2476-9487,journal,262,258,7
+https://openalex.org/S4210171676,Jurnal MSA ( Matematika dan Statistika serta Aplikasinya ),2355-083X,journal,261,273,7
+https://openalex.org/S4210213075,Mediaforum Analytics Forecasts Information Management,2522-4050,journal,261,84,3
+https://openalex.org/S4387288397,Biomedical Data Science,2752-6305,journal,261,5,1
+https://openalex.org/S4394735748,Sampling Theory in Signal and Image Processing,1530-6429,journal,260,2606,24
+https://openalex.org/S4210221517,Journal of Reliability and Statistical Studies,0974-8024,journal,258,716,11
+https://openalex.org/S4210170127,JP Journal of Biostatistics,0973-5143,journal,257,138,5
+https://openalex.org/S5407054197,Soldering and Reliability Conferences,3067-9338,journal,257,11,2
+https://openalex.org/S2764724331,International Journal of Mathematics & Statistics/International journal of mathematics and statistics,0973-8347,journal,256,632,10
+https://openalex.org/S4306553349,江苏现代计量,,journal,256,0,0
+https://openalex.org/S4306549802,数理统计与管理,,journal,255,1,1
+https://openalex.org/S4210184899,Epidemiologic Methods,2161-962X,journal,254,3773,20
+https://openalex.org/S4210186167,Système général harmonisé de classification et d'étiquetage des produits chimiques,2412-1738,book series,254,2,1
+https://openalex.org/S4387278863,Proceedings of The International Conference on Data Science and Official Statistics,2809-9842,journal,253,235,7
+https://openalex.org/S4210186368,OECD review of fisheries. Policies and summary statistics,2225-4315,book series,251,243,8
+https://openalex.org/S4363605258,Historical Statistics of the United States: Millennial Edition Online,,repository,250,284,8
+https://openalex.org/S4404677630,Journal of statistics and economics.,3005-5733,journal,250,39,3
+https://openalex.org/S4386872458,"Proceedings of the International Conference on Statistics, Theory and Applications (ICSTA ...)",2562-7767,conference,249,128,5
+https://openalex.org/S4210202589,Jurnal Biometrika dan Kependudukan,2302-707X,journal,247,958,15
+https://openalex.org/S7407088073,"IEEE/ACIS International Conference on Big Data, Cloud Computing, and Data Science (BCD)",,conference,246,474,10
+https://openalex.org/S4210224291,Statistical yearbook for Asia and the Pacific,0252-3655,book series,246,494,11
+https://openalex.org/S4210167454,International symposia in economic theory and econometrics,1571-0386,book series,244,1139,15
+https://openalex.org/S7407088574,Joint International Conference on Data Science & Management of Data (CODS-COMAD),,conference,243,642,12
+https://openalex.org/S7407087542,IEEE SP Workshop on Statistical Signal and Array Processing (SSAP),,conference,243,849,14
+https://openalex.org/S82530445,Romanian Journal of Economic Forecasting,1582-6163,journal,242,723,13
+https://openalex.org/S4210215419,Biostatistics and Biometrics Open Access Journal,2573-2633,journal,242,361,9
+https://openalex.org/S4306547927,山东统计,,journal,242,0,0
+https://openalex.org/S4387997944,AME Clinical Trials Review,3005-6152,journal,241,47,3
+https://openalex.org/S4210233780,Revenue statistics in Latin America and the Caribbean,2410-4728,book series,240,980,10
+https://openalex.org/S2764729963,Science Journal of Applied Mathematics and Statistics,2376-9491,journal,240,775,14
+https://openalex.org/S4210169332,Advances in Methodology and Statistics,1854-0023,journal,239,1651,19
+https://openalex.org/S4210229011,Journal of Biostatistics and Epidemiology,2383-4196,journal,239,315,9
+https://openalex.org/S4306424072,International Conference on Reliability Systems Engineering,,conference,237,697,12
+https://openalex.org/S4210219879,Royal Society of Chemistry paperbacks,0262-9518,book series,237,875,8
+https://openalex.org/S4306553891,浙江统计,,journal,237,0,0
+https://openalex.org/S4210188300,Oil & Energy Trends Annual Statistical Review,0953-1033,journal,237,54,4
+https://openalex.org/S2764618725,International Journal of Data Mining Techniques and Applications,2278-2419,journal,236,666,11
+https://openalex.org/S4210195256,Management & Data Science,2555-7017,journal,236,203,7
+https://openalex.org/S4210227739,Medical Data Mining,2624-1587,journal,235,160,5
+https://openalex.org/S4306418820,IEEE Signal Processing Workshop on Statistical Signal Processing,,conference,235,1806,20
+https://openalex.org/S4210212798,Foundations of Data Science,2639-8001,journal,233,1473,19
+https://openalex.org/S4306556965,统计教育,,journal,233,0,0
+https://openalex.org/S4306540872,上海计量测试,,journal,231,0,0
+https://openalex.org/S7407089314,International Conference on Machine Learning and Natural Language Processing (MLNLP),,conference,230,192,4
+https://openalex.org/S4363606710,Photonic Metamaterials: From Random to Periodic,,conference,230,276,7
+https://openalex.org/S4210233481,African Journal of Mathematics and Statistics Studies,2689-5323,journal,229,144,4
+https://openalex.org/S4404663689,The Journal of multivariate experimental personality and clinical psychology.,0149-9688,journal,228,1027,15
+https://openalex.org/S7407087861,IEEE Conference on Secure and Trustworthy Machine Learning (SaTML),,conference,227,1211,14
+https://openalex.org/S2764772939,Advances in Classification Research Online,2324-9773,journal,227,1318,17
+https://openalex.org/S4210229119,Statistics on psychotropic substances for ...,0253-9403,book series,227,27,2
+https://openalex.org/S4306499249,34th Conference on Broadcast Meteorology/21st Conference on Weather Analysis and Forecasting/17th Conference on Numerical Weather Prediction,,conference,227,246,7
+https://openalex.org/S7407086344,"International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM)",,conference,226,687,12
+https://openalex.org/S4210220650,Indonesian Journal of Statistics and Its Applications,2599-0802,journal,225,449,8
+https://openalex.org/S4210177747,Fìlosofsʹkì ta metodologìčnì problemi prava,2519-4666,journal,224,427,10
+https://openalex.org/S4306551529,日本計算機統計学会大会論文集,,journal,224,10,1
+https://openalex.org/S5407041839,CAUSALITA Journal Of Psychology,2988-2354,journal,222,76,3
+https://openalex.org/S4210227657,Indian statistical institute series,2523-3114,book series,222,537,9
+https://openalex.org/S2739001626,Revista latinoamericana de metodología de la investigación social,1853-6190,journal,221,130,6
+https://openalex.org/S4306543308,仪器仪表标准化与计量,,journal,221,0,0
+https://openalex.org/S4306552725,核标准计量与质量,,journal,220,0,0
+https://openalex.org/S7407085915,Electric Power Quality and Supply Reliability Conference (PQ),,conference,219,1432,19
+https://openalex.org/S4210224999,STAN: OECD structural analysis statistics,2225-2150,book series,219,224,5
+https://openalex.org/S4210180093,Machine learning,2730-9908,book series,218,465,10
+https://openalex.org/S4306524714,Prosiding Statistika,,journal,218,103,4
+https://openalex.org/S4306556962,统计与咨询,,journal,218,0,0
+https://openalex.org/S4210207221,The Incorporated Statistician,1466-9404,journal,216,9414,24
+https://openalex.org/S4210238230,J Statistika Jurnal Ilmiah Teori dan Aplikasi Statistika,2089-0028,journal,215,230,7
+https://openalex.org/S2764395059,Bulletin of Mathematical Statistics,0007-4993,journal,213,1055,15
+https://openalex.org/S4306544631,北京统计,,journal,213,0,0
+https://openalex.org/S112956182,Allgemeines Statistisches Archiv,0002-6018,journal,212,1974,24
+https://openalex.org/S4387279658,Environmental Data Science,2634-4602,journal,212,1413,17
+https://openalex.org/S2764426869,Journal of Statistical Research of Iran,1735-1294,journal,212,447,10
+https://openalex.org/S119134901,Statistics Politics and Policy,2151-7509,journal,210,1335,17
+https://openalex.org/S4210177563,Jurnal Statistika dan Aplikasinya,2620-8369,journal,210,252,7
+https://openalex.org/S4363608843,Bridging the Gap: Empowering and Educating Today’s Learners in Statistics. Proceedings of the Eleventh International Conference on Teaching Statistics,,conference,210,94,4
+https://openalex.org/S2738560287,Revista Latinoamericana de Metodología de las Ciencias Sociales (Relmecs),1853-7863,journal,209,430,11
+https://openalex.org/S4306463433,Institute of Mathematical Statistics eBooks,,ebook platform,209,3837,29
+https://openalex.org/S4210231841,Studies in theoretical and applied statistics. Selected papers of the statistical societies,2194-7767,book series,209,474,10
+https://openalex.org/S4306508708,Economisch Statistische Berichten,0013-0583,journal,208,64,3
+https://openalex.org/S4393912783,Statistical standards and studies,0069-8458,conference,208,48,3
+https://openalex.org/S4306484999,日本統計協会 eBooks,,ebook platform,207,1,1
+https://openalex.org/S2765046878,Discussiones Mathematicae Probability and Statistics,1509-9423,journal,206,576,11
+https://openalex.org/S4306531993,The 2nd International Conference on Computing and Data Science,,conference,206,345,8
+https://openalex.org/S5407055627,Global and Stochastic Analysis,2248-9444,journal,205,132,5
+https://openalex.org/S4210211867,Journal of Soft Computing and Data Mining,2716-621X,journal,205,1327,14
+https://openalex.org/S4306558357,计量技术,,journal,205,0,0
+https://openalex.org/S4363606462,Statistische Datenanalyse,,book series,204,49,4
+https://openalex.org/S4306420101,International Symposium on Biometrics and Security Technologies,,conference,203,1840,23
+https://openalex.org/S7407075961,Neutrosophic Computing and Machine Learning,2574-1098,journal,201,0,0
+https://openalex.org/S4210167716,Biometrical Letters,1896-3811,journal,201,1003,13
+https://openalex.org/S4210194730,Scholars Journal of Physics Mathematics and Statistics,2393-8056,journal,201,194,5
+https://openalex.org/S4393911789,Journal of the Indian Society of Agricultural Statistics,0019-6363,journal,201,261,8
+https://openalex.org/S7407062833,Journal of Statistics,1684-8403,journal,200,31,3
+https://openalex.org/S7407065558,Journal of Educational Data Mining,2157-2100,journal,200,4173,30
+https://openalex.org/S4210225516,Synthesis lectures on data mining and knowledge discovery,2151-0067,book series,200,2589,19
+https://openalex.org/S4306420943,Statistical and Scientific Database Management,,conference,199,778,13
+https://openalex.org/S4306534492,Volume 2: Manufacturing Processes; Manufacturing Systems; Nano/Micro/Meso Manufacturing; Quality and Reliability,,journal,199,441,9
+https://openalex.org/S4306534462,Volume 14: Emerging Technologies; Materials: Genetics to Structures; Safety Engineering and Risk Analysis,,journal,199,549,9
+https://openalex.org/S7407075662,International Journal of Informatics and Data Science Research,2997-3961,journal,198,0,0
+https://openalex.org/S4306507580,Data Science and Knowledge Engineering for Sensing Decision Support,,journal,198,265,6
+https://openalex.org/S7407087014,International Conference on Intelligent Data Science Technologies and Applications (IDSTA),,conference,197,797,12
+https://openalex.org/S4387278973,Journal of Artificial Intelligence Machine Learning and Neural Network,2799-1172,journal,196,626,13
+https://openalex.org/S7407087485,"International Conference on Algorithms, Data Mining, and Information Technology (ADMIT)",,conference,196,117,5
+https://openalex.org/S7407087896,International Conference on Computational Intelligence in Data Science (ICCIDS),,conference,196,1624,21
+https://openalex.org/S2765029694,Journal of the Iranian Statistical Society,1726-4057,journal,196,1005,16
+https://openalex.org/S4210216275,Applied Clinical Research Clinical Trials and Regulatory Affairs,2213-476X,journal,196,629,12
+https://openalex.org/S2765059030,International Journal of Reliability and Applications,1598-0073,journal,195,808,12
+https://openalex.org/S4210216524,INFERENCE Journal of English Language Teaching,2615-8671,journal,195,114,5
+https://openalex.org/S4210235951,Eurasian Econometrics Statistics & Emprical Economics Journal,2149-3561,journal,194,63,3
+https://openalex.org/S4306551393,日本統計研究所報,,journal,193,1,1
+https://openalex.org/S4210200631,Data Science and Management,2666-7649,journal,192,4346,36
+https://openalex.org/S7407086555,IEEE International Conference on Machine Learning and Applied Network Technologies (ICMLANT),,conference,191,543,11
+https://openalex.org/S4210240892,Bulletin of the National Technical University KhPI Series Energy Reliability and Energy Efficiency,2224-0349,journal,190,76,3
+https://openalex.org/S7407087892,IEEE International Workshop Technical Committee on Communications Quality and Reliability (CQR),,conference,189,1013,16
+https://openalex.org/S4210189229,Statistics for social and behavioral sciences,2199-7357,book series,189,2151,18
+https://openalex.org/S4306501973,Anales del Instituto de Actuarios Españoles,0534-3232,journal,189,141,5
+https://openalex.org/S4210210694,Statistics and Public Policy,2330-443X,journal,188,1935,25
+https://openalex.org/S7407086459,IEEE Conference on Information Technology and Data Science (CITDS),,conference,187,186,6
+https://openalex.org/S2764457064,First and fastest,1046-5677,journal,187,5,2
+https://openalex.org/S4210232080,Annual Review of Biomedical Data Science,2574-3414,journal,186,5978,42
+https://openalex.org/S7407086363,International Conference on Frontiers of Artificial Intelligence and Machine Learning (FAIML),,conference,186,166,5
+https://openalex.org/S2736708624,Journal of Data Mining & Digital Humanities,2416-5999,journal,184,795,13
+https://openalex.org/S4210201530,Sri Lankan Journal of Applied Statistics,1391-4987,journal,184,548,12
+https://openalex.org/S69146867,International Journal of Knowledge Engineering and Data Mining,1755-2087,journal,184,591,11
+https://openalex.org/S4306417739,Asian Conference on Machine Learning,,conference,184,1542,21
+https://openalex.org/S4306507227,"Cuadernos CANELA: Revista anual de Literatura, Pensamiento e Historia, Metodología de la Enseñanza del Español como Lengua Extranjera y Lingüística de la Confederación Académica Nipona, Española y Latinoamericana",1344-9109,journal,183,62,3
+https://openalex.org/S4306552699,标准计量与质量（广西）,,journal,183,0,0
+https://openalex.org/S3034540103,Probability Uncertainty and Quantitative Risk,2095-9672,journal,182,1155,17
+https://openalex.org/S4387287296,Journal of Data Science and Intelligent Systems,2972-3841,journal,181,1172,19
+https://openalex.org/S2898431940,The Journal of Finance and Data Science,2405-9188,journal,181,4867,32
+https://openalex.org/S4210228374,Chapman & Hall/CRC handbooks of modern statistical methods,2154-5936,book series,181,543,12
+https://openalex.org/S4393918913,Statistik und ihre Anwendungen,2627-5317,journal,181,137,4
+https://openalex.org/S4210167677,Statistiques de l'OCDE STAN pour l'analyse structurelle,2225-2177,book series,181,12,2
+https://openalex.org/S4210225361,Studien zur Hochschuldidaktik und zum Lehren und Lernen mit digitalen Medien in der Mathematik und in der Statistik,2194-3974,book series,180,228,9
+https://openalex.org/S4210198559,Bimaster Buletin Ilmiah Matematika Statistika dan Terapannya,2302-9854,journal,180,241,6
+https://openalex.org/S4387285432,Journal of Data Science Informetrics and Citation Studies,2583-5440,journal,179,187,6
+https://openalex.org/S2764824353,STATISTIKA Journal of Theoretical Statistics and Its Applications,1411-5891,journal,178,196,6
+https://openalex.org/S90027464,Journal of Time Series Econometrics,1941-1928,journal,178,1191,15
+https://openalex.org/S2737636663,Journal of Applied Mathematics Statistics and Informatics,1336-9180,journal,178,892,15
+https://openalex.org/S4210237647,Ekoist Journal of Econometrics and Statistics,1308-7215,journal,177,351,8
+https://openalex.org/S4210209168,Analysis and Forecasting IMEMO Journal,2713-170X,journal,177,326,7
+https://openalex.org/S4306513842,International Days of Statistics and Economics 2019,,journal,177,123,4
+https://openalex.org/S2764905133,Chinese Journal of Hospital Statistics,,journal,176,30,2
+https://openalex.org/S4210202787,Springer series in the data sciences,2365-5674,book series,175,929,10
+https://openalex.org/S7407086170,IEEE Signal Processing Workshop on Higher-Order Statistics,,conference,173,1187,16
+https://openalex.org/S2764377789,Education statistics quarterly,1521-3374,journal,173,6833,40
+https://openalex.org/S7407089150,IEEE International Conference on Spatial Data Mining and Geographical Knowledge Services (ICSDM),,conference,173,903,15
+https://openalex.org/S7407088325,"International Conference on Image Processing, Machine Learning and Pattern Recognition (IPMLPR)",,conference,172,145,4
+https://openalex.org/S4210171278,Statistiques du commerce international/Statistiques du commerce international …,1819-8147,book series,172,23,3
+https://openalex.org/S4210178830,Springer series in pharmaceutical statistics,2366-8695,book series,170,311,6
+https://openalex.org/S4210169025,Statistical papers. Series M,0250-9822,book series,170,904,10
+https://openalex.org/S2764768454,International journal of intelligence technologies and applied statistics,1998-5010,journal,170,302,8
+https://openalex.org/S4363606100,OECD Agriculture Statistics,,repository,167,604,8
+https://openalex.org/S4387279286,Journal of Statistical Research,0256-422X,journal,167,256,8
+https://openalex.org/S2764785897,Journal of Statistical Sciences,1735-8183,journal,166,75,3
+https://openalex.org/S4210215866,Journal of Stochastic Analysis,2689-6931,journal,166,201,6
+https://openalex.org/S4363606846,OECD Social and Welfare Statistics,,repository,166,222,6
+https://openalex.org/S55260584,Probability Surveys,1549-5787,journal,165,10818,50
+https://openalex.org/S4210199350,Protest,2667-3711,journal,164,139,6
+https://openalex.org/S4210208615,Series on multivariate analysis,1793-1169,book series,164,2241,12
+https://openalex.org/S4210222854,Springer Actuarial,2523-3262,book series,164,544,12
+https://openalex.org/S4210211221,International Journal of Advanced Statistics and Probability,2307-9045,journal,164,496,11
+https://openalex.org/S4393918984,IEEE reliability magazine ,2641-8789,journal,163,113,5
+https://openalex.org/S4210220813,Jurnal Aplikasi Statistika & Komputasi Statistik,2086-4132,journal,162,214,6
+https://openalex.org/S4210235089,Advances in Pharmacology & Clinical Trials,2474-9214,journal,162,205,6
+https://openalex.org/S4306514068,International Journal of Statistics and Reliability Engineering,,journal,162,118,5
+https://openalex.org/S4210190411,Majalah Ilmiah Matematika dan Statistika,1411-6669,journal,161,78,4
+https://openalex.org/S4306548033,山西统计,,journal,161,0,0
+https://openalex.org/S4306418851,IEEE Workshop on Statistical Signal and Array Processing,,conference,160,1263,17
+https://openalex.org/S4210173830,Philosophical Transactions of the Royal Society of London (A ),0264-3820,journal,160,8291,29
+https://openalex.org/S2764851895,Journal of the Royal Statistical Society Series B (Methodological),0035-9246,journal,160,3663,14
+https://openalex.org/S4306532399,The journal of Reliability Engineering Association of Japan,,journal,160,25,3
+https://openalex.org/S4210176625,International Journal of Scientific Research in Mathematical and Statistical Sciences,2348-4519,journal,159,235,7
+https://openalex.org/S4306418721,IEEE International Conference on Software Security and Reliability Companion,,conference,159,814,15
+https://openalex.org/S4363606164,Statistiques fiscales de l'OCDE,,repository,158,52,1
+https://openalex.org/S7407067445,Fórum de Metodologias Ativas,2763-5333,journal,158,0,0
+https://openalex.org/S4210185134,Health Data Science,2097-1095,journal,157,1549,19
+https://openalex.org/S4210174932,Statistika Statistics and Economy Journal,0322-788X,journal,157,213,6
+https://openalex.org/S7407088652,International Conference on Time Series and Forecasting (ITISE),,conference,157,570,12
+https://openalex.org/S7407088014,International Conference on Mathematics and Machine Learning (ICMML),,conference,156,44,3
+https://openalex.org/S4306484150,中国统计出版社 eBooks,,ebook platform,156,653,5
+https://openalex.org/S4306524672,Prosiding Seminar Nasional Statistika | Departemen Statistika FMIPA Universitas Padjadjaran,,journal,155,44,3
+https://openalex.org/S4306556967,统计科学与实践,,journal,155,0,0
+https://openalex.org/S4363606785,OECD Health Statistics,,repository,154,458,9
+https://openalex.org/S4306514831,JAPANESE FEDERATION OF STATISTICAL SCIENCE ASSOCIATIONS,,journal,154,55,1
+https://openalex.org/S4210216985,Journal of Statistics Applications & Probability Letters,2090-844X,journal,154,404,9
+https://openalex.org/S2764988422,Bulletin of the Czech Econometric Society,1212-074X,journal,154,130,6
+https://openalex.org/S4210231384,Ingenium Revista Electrónica de Pensamiento Moderno y Metodología en Historia de la Ideas,1989-3663,journal,153,109,4
+https://openalex.org/S4210192941,National accounts statistics : analysis of main aggregates,0259-3017,book series,153,205,4
+https://openalex.org/S4210217731,Lithuanian Journal of Statistics,1392-642X,journal,152,191,6
+https://openalex.org/S4210206261,Jurnal Biostatistik Kependudukan dan Informatika Kesehatan,2775-0574,journal,152,431,10
+https://openalex.org/S4210215301,Journal of Climatology & Weather Forecasting,2332-2594,journal,151,1348,19
