@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>统计学疆域图</title><meta name="description" content="三十万篇统计学论文，一篇一个点，点出一块大陆。国界是用自助法重抽一百次画的，拿不准的地方就散开。"><meta property="og:title" content="统计学疆域图"><meta property="og:description" content="三十万篇统计学论文，一篇一个点，点出一块大陆。国界是用自助法重抽一百次画的，拿不准的地方就散开。"><meta property="og:type" content="website"><meta property="og:url" content="https://wanglu2016.github.io/tongjixue-jiangyu/"><meta property="og:image" content="https://wanglu2016.github.io/tongjixue-jiangyu/assets/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"></head>
+<body class="p-index"><header class="bar"><a class="name" href="index.html">统计学疆域图</a><nav aria-label="页面"><a href="index.html" aria-current=page>疆域</a><a href="bingqi.html">兵器</a><a href="duanya.html">断崖</a><a href="shumu.html">数目</a><a href="fenbu.html">分布</a><a href="jiuzhang.html">旧账</a><a href="bawo.html">把握</a><a href="dutu.html">读图</a></nav><a class="src" href="https://github.com/wanglu2016/tongjixue-jiangyu">源码与数据</a></header>
+<script src="assets/site.js"></script>
+<main id="app">
+<section id="stagebox"><canvas id="gl"></canvas><canvas id="ov" tabindex="0" role="application" aria-label="统计学疆域图。拖动平移，滚轮或加减号缩放，点城市看说明"></canvas>
+<div id="srch"><input id="q" type="search" placeholder="找一座城、一个人" autocomplete="off" aria-label="搜索"><div id="qr" hidden></div></div>
+<div id="lay"><span id="layer"></span></div>
+<div id="zoom"><button id="zi" aria-label="放大">＋</button><button id="zo" aria-label="缩小">－</button><button id="zh" aria-label="看全图">全</button></div>
+<div id="key"></div>
+<form id="est" onsubmit="return false"><b>这张图是估计出来的</b><label>抽多少篇<input type="range" id="en" min="2" max="5.495" step="0.005" value="5.495" aria-label="样本量"><output id="eno" class="n"></output></label><label>抹得多匀<input type="range" id="eb" min="0.6" max="8" step="0.1" value="2.2" aria-label="带宽"><output id="ebo" class="n"></output></label><div class="r"><button class="btn" id="re" type="button">换一批样本</button><span id="bs" class="small" aria-live="polite"></span></div></form>
+<button id="estb" class="btn" type="button">估计</button>
+</section>
+<aside id="side"><div id="tabs"></div><div id="pane" aria-live="polite"></div></aside>
+<section id="time"><button id="play" class="btn go" aria-label="播放">播放</button><output id="yo" class="n">2026</output><div id="tw"><canvas id="tc"></canvas><input type="range" id="tr" min="1654" max="2026" step="1" value="2026" aria-label="年份"></div><span id="win"></span></section>
+</main>
+<div id="help" hidden><div><h2>统计学疆域图</h2><p id="hp"></p><p>国界不是谁定的，是算出来的。算一次只有一条线，换一批样本再算，线会挪一挪；算<span id="hb">一百次</span>叠在一起，拿得准的地方是一条细线，拿不准的地方散成一片。统计学讲的就是这件事，所以这张图也这样画自己。</p><div class="r"><button class="btn go" id="hs">从一百篇开始，看它怎样长出来</button><button class="btn" id="hx">直接看图</button></div></div></div>
+<link rel="stylesheet" href="assets/ditu.css">
+<script src="assets/d-cheng.js"></script><script src="assets/lu.js"></script><script src="assets/ditu.js"></script>
+
+</body></html>

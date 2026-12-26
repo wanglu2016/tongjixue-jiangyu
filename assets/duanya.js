@@ -36,7 +36,7 @@ function paint(g,w,h){if(!goal){return}const K=Math.round(XR()/BW),cw=w/(2*K),y0
  if(w>=700){g.textAlign='center';g.font='15px '+DIS;g.fillStyle=RED;g.fillText('p > 0.05，不显著',X(0),30);g.fillStyle=BLUE;g.fillText('p < 0.05，显著',X(4.6),30);g.fillText('p < 0.05，显著',X(-3.7),30)}}
 function sum(h,a,b){let s=0;for(let k=0;k<BZ;k++){const z=Math.abs((k-160+.5)*BW);if(z>a&&z<b)s+=h[k]}return s}
 function read(h){const n=sum(h,0,9),sg=sum(h,1.96,9),o=sum(h,1.96,2.352),i=sum(h,1.568,1.96);const c=[['',fmt(n),'条比值'],['',(sg/n*100).toFixed(1)+'%','落在显著的一边'],['r',(o/i).toFixed(1)+' 倍','刚过线的比刚没过线的多']];
- if(gst){let g=0;for(let k=0;k<40;k++)g+=gst[k];const s=sum(h,0,1.96);c.push(['r',wan(Math.max(0,g-s))+' 条','照线外的坡势接进来，还缺这么多（最少的一种接法）'])}else c.push(['',fmt(sum(h,0,1.96)),'条没过线，还是写进了摘要']);
+ if(gst){let g=0;for(let k=0;k<40;k++)g+=gst[k];const s=sum(h,0,1.96);c.push(['r',wan(Math.max(0,g-s))+' 条','照线外的坡势接进来，大约还缺这么多（换个接法会有出入）'])}else c.push(['',fmt(sum(h,0,1.96)),'条没过线，还是写进了摘要']);
  $('#reads').replaceChildren(...c.map(([k,a,b])=>el('div',{class:k},el('b',{},a),b)))}
 $('#fsel').onchange=e=>{S.f=+e.target.value;set()};$('#yr').oninput=e=>{stop();S.y=+e.target.value;set()};
 $('#fill').onclick=e=>{S.fill=S.fill?0:1;e.target.setAttribute('aria-pressed',!!S.fill);e.target.textContent=S.fill?'拿掉补上的':'把没露面的补上';set()};
@@ -47,7 +47,7 @@ const q=H.get();if(q.f)S.f=+q.f;if(q.y)S.y=+q.y;if(q.b){S.fill=1;$('#fill').text
 const pv=$('#pv'),PB=board(pv,(g,w,h)=>{const L=w<700?8:58,R=12,y0=h-34,bw=(w-L-R)/91;let m=0;for(let k=10;k<=100;k++)m=Math.max(m,p3[k]);const Y=v=>y0-v/m*(y0-34);
  g.font='13px '+NUM;g.fillStyle=INK3;g.textAlign='right';if(w>=700)for(let v=0;v<=m;v+=20000){g.fillText(v?fmt(v):'0',L-8,Y(v)+4);g.fillRect(L-4,Y(v),4,1)}
  for(let k=10;k<=100;k++){const x=L+(k-10)*bw,y=Y(p3[k]);g.fillStyle=k<50?BLUE:RED;g.fillRect(x+.6,y,bw-1.2,y0-y)}
- g.fillStyle=INK;g.fillRect(L,y0,w-L-R,1.5);g.textAlign='center';g.font='14px '+NUM;for(let k=10;k<=100;k+=10){const x=L+(k-9.5)*bw;g.fillRect(x,y0,1.2,6);g.fillText((k/1000).toFixed(2),x,y0+22)}
+ g.fillStyle=INK;g.fillRect(L,y0,w-L-R,1.5);g.textAlign='center';g.font='14px '+NUM;for(let k=10;k<=100;k+=10){const x=L+(k-9.5)*bw;g.fillRect(x,y0,1.2,6);if(w>=700||k%20==0)g.fillText((k/1000).toFixed(2),Math.min(x,w-18),y0+22)}
  const x=L+40*bw;g.strokeStyle=INK;g.setLineDash([5,4]);g.beginPath();g.moveTo(x,26);g.lineTo(x,y0);g.stroke();g.setLineDash([]);g.textAlign='left';g.fillStyle=PAPER;const n=w<700;g.fillRect(x+8,22,n?160:250,48);g.fillStyle=INK;g.font=(n?'13px ':'15px ')+NUM;g.fillText('0.049　'+fmt(p3[49])+' 次',x+14,41);g.fillText('0.051　'+fmt(p3[51])+' 次',x+14,62)});
 pv.onpointermove=e=>{const b=pv.getBoundingClientRect(),L=PB.w<700?8:58,k=Math.floor((e.clientX-b.left-L)/((PB.w-L-12)/91))+10;k>=10&&k<=100?tip(e,`p = ${(k/1000).toFixed(3)}<br>${fmt(p3[k])} 次`):tip()};pv.onpointerleave=()=>tip();
 /* 陡度 */

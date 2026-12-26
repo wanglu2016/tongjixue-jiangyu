@@ -1,0 +1,31 @@
+name: 取数
+# 手动运行。读 OpenAlex 全库快照（约 740 GB），十八台机器同时读，一遍十五到二十五分钟。结果存到 raw-<名字> 分支。
+on:
+  workflow_dispatch:
+    inputs:
+      job: { description: 'sources 期刊名录 / p1 论文与数字 / p2 词与引用 / p3 国别 / emb 文本向量', required: true, default: p1 }
+permissions: { contents: write }
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: { fail-fast: false, matrix: { i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17] } }
+    steps:
+      - uses: actions/checkout@v4
+      - if: inputs.job == 'emb'
+        run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu --break-system-packages; pip install -q transformers --break-system-packages
+      - run: pip install -q duckdb numpy pyarrow --break-system-packages; mkdir -p out; python3 -u tools/qushu/${{ inputs.job }}.py ${{ matrix.i }} 18 2>&1 | tee out/log${{ matrix.i }}.txt
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "${{ inputs.job }}-${{ matrix.i }}", path: out, retention-days: 3, compression-level: 1 }
+  save:
+    needs: get
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: '${{ inputs.job }}-*', path: out, merge-multiple: true }
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan raw-${{ inputs.job }}; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw-${{ inputs.job }}

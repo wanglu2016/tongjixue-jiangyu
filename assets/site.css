@@ -47,6 +47,6 @@ input[type=range]::-moz-range-thumb{width:13px;height:22px;background:var(--red)
 .foot .wrap{display:grid;gap:4px}
 #tip{position:fixed;z-index:60;pointer-events:none;max-width:300px;background:var(--ink);color:#fff;padding:6px 11px;font-size:13px;line-height:1.6;opacity:0;transition:opacity .1s;left:0;top:0}
 #tip.on{opacity:1}
-@media(max-width:760px){.bar{height:auto;flex-wrap:wrap;gap:0;padding:0 0 0 14px}.bar .name,.bar h1{font-size:19px;line-height:42px}.bar .src{padding:0 14px 0 0;align-self:center}.bar nav{order:3;width:100%;margin-left:-8px}.bar nav a{padding:0 9px;font-size:15px;line-height:38px;padding-bottom:7px}
+@media(max-width:760px){.bar{height:auto;flex-wrap:wrap;gap:0;padding:0 0 0 14px}.bar .name,.bar h1{font-size:19px;line-height:42px}.bar .src{padding:0 14px 0 0;align-self:center}.bar nav{order:3;width:100%;margin-left:-8px}.bar nav{justify-content:space-between;gap:0;padding-right:6px}.bar nav a{padding:0 clamp(4px,1.9vw,9px);font-size:15px;line-height:38px;padding-bottom:7px}
  .wrap{padding:0 16px}.lead{padding:28px 0 18px}.lead h2{font-size:29px}.lead p{font-size:16px}.sec h3{font-size:22px}.sec{padding-top:34px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

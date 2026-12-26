@@ -5,7 +5,7 @@
 随机对照试验|Randomized controlled trial|1948|希尔|法|randomized controlled;randomised controlled;randomized clinical trial;randomised clinical trial;randomized trial;randomised trial;controlled clinical trial|随机化||链霉素治肺结核，药只够五十来个人用。希尔把名字封进信封，抽到谁是谁。药荒倒逼出了最公道的办法。
 吸烟与肺癌|Smoking and lung cancer|1950|多尔、希尔|数|smoking and lung cancer;british doctors|随机对照试验||两位英国人问了七百多个肺癌病人和同样多的别的病人。多尔自己抽烟，做到三分之二就戒了。
 比值比|Odds ratio|1951|康菲尔德|念|odds ratio;case control|卡方检验,吸烟与肺癌||没法等二十年看谁得癌，就倒过来：得了的和没得的，从前各抽多少烟？只要病不常见，这个比就够用。
-沙克疫苗试验|Salk vaccine field trial|1954|弗朗西斯|数|salk vaccine;polio vaccine|随机对照试验||一百多万小学生，一半打疫苗，一半打盐水，谁也不知道自己打的是什么。结果宣布那天，教堂敲了钟。
+沙克疫苗试验|Salk vaccine field trial|1954|弗朗西斯|数|salk vaccine;polio vaccine|随机对照试验||一百多万小学生参加，其中四十万人抽签，一半打疫苗，一半打盐水，谁也不知道自己打的是什么。结果宣布那天，教堂敲了钟。
 双盲|Double blinding|1948|希尔等|法|double blind;placebo controlled;placebo|随机对照试验,女士品茶||病人不知道，医生也不知道。人会不自觉地把希望看成疗效。
 曼特尔–亨塞尔法|Mantel–Haenszel method|1959|曼特尔、亨塞尔|法|mantel haenszel|比值比,辛普森悖论||老人一张表，年轻人一张表，分开比，再合成一个数。
 意向性治疗|Intention to treat|1961|希尔|念|intention to treat;intent to treat|随机对照试验||分到哪组就算哪组，吃没吃药都算。不按时吃药的人本来就容易死，剔掉他们，随机就白做了。

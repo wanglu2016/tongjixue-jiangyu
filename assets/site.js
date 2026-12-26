@@ -4,6 +4,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const INK='#16243a',INK2='#4a5870',INK3='#7f8a9c',RED='#d8412f',BLUE='#2456a6',GOLD='#e2a100',GREEN='#1c8a5e',PAPER='#fcfdfd',L1='rgba(228,84,44,.115)',L5='rgba(228,84,44,.26)';
 const NUM='Ke,"Noto Sans SC",sans-serif',DIS='Dou,"Noto Sans SC",sans-serif',TXT='"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';
 const el=(t,a={},...c)=>{const e=document.createElement(t);for(const k in a)k=='class'?e.className=a[k]:k.startsWith('on')?e.addEventListener(k.slice(2),a[k]):a[k]!=null&&a[k]!==false&&e.setAttribute(k,a[k]===true?'':a[k]);e.append(...c.flat().filter(x=>x!=null));return e};
+const fill=(e,...c)=>e.replaceChildren(...c.flat().filter(x=>x!=null));
 const fmt=n=>Math.round(n).toLocaleString('en-US');
 const wan=n=>n>=1e8?(n/1e8).toFixed(n>=1e9?0:1).replace(/\.0$/,'')+' 亿':n>=1e4?(n/1e4).toFixed(n>=1e6?0:1).replace(/\.0$/,'')+' 万':fmt(n);
 const clamp=(x,a,b)=>x<a?a:x>b?b:x,lerp=(a,b,t)=>a+(b-a)*t;
