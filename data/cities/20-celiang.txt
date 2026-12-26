@@ -4,12 +4,12 @@
 智力测验|Intelligence test|1905|比内、西蒙|数|intelligence quotient;intelligence test;iq score;binet|||法国教育部要找出跟不上班的孩子，好帮他们。比内反复说，它量的不是一个固定的东西。后来的人没听。
 比较判断律|Law of comparative judgment|1927|瑟斯顿|型|bradley terry;thurston*;paired comparison;comparative judgment|正态曲线||“偷窃有多坏”打不出分，“偷窃和造谣哪个更坏”答得出来。比得够多，自己就排成一把尺。
 李克特量表|Likert scale|1932|李克特|法|likert|||非常同意、同意、不好说、不同意、非常不同意。你这辈子填得最多的统计学发明。
-多因素分析与旋转|Factor rotation|1931|瑟斯顿、凯泽|法|varimax;factor rotation;multiple factor analysis;oblique rotation;simple structure|因子分析|因子分析|瑟斯顿说不是一个 g，是七种能力。把坐标轴转一转，两种说法都对得上数据。转到哪里算完？没有答案。
+多因素分析与旋转|Factor rotation|1931|瑟斯顿、凯泽|法|varimax;factor rotation;multiple factor analysis;oblique rotation|因子分析|因子分析|瑟斯顿说不是一个 g，是七种能力。把坐标轴转一转，两种说法都对得上数据。转到哪里算完？没有答案。
 四种尺度|Levels of measurement|1946|史蒂文斯|念|ordinal scale;level of measurement;levels of measurement;scale of measurement;ordinal data|||门牌号不能相加，名次不能取平均。听着有理，可是天天有人这么干，也没出什么大事。
 潜类别分析|Latent class analysis|1950|拉扎斯菲尔德|型|latent class;latent profile|混合分布,因子分析||问卷后面藏着几种人？他们自己也不知道自己是哪一种。
 克龙巴赫 α|Cronbach's alpha|1951|克龙巴赫|法|cronbach alpha;coefficient alpha;internal consistency|信度||一份问卷里的题是不是在问同一件事？几十万篇论文报过它。本人晚年说，它不怎么适合当信度用。
 构念效度|Construct validity|1955|克龙巴赫、米尔|念|construct validity;convergent validity;discriminant validity|信度||你说你量的是焦虑，凭什么？没有原物可比，只能看它跟别的东西的关系对不对。
-科恩 κ|Cohen's kappa|1960|科恩|法|cohen kappa;kappa coefficient;weighted kappa;kappa statistic;interrater agreement;inter rater agreement|信度||两位医生看片子，八成说法一样。可是瞎猜也能碰上六成，要先扣掉。
+科恩 κ|Cohen's kappa|1960|科恩|法|cohen kappa;kappa coefficient;weighted kappa;kappa statistic|信度||两位医生看片子，八成说法一样。可是瞎猜也能碰上六成，要先扣掉。
 拉希模型|Rasch model|1960|拉希|型|rasch|逻辑斯谛回归||人有本事，题有难度，两样摆在同一把尺子上。谁考都一样难，才算好题。
 概化理论|Generalizability theory|1963|克龙巴赫等|理|generalizability theory|信度,方差分析||分数晃动，多少怪题目，多少怪阅卷老师，多少怪那天肚子疼？
 项目反应理论|Item response theory|1968|洛德、伯恩鲍姆|型|item response|拉希模型||每道题有一条曲线：本事多大的人，有几成机会答对。托福、GRE 都靠它算分。

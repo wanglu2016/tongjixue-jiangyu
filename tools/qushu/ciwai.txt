@@ -19,7 +19,7 @@ Julia|julia language;julia package
 可能|may;might;could
 首次|first time
 相关不是因果|correlation does not imply causation;correlation is not causation;correlation does not equal causation;correlation not causation
-提高功效|underpowered;low statistical power;lack of statistical power;low power
+功效不足|underpowered;low statistical power;lack of statistical power;insufficient statistical power;limited statistical power
 样本量小|small sample size;small sample;limited sample size;small number of patients
 有待进一步研究|further research is needed;further studies are needed;more research is needed;further research;future research;further studies;further investigation
 统计学|statistical;statistics;statistically

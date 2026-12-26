@@ -15,16 +15,6 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: "p2-${{ matrix.i }}", path: out, retention-days: 3, compression-level: 1 }
-  emb:
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    strategy: { fail-fast: false, matrix: { i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17] } }
-    steps:
-      - uses: actions/checkout@v4
-      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu --break-system-packages; pip install -q transformers numpy pyarrow --break-system-packages; mkdir -p out; python3 -u tools/qushu/emb.py ${{ matrix.i }} 18 2>&1 | tee out/logemb${{ matrix.i }}.txt
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with: { name: "emb-${{ matrix.i }}", path: out, retention-days: 3, compression-level: 1 }
   save-p2:
     needs: p2
     if: always()
@@ -36,14 +26,3 @@ jobs:
       - run: |
           du -sh out; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan raw-p2; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw-p2
-  save-emb:
-    needs: emb
-    if: always()
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: { pattern: 'emb-*', path: out, merge-multiple: true }
-      - run: |
-          du -sh out; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan raw-emb; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw-emb

@@ -14,7 +14,7 @@
 概率纸|Probability paper|1914|黑曾|图|probability plot;probability paper;q q plot;qq plot;quantile quantile|正态曲线,中位数与百分位||把纵轴拉成钟形曲线的比例，正态的数据画上去就是一条直线。本图的经纬线，用的就是这种纸。
 图像统计|Isotype|1925|纽拉特、阿恩茨|图|vienna method of pictorial;pictorial statistics;pictogram|折线图与条形图||维也纳的工人不识字也看得懂：一个小人代表一万个人，多就多画几个，不把小人画大。
 茎叶图|Stem-and-leaf plot|1972|图基|图|stem and leaf|直方图||不用计算器，拿铅笔就能画的直方图，每个数还都留在上面。
-安斯科姆四重奏|Anscombe's quartet|1973|安斯科姆|数|anscombe quartet;anscombe|散点图||四组数，平均、方差、相关、回归线全都一样，画出来四个样子。先看图，再算数。
+安斯科姆四重奏|Anscombe's quartet|1973|安斯科姆|数|anscombe quartet;anscombe data;anscombe example|散点图||四组数，平均、方差、相关、回归线全都一样，画出来四个样子。先看图，再算数。
 切尔诺夫脸|Chernoff faces|1973|切尔诺夫|图|chernoff face|||把十几个变量画成一张脸，嘴角是利润，眉毛是负债。人认脸最在行。好看，但没人真用。
 箱线图|Box plot|1977|图基|图|box plot;boxplot;box and whisker|中位数与百分位||五个数画成一只盒子两根须，几十组数据并排一站就能比。
 探索性数据分析|Exploratory data analysis|1977|图基|念|exploratory data analysis|箱线图,茎叶图|内曼–皮尔逊引理|图基说，别急着审案子，先像侦探一样到现场看看。数据会说出你没想到要问的事。

@@ -10,7 +10,7 @@
 交叉验证|Cross-validation|1974|斯通、盖瑟|法|cross validat*;leave one out|刀切法,赤池信息量||留一份不给模型看，最后拿来考它。
 EM 算法|EM algorithm|1977|登普斯特、莱尔德、鲁宾|法|em algorithm;expectation maximi*|最大似然法||不知道谁属于哪一类，就先猜，按猜的去算，再按算的去猜，一圈比一圈好。各行各业早有人在用，这篇给了它名字。
 自助法|Bootstrap|1979|埃弗龙|法|bootstrap|刀切法,蒙特卡洛方法||没法把研究重做一千次，就把手里这一百个数当成全世界，有放回地再抽一千遍。这张图的一百条国界，就是这样画的。
-S 语言|S language|1976|钱伯斯|具|s language;s plus|||贝尔实验室的人想把脑子里的念头很快变成程序。R 是它的孩子。
+S 语言|S language|1976|钱伯斯|具|s plus|||贝尔实验室的人想把脑子里的念头很快变成程序。R 是它的孩子。
 SAS|SAS|1976|古德奈特等|具|sas software;sas institute;proc mixed;sas macro;sas proc|方差分析||北卡罗来纳州算农业试验用的程序，后来进了每一家药厂。
 SPSS|SPSS|1968|尼、本特、赫尔|具|spss|||三个研究生给政治系写的。社会科学家从此不必懂矩阵。
 哈密顿蒙特卡洛|Hamiltonian Monte Carlo|1987|杜安、尼尔|法|hamiltonian monte carlo;hybrid monte carlo;no u turn|梅特罗波利斯算法||不要瞎走。把它当成一个在碗里滚的小球，推一把，滑到老远的地方再停。

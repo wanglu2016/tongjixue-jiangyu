@@ -14,7 +14,7 @@
 断点回归|Regression discontinuity|1960|西斯尔思韦特、坎贝尔|法|regression discontinuity|多元回归||考 60 分的拿到奖学金，59 分的没有。这一分之差的两拨人，本来差不多。
 弱工具变量|Weak instruments|1997|斯泰格、斯托克|谬|weak instrument;weak identification;many instruments|工具变量||拿出生的季度当工具，三十多万人的数据。有人把季度换成瞎编的，算出来一样漂亮。
 合成控制法|Synthetic control|2003|阿巴迪、加德亚萨瓦尔|法|synthetic control|两重差分||加州禁烟，拿哪个州来比？哪个都不像。那就掺一个：几分犹他，几分内华达，几分科罗拉多。
-实地随机实验|Randomized field experiments|2003|班纳吉、迪弗洛、克雷默|法|field experiment;randomized evaluation;randomised evaluation|随机对照试验||印度的村子里，打疫苗送一袋扁豆，来的人多出好几倍。经济学家也下田抽签了。
+实地随机实验|Randomized field experiments|2003|班纳吉、迪弗洛、克雷默|法|randomized evaluation;randomised evaluation;randomized field experiment;natural field experiment;field experiments in economics;large scale field experiment|随机对照试验||印度的村子里，打疫苗送一袋扁豆，来的人多出好几倍。经济学家也下田抽签了。
 可信性革命|Credibility revolution|2010|安格里斯特、皮施克|念|credibility revolution;mostly harmless|断点回归,两重差分,自然实验,实地随机实验|联立方程模型|别再给我看一整套方程，先告诉我，你的数据凭什么像一场实验。
 交错两重差分|Staggered difference-in-differences|2021|古德曼-贝肯、卡拉韦等|谬|staggered adoption;staggered treatment;two way fixed effect;twoway fixed effect;parallel trends|两重差分|两重差分|各地先后上马一项政策，大家照老办法算了二十年。拆开一看，早上马的被拿去给晚上马的当对照，正负号都可能反过来。
 面板单位根|Panel unit roots|1992|莱文、林、佩萨兰|法|panel unit root;panel cointegration;cross sectional dependence;interactive fixed effect;factor model|单位根检验,面板数据||一国六十年的数据太短，那就三十国一起看。

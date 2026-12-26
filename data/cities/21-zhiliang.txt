@@ -10,11 +10,11 @@
 指数加权移动平均图|EWMA chart|1959|罗伯茨|图|ewma;exponentially weighted moving average|控制图,指数平滑||越久的越不算数，用来抓那种慢慢走偏的毛病。
 田口方法|Taguchi method|1960|田口玄一|法|taguchi;robust parameter design|正交表||瓷砖烧出来大小不一，因为窑里有冷有热。与其改窑，不如改配方，让它冷热都不怕。统计学家嫌他算得糙，工厂照用。
 加速寿命试验|Accelerated life testing|1970|纳尔逊|法|accelerated life;accelerated test;accelerated degradation|韦布尔分布||要保证用十年，不能等十年。加热、加压、加电，让它三个月老死，再推回去。
-过程能力指数|Process capability index|1974|朱兰、凯恩|法|process capability;capability ind*;cpk|控制图||机器晃的宽窄，和图纸许可的宽窄，比一比。一个数就交差，所以人人爱用。
+过程能力指数|Process capability index|1974|朱兰、凯恩|法|process capability;capability index;capability indices|控制图||机器晃的宽窄，和图纸许可的宽窄，比一比。一个数就交差，所以人人爱用。
 多元控制图|Multivariate control chart|1947|霍特林|图|multivariate control chart;multivariate process|控制图,霍特林 T²||轰炸瞄准器有十几个尺寸，个个合格，合在一起却不对劲。
 六西格玛|Six Sigma|1986|史密斯|念|six sigma|过程能力指数||百万次里只许错三四次。严格照正态算，那其实是四点五个西格玛。
 挑战者号的 O 形圈|Challenger O-rings|1986|达拉尔等|数|space shuttle challenger;challenger disaster;challenger accident;challenger o ring|逻辑斯谛回归||发射前夜，工程师们看温度和漏气的图，只画了漏过的那七次，看不出名堂。把没漏的十六次添上去，谁都看得出来：天冷不能飞。
 退化模型|Degradation model|1993|卢、米克|型|degradation model;degradation data;degradation process;wiener process degradation|加速寿命试验,布朗运动||不等它坏，看它一天天怎么旧下去。
 轮廓监控|Profile monitoring|2004|伍德尔等|法|profile monitoring|多元控制图,多元回归||要管住的不是一个数，是一整条曲线。
 测量系统分析|Gauge R&R|1960|美国汽车业|法|gauge repeatability;gage repeatability;gauge r r;gage r r;measurement system analysis;repeatability and reproducibility|方差分析,控制图||零件不合格，先问问卡尺合不合格。
-应力强度模型|Stress–strength model|1956|伯恩鲍姆|型|stress strength;reliability estimat*;system reliability|曼–惠特尼检验,韦布尔分布||力气比担子大的机会有多少？
+应力强度模型|Stress–strength model|1956|伯恩鲍姆|型|stress strength model;stress strength reliability;stress strength;reliability estimat*|曼–惠特尼检验,韦布尔分布||力气比担子大的机会有多少？

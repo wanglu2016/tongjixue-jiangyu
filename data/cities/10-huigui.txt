@@ -4,7 +4,7 @@
 多元回归|Multiple regression|1897|尤尔|法|multiple regression;multiple linear regression;linear regression;regression analysis|最小二乘法,相关||英国的穷人为什么多起来？尤尔把院外救济、老人比例、人口增减一起放进式子。社会科学从此有了主力兵器。
 决定系数|Coefficient of determination|1921|赖特|念|coefficient of determination;r squared|多元回归,相关||你的模型解释了多少？从零到一，给个分数。高了不一定对，低了不一定没用。
 概率单位模型|Probit model|1934|布利斯|型|probit|正态曲线||多大的药量能毒死一半的虫？每只虫有自己扛得住的线，那条线照正态分布。
-多重共线性|Multicollinearity|1934|弗里希|谬|multicollinearity;collinearity;collinear|多元回归||两个变量总是一起动，功劳就分不清是谁的。系数会忽正忽负，标准误大得吓人。
+多重共线性|Multicollinearity|1934|弗里希|谬|multicollinearity;collinearity|多元回归||两个变量总是一起动，功劳就分不清是谁的。系数会忽正忽负，标准误大得吓人。
 生态谬误|Ecological fallacy|1950|鲁滨逊|谬|ecological fallacy;ecological correlation;ecological inference|相关,可变面元问题||移民多的州，识字率高；可移民自己识字的反而少，他们只是爱往识字的州搬。整体的相关，不能套到个人头上。
 混合效应模型|Mixed-effects model|1950|亨德森、莱尔德、韦尔|型|mixed model;mixed effect;random effect;mixed effects model;linear mixed|方差分析||同一个学校的孩子像，同一头牛的几次产奶像。给每个学校、每头牛一个自己的偏差，再说这些偏差从同一口钟里来。
 逻辑斯谛回归|Logistic regression|1958|伯克森、考克斯|法|logistic regression;logistic model;logit model|概率单位模型||答案只有是和否，直线会冲到零以下、一以上，就把它掰成一条 S。医学论文里用得最多的模型之一。

@@ -534,8 +534,8 @@
 "ph": [
 "strong mixing",
 "alpha mixing",
-"mixing condition",
-"beta mixing"
+"beta mixing",
+"phi mixing"
 ],
 "cheng": [
 6
@@ -1620,7 +1620,8 @@
 "g": 3,
 "ph": [
 "anscombe quartet",
-"anscombe"
+"anscombe data",
+"anscombe example"
 ],
 "cheng": [
 74
@@ -3347,11 +3348,9 @@
 "g": 6,
 "ph": [
 "anytime valid",
-"e process",
 "test martingale",
 "safe testing",
-"confidence sequence",
-"e values"
+"confidence sequence"
 ],
 "cheng": [
 170,
@@ -4268,8 +4267,7 @@
 "g": 9,
 "ph": [
 "multicollinearity",
-"collinearity",
-"collinear"
+"collinearity"
 ],
 "cheng": [
 232
@@ -7046,8 +7044,7 @@
 "ph": [
 "local average treatment",
 "complier",
-"principal stratification",
-"noncompliance"
+"principal stratification"
 ],
 "cheng": [
 374,
@@ -7082,9 +7079,10 @@
 "g": 15,
 "ph": [
 "dynamic treatment regime",
-"individualized treatment",
+"individualized treatment rule",
+"individualized treatment regime",
 "treatment regime",
-"precision medicine"
+"sequential multiple assignment"
 ],
 "cheng": [
 384
@@ -7156,8 +7154,8 @@
 "g": 15,
 "ph": [
 "unmeasured confounder",
-"sensitivity analysis for",
-"e value for"
+"e value for unmeasured",
+"sensitivity analysis for unmeasured"
 ],
 "cheng": [
 378
@@ -7884,7 +7882,6 @@
 "k": "具",
 "g": 17,
 "ph": [
-"s language",
 "s plus"
 ],
 "cheng": [],
@@ -8642,8 +8639,10 @@
 "ph": [
 "shapley additive",
 "shap value",
-"shap",
-"shapley value"
+"shapley value",
+"treeshap",
+"shap analysis",
+"shap explan*"
 ],
 "cheng": [
 461
@@ -8719,7 +8718,11 @@
 "k": "法",
 "g": 18,
 "ph": [
-"score matching"
+"denoising score matching",
+"score matching estimat*",
+"score matching objective",
+"score matching method",
+"hyvarinen"
 ],
 "cheng": [
 137
@@ -8895,8 +8898,7 @@
 "varimax",
 "factor rotation",
 "multiple factor analysis",
-"oblique rotation",
-"simple structure"
+"oblique rotation"
 ],
 "cheng": [
 483
@@ -8989,9 +8991,7 @@
 "cohen kappa",
 "kappa coefficient",
 "weighted kappa",
-"kappa statistic",
-"interrater agreement",
-"inter rater agreement"
+"kappa statistic"
 ],
 "cheng": [
 484
@@ -9407,8 +9407,8 @@
 "g": 20,
 "ph": [
 "process capability",
-"capability ind*",
-"cpk"
+"capability index",
+"capability indices"
 ],
 "cheng": [
 505
@@ -9536,9 +9536,10 @@
 "k": "型",
 "g": 20,
 "ph": [
+"stress strength model",
+"stress strength reliability",
 "stress strength",
-"reliability estimat*",
-"system reliability"
+"reliability estimat*"
 ],
 "cheng": [
 401,
@@ -10249,9 +10250,12 @@
 "k": "法",
 "g": 22,
 "ph": [
-"field experiment",
 "randomized evaluation",
-"randomised evaluation"
+"randomised evaluation",
+"randomized field experiment",
+"natural field experiment",
+"field experiments in economics",
+"large scale field experiment"
 ],
 "cheng": [
 346

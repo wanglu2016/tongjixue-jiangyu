@@ -25,11 +25,11 @@ SCAD 与神谕性质|SCAD and the oracle property|2001|范剑青、李润泽|法
 仿冒变量|Knockoffs|2015|巴伯、坎代斯|法|knockoff|错误发现率,LASSO||给每个变量造一个假的替身，一起放进去比。真的比不过自己的替身，就淘汰。
 选择之后的推断|Selective inference|2013|伯克、泰勒、蒂布希拉尼|理|selective inference;post selection inference;post selection|LASSO,多重比较|逐步回归|先挑出最好看的，再检验它好不好看，当然好看。要把挑过这件事也算进去。
 算法公平|Algorithmic fairness|2016|克莱因伯格、丘德乔娃等|念|algorithmic fairness;fair machine learning;fairness in machine learning;group fairness|灵敏度与特异度||一个给犯人打分的程序，两边都说自己有理。后来证明：两种公平，除非两群人本来一样，否则不能同时满足。
-沙普利解释值|SHAP values|2017|伦德伯格、李秀仁|法|shapley additive;shap value;shap;shapley value|梯度提升||黑箱说你贷不到款。拆开看：收入扣三分，年龄加一分。分账的办法来自合作博弈。
+沙普利解释值|SHAP values|2017|伦德伯格、李秀仁|法|shapley additive;shap value;shapley value;treeshap;shap analysis;shap explan*|梯度提升||黑箱说你贷不到款。拆开看：收入扣三分，年龄加一分。分账的办法来自合作博弈。
 双重下降|Double descent|2019|贝尔金等|理|double descent;benign overfitting;overparameteri*;over parameteri*|过拟合,偏差与方差|偏差与方差|参数多到把每个点都背下来，照理该一败涂地，结果错误率又往下掉了。教科书那条 U 形曲线只画了左半边。
 协变量漂移|Covariate shift|2000|下平英寿|念|covariate shift;distribution shift;domain adaptation;transfer learning|||在甲医院学的，搬到乙医院就不灵了，因为来看病的人不一样。
 生成扩散模型|Diffusion models|2015|索尔-迪克斯坦、宋飏、何等|型|denoising diffusion;score based generative;diffusion probabilistic;generative model;generative adversarial|朗之万动力学,得分匹配||往照片里一点点撒沙子，直到全是沙子，再学怎样一粒粒捡回来。学会了，就能从一把沙子里捡出没有存在过的照片。
-得分匹配|Score matching|2005|许韦里宁|法|score matching|费希尔信息||概率的总量算不出来？只学它往哪个方向升得快，总量就消掉了。
+得分匹配|Score matching|2005|许韦里宁|法|denoising score matching;score matching estimat*;score matching objective;score matching method;hyvarinen|费希尔信息||概率的总量算不出来？只学它往哪个方向升得快，总量就消掉了。
 朗之万动力学|Langevin dynamics|1996|罗伯茨、特威迪|法|langevin|梅特罗波利斯算法,布朗运动||顺着坡往上走，每步再随便抖一下。走久了，就是在照那个分布抽样。
 大语言模型|Large language model|2017|瓦斯瓦尼等|型|large language model;language model;chatgpt|马尔可夫链,深度学习||马尔可夫一百多年前数过普希金的字母，猜下一个是元音还是辅音。这是同一件事，只是数的字多了几万亿倍。
 预测驱动的推断|Prediction-powered inference|2023|安杰洛普洛斯等|法|prediction powered|双重稳健,大语言模型||让模型标一百万条，再请人标一千条。用人标的去算模型偏了多少，两样加起来，省钱，而且不骗人。
