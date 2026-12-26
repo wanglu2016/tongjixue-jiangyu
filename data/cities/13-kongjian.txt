@@ -1,0 +1,21 @@
+空间自相关|Spatial autocorrelation|1950|莫兰、吉里|法|spatial autocorrelation;moran i;spatial dependence;spatial correlation|相关||邻居总是比远处的更像。像多少，给一个数。
+克里金法|Kriging|1951|克里格、马瑟龙|法|kriging;variogram;geostatistic*;semivariogram|空间自相关,高斯–马尔可夫定理||南非的矿工程师克里格想知道，两口钻井之间的金子有多少。近的点话重，远的点话轻，轻重由数据来定。
+高斯过程|Gaussian process|1960|马瑟龙、奥哈根|型|gaussian process;gaussian random field;gaussian field|多元正态分布,克里金法||不猜一条曲线，猜一整把曲线。有数据的地方捏紧，没数据的地方散开。
+地理学第一定律|Tobler's first law|1970|托布勒|念|first law of geography;tobler|空间自相关||万物都和万物相关，近的比远的更相关。
+可变面元问题|Modifiable areal unit problem|1934|格尔克、奥彭肖|谬|modifiable areal unit|分级统计地图||同样的人口，区划一画一改，相关能从没有变到几乎完全相关。选区也是这样划出来的。
+马尔可夫随机场|Markov random field|1974|贝萨格|型|markov random field;conditional autoregressive;conditional auto regressive;auto logistic;autologistic|马尔可夫链,空间自相关||每一格只看紧挨着的几格。一张照片、一块田、一个县，都能这样拼。
+空间点格局|Spatial point pattern|1977|里普利|法|ripley k;spatial point process;spatial point pattern|点过程||林子里的树，是乱长的、扎堆的，还是互相躲着的？
+疾病地图|Disease mapping|1991|贝萨格、约克、莫利耶|型|disease mapping;disease map|马尔可夫随机场,分层贝叶斯||最高和最低的癌症发病率都出在小县，因为人少，碰巧的多。让邻县互相借一点，地图才能看。
+地理加权回归|Geographically weighted regression|1996|福瑟林厄姆等|法|geographically weighted regression|变系数模型||同样多一间房，在市中心和在郊外值的钱不一样。让系数跟着地方走。
+空间扫描统计|Spatial scan statistic|1997|库尔多夫|法|spatial scan statistic;scan statistic;satscan|空间点格局||拿大大小小的圆在地图上扫，看哪个圈里的病人多得不像碰巧，再为扫了这么多次扣掉分。
+极值理论|Extreme value theory|1928|费希尔、蒂皮特、格涅坚科|理|extreme value;extreme value distribution;extreme value theory;extreme order|中心极限定理||很多数的平均是钟形，很多数的最大值是什么形？只有三种。
+百年一遇|Return period|1941|冈贝尔|念|return period;gumbel;flood frequency;return level|极值理论||不是说一百年来一回，是说每年都有百分之一。冈贝尔说，不可能的事总会发生，而且在它该发生的时候。
+三角洲的堤|Delta Works|1953|范丹齐格、德哈恩|数|delta works;dike height;dike ring;sea dike|极值理论||1953 年一夜风暴，荷兰淹死一千八百多人。堤该修多高？要防一万年一遇的水，可记录只有一百年。
+超阈值模型|Peaks over threshold|1975|皮肯兹、巴尔克马、德哈恩|型|generalized pareto;peaks over threshold;peak over threshold;threshold exceedance|极值理论,帕累托分布||别只看每年最高的一次，凡是越过线的都算进来。
+最大稳定过程|Max-stable process|1984|德哈恩、史密斯|型|max stable;extremal dependence;tail dependence;multivariate extreme|极值理论,高斯过程||一场热浪不会只热一个站。极端的事在空间上怎样连成片？
+未见物种|Unseen species|1943|费希尔、古德、赵莲菊|法|species richness estimat*;chao1;unseen species;species accumulation;number of unseen|标记重捕||在马来亚捉了几年蝴蝶，还有多少种没捉到？看那些只见过一次的有多少。有人用它估过莎士比亚认得却没写下的词。
+距离抽样|Distance sampling|1993|巴克兰等|法|distance sampling;line transect|标记重捕||沿一条直线走，远处的鸟会漏看。漏多少，从看见的距离里就能算出来。
+占域模型|Occupancy model|2002|麦肯齐等|型|occupancy model*;site occupancy;imperfect detection|隐马尔可夫模型||没看见老虎，是没有，还是没看见？多去几次就分得开。
+环境监测的空间预测|Spatio-temporal modelling|1999|克雷西、维克尔|型|spatio temporal;spatiotemporal model*;space time model;space time covariance|克里金法,卡尔曼滤波||雾霾在地图上飘。空间要管，时间也要管，还得算得动。
+嵌套拉普拉斯近似|INLA|2009|鲁埃、马蒂诺、肖邦|法|integrated nested laplace;inla;spde approach|马尔可夫随机场,分层贝叶斯|马尔可夫链蒙特卡洛|贝叶斯模型要跑一整夜？对这一大类，几秒钟就够，而且几乎一样准。
+极端事件归因|Extreme event attribution|2004|斯托特、斯通、艾伦|法|event attribution;detection and attribution;attribution of extreme|极值理论,潜在结果||2003 年欧洲热死几万人，该怪谁？没有人类排放的世界里，这样的夏天少一半以上。

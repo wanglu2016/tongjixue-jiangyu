@@ -1,0 +1,25 @@
+柯西的反例|Cauchy distribution|1853|柯西|谬|cauchy distribution;cauchy prior;cauchy error;cauchy noise|大数定律|取平均|有一种误差，量一万次取平均，和只量一次一样不准。平均数不是万灵药。
+秩相关|Spearman's rank correlation|1904|斯皮尔曼|法|spearman rank;spearman rho;spearman correlation;rank correlation|相关||不管差多少，只管排第几。
+弗里德曼检验|Friedman test|1937|米尔顿·弗里德曼|法|friedman test|方差分析,秩相关||几位评委给几种酒排座次，意见一致吗？发明它的人后来当了货币主义的头领。
+肯德尔 τ|Kendall's tau|1938|肯德尔|法|kendall tau|秩相关||随便挑两个人，两个榜上谁先谁后说法一致的，占几成？
+威尔科克森检验|Wilcoxon test|1945|威尔科克森|法|wilcoxon;signed rank;rank sum test|t 检验||化学家威尔科克森嫌 t 检验算得慢，把数换成名次加一加。论文只有四页。
+曼–惠特尼检验|Mann–Whitney U test|1947|曼、惠特尼|法|mann whitney|威尔科克森检验||甲组随便一个人比乙组随便一个人高，机会有多大？
+U 统计量|U-statistics|1948|霍夫丁|理|u statistic|中心极限定理||把每一对、每三个都拿来算一遍再平均。看着乱成一团，照样归到正态。
+相对效率|Asymptotic relative efficiency|1948|皮特曼|念|asymptotic relative efficiency;pitman efficiency;asymptotic efficiency|威尔科克森检验||改用名次会亏多少？数据真是钟形时只亏 4.5%；要是有怪数，反而赚大了。
+最近邻|Nearest neighbours|1951|菲克斯、霍奇斯|法|nearest neighbor;nearest neighbour|||找身边最像你的几个人，看他们是什么，你多半也是。
+克鲁斯卡尔–沃利斯检验|Kruskal–Wallis test|1952|克鲁斯卡尔、沃利斯|法|kruskal wallis|威尔科克森检验,方差分析||三组以上，用名次做的方差分析。
+保序回归|Isotonic regression|1955|艾尔、布伦克|法|isotonic regression;isotonic;shape constrained;shape restricted;monotone regression;log concave|最大似然法||只知道药量越大反应越大，别的什么都不说，也能画出一条线来。
+核密度估计|Kernel density estimation|1956|罗森布拉特、帕曾|法|kernel density;kernel estimat*;parzen;density estimation|直方图||每个点上放一座小山丘，加起来就是地形。山丘多宽，看到的山就多不一样。这张地图就是这样画出来的。
+核回归|Kernel regression|1964|纳达拉亚、沃森|法|kernel regression;nadaraya watson;nonparametric regression;kernel smoothing|核密度估计||不猜直线还是抛物线，拿一扇窗子滑过去，窗里的取个平均。
+稳健估计|Robust estimation|1964|图基、胡贝尔|法|robust estimat*;robust statistic;m estimator;m estimation;huber|最大似然法,切尾均值||数据里混进百分之几的坏点，平均数就完了。折中一下：近的照平均算，远的照中位数算。
+影响函数|Influence function|1968|汉佩尔|念|influence function|稳健估计||往数据里添一个点，添在这里，结论会挪多少？
+崩溃点|Breakdown point|1968|汉佩尔、多诺霍|念|breakdown point|稳健估计||坏到几成，这个办法就彻底没用了？平均数是零，中位数是一半。
+数据深度|Data depth|1975|图基、刘瑞|念|data depth;halfspace depth;simplicial depth;depth function;tukey depth|中位数与百分位||一条线上有中间，一团点的中间在哪里？从外往里一层层剥，剥到最后那个。
+样条平滑|Smoothing spline|1975|沃赫拜|法|smoothing spline;penalized spline;p spline;spline smoothing;regression spline;b spline|核回归||一根有弹性的尺子，又要靠近每个点，又不肯弯得太急。软硬由交叉验证来调。
+局部加权回归|LOWESS|1979|克利夫兰|法|lowess;loess;locally weighted|核回归,稳健估计||在每个地方各画一小段直线，接起来就是一条顺滑的曲线。散点图上那条弯线多半是它。
+最小中位数平方|Least median of squares|1984|鲁索|法|least median of squares;least trimmed squares;minimum covariance determinant;high breakdown|崩溃点||让误差的中位数最小。一半的数据都是坏的，它还站得住。
+局部多项式回归|Local polynomial regression|1992|范剑青|法|local polynomial;local linear;bandwidth selection;bandwidth selector|核回归,局部加权回归||窗子滑到边上，平均会偏。改画一小段斜线，毛病自己就没了。
+小波收缩|Wavelet shrinkage|1994|多诺霍、约翰斯通|法|wavelet shrinkage;wavelet threshold*;wavelet denoising;wavelet estimat*;wavelet regression|核回归,斯坦因悖论||把信号拆成大大小小的波纹，太小的当噪声扔掉。尖角留得住，毛刺去得掉。
+距离相关|Distance correlation|2007|塞凯伊、里佐|法|distance correlation;distance covariance;energy distance|相关||相关系数是零，不等于没关系：抛物线就是零。这个数等于零，才是真的不相干。
+核两样本检验|Kernel two-sample test|2012|格雷顿等|法|maximum mean discrepancy;kernel two sample;reproducing kernel hilbert;hilbert schmidt independence|曼–惠特尼检验,支持向量机||两堆图片是不是同一个来源？让一个最挑剔的裁判去找它们的差别，找不出就算一样。
+切尾均值|Trimmed mean|1960|图基|法|trimmed mean;winsori*;contaminated normal|中位数与百分位,肖维涅准则||去掉一个最高分，去掉一个最低分。

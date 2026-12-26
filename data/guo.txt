@@ -1,0 +1,23 @@
+gailv|概率|Probability|极限与不等式
+guocheng|过程|Stochastic processes|随机怎样随时间走
+fenbu|分布|Distributions|偶然的各种形状
+tubiao|图表|Graphics|把数画出来
+chouyang|抽样|Surveys & census|数全体，或者问几个
+guji|估计|Estimation|从数据猜真相
+jianyan|检验|Testing|是碰巧吗
+beiyesi|贝叶斯|Bayesian|带着看法看数据
+shiyan|实验|Design of experiments|让数据来得公道
+huigui|回归|Regression|一样东西怎样跟着另一样变
+duoyuan|多元|Multivariate|许多变量一起看
+shixu|时序|Time series|昨天和明天
+kongjian|空间|Spatial & extremes|远近与极端
+shengcun|生存|Survival|还有多久
+yixue|临床|Clinical & meta-analysis|这药管用吗
+yinguo|因果|Causal inference|是它造成的吗
+feican|非参与稳健|Nonparametric & robust|少假定一点
+jisuan|计算|Computation|让机器去掷骰子
+xuexi|学习|Learning & high dimensions|让机器去猜
+celiang|测量|Psychometrics|给看不见的东西一把尺
+zhiliang|质量|Quality & reliability|管住晃动
+yichuan|遗传|Genetics & genomics|血统、基因与账本
+jiliang|计量经济|Econometrics|没有实验室的科学

@@ -1,0 +1,28 @@
+取平均|Taking the mean|1722|科茨|念|arithmetic mean;sample mean|||同一颗星量了六次，六个数都不同，信哪个？从前的人挑“最好”的一次。科茨说，把它们放到秤上，取重心。
+肖维涅准则|Outlier rejection|1863|皮尔斯、肖维涅|法|outlier detection;outlier rejection;chauvenet|正态曲线||离得太远的那个数，能不能扔？有人给出扔的标准，有人骂这是修改证据。至今没有吵完。
+最小二乘法|Least squares|1805|勒让德、高斯|法|least squares|取平均||让误差的平方加起来最小。高斯说自己 1795 年就在用，靠它找回了丢失的谷神星。两人为谁先谁后闹翻。
+误差定律|Law of errors|1809|高斯|理|theory of errors;law of errors;law of error;gaussian error|正态曲线,最小二乘法||误差要长什么样，取平均才是最好的办法？高斯倒着推，推出来就是那口钟。
+高斯–马尔可夫定理|Gauss–Markov theorem|1821|高斯|理|gauss markov|最小二乘法||不管误差是不是钟形，只要不偏、不相干、一样散，线性的办法里没有比最小二乘更准的。
+矩估计|Method of moments|1894|皮尔逊|法|method of moments;moment estimator|混合分布||样本的平均数对上理论的平均数，样本的方差对上理论的方差，解方程。
+最大似然法|Maximum likelihood|1922|费希尔|法|maximum likelihood|误差定律|矩估计|哪一种真相最能让眼前的数据显得不稀奇，就信哪一种。费希尔二十二岁起了头，十年后才想透。
+充分统计量|Sufficient statistic|1922|费希尔|念|sufficient statistic;minimal sufficient;sufficiency principle|最大似然法||抛一百次硬币，只要记住正面几次，先后次序可以忘掉。一堆数据压成一两个数，一点不亏。
+费希尔信息|Fisher information|1925|费希尔|念|fisher information;information matrix|最大似然法||一个样本里到底有多少信息？看似然的山峰有多尖。
+信仰推断|Fiducial inference|1930|费希尔|念|fiducial inference;fiducial distribution;fiducial argument;fiducial probabilit*;generalized fiducial;fiducial interval;fiducial limit|最大似然法|逆概率|费希尔想不用先验就得到参数的概率。没人弄得懂，他自己也越说越乱。近年有人把它捡回来修。
+置信区间|Confidence interval|1937|内曼|法|confidence interval;confidence limit|中心极限定理|信仰推断|说真值在 3 到 5 之间，有 95% 的把握。意思是照这个办法画一百个区间，约有九十五个套得住。几乎人人都理解错。
+统计决策论|Statistical decision theory|1939|瓦尔德|理|statistical decision theory;decision theoretic;statistical decision function|内曼–皮尔逊引理||估计、检验、预测，都是在跟老天爷赌。先说清错了赔多少，再谈哪个办法好。
+极小化极大|Minimax|1939|瓦尔德|念|minimax|统计决策论||假定老天爷专跟你作对，怎样让最坏的情形不那么坏？
+克拉默–拉奥下界|Cramér–Rao bound|1945|拉奥、克拉默|理|cramer rao|费希尔信息||再聪明的办法也有个准的极限。拉奥那年二十四岁，据说学生在课上问，他当晚就证了出来。
+拉奥–布莱克韦尔定理|Rao–Blackwell theorem|1945|拉奥、布莱克韦尔|理|rao blackwell|充分统计量||随便一个粗糙的估计，拿充分统计量过一遍，只会更准，不会更差。
+无偏估计|Unbiased estimation|1950|莱曼、谢费|念|unbiased estimat*;minimum variance unbiased;umvu*|拉奥–布莱克韦尔定理||平均来说不高不低。听着天经地义，后来发现，有时候故意偏一点更好。
+超有效|Superefficiency|1951|霍奇斯|谬|superefficien*|最大似然法|最大似然法|他造了一个怪估计，在某一点上比最大似然还准。代价是在附近的点上糟得一塌糊涂。
+巴苏定理|Basu's theorem|1955|巴苏|理|basu theorem|充分统计量||知道了充分统计量，跟参数无关的那些量就和它各走各路。
+斯坦因悖论|Stein's paradox|1956|斯坦因、詹姆斯|谬|stein paradox;james stein;stein estimator;shrinkage estimat*;stein type|极小化极大|无偏估计|同时估三样不相干的东西，比如小麦收成、击球率和茶叶价钱，分开取平均竟然不是最好的。把它们一起往中间缩一缩，总误差必定更小。
+似然原则|Likelihood principle|1962|伯恩鲍姆|理|likelihood principle|充分统计量|p 值|他证明：接受两条谁都同意的道理，就得承认“本来可能看到但没看到”的数据不该算数。那么 p 值就站不住。很多人不肯接受。
+估计方程|Estimating equations|1960|戈丹贝|法|estimating equation;estimating function;generalized estimating function|最大似然法||不必写出整个似然，有一个平均为零的方程就能往下做。
+拟似然|Quasi-likelihood|1974|韦德伯恩|法|quasi likelihood|估计方程,广义线性模型||分布说不清，方差怎样随平均数变总说得清。这就够用了。
+渐近正态族|Local asymptotic normality|1960|勒卡姆|理|local asymptotic normality;locally asymptotically normal;le cam|克拉默–拉奥下界||样本够多的时候，放大了看，难题都变成同一道题：给一个正态，猜它的中心。
+赤池信息量|Akaike information criterion|1973|赤池弘次|法|akaike;information criteri*;model selection criteri*|最大似然法||参数多一个，拟合总会好一点，所以要罚。罚多少？赤池说在挤电车上班的路上想到的。
+经验似然|Empirical likelihood|1988|欧文|法|empirical likelihood|最大似然法,自助法||不假定分布，也能有似然。每个数据各拿一份权重，让它们自己去满足条件。
+复合似然|Composite likelihood|1988|林赛|法|composite likelihood;pseudolikelihood;pseudo likelihood;pairwise likelihood|最大似然法||整盘的概率算不动，就两个两个地算，乘起来凑合用，居然还对。
+半参数效率|Semiparametric efficiency|1993|比克尔等|理|semiparametric efficien*;efficient influence function;efficient score;semiparametric model|渐近正态族||只关心一个数，别的都不想假定。这时最准能准到哪里？
+德尔塔方法|Delta method|1946|克拉默|法|delta method|中心极限定理||知道平均数有多准，它的对数有多准？在那一点画条切线就行。

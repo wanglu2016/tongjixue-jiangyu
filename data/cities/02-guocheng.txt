@@ -1,0 +1,20 @@
+分支过程|Branching process|1874|高尔顿、沃森|型|branching process;galton watson|期望||英国的名门姓氏为什么一个个断了？不必怪血统衰落，平均每人不到一个儿子传姓，迟早要断。
+泊松过程|Poisson process|1903|伦德伯格|型|poisson process|泊松分布||理赔、电话、放射性的滴答声，一下一下来，不约而同。瑞典的保险精算最先把它写出来。
+随机游走|Random walk|1905|皮尔逊|型|random walk|中心极限定理||皮尔逊在《自然》上发问：一个人走一段就随便转个向，最后在哪里？瑞利答了。皮尔逊说，找醉汉，最好去他出发的地方找。
+布朗运动|Brownian motion|1905|巴舍利耶、爱因斯坦、维纳|型|brownian motion;wiener process|随机游走,中心极限定理||花粉在水里乱抖，巴黎的债券价格乱跳，是同一种路线：处处连着，处处说不出方向。
+马尔可夫链|Markov chain|1906|马尔可夫|型|markov chain|大数定律||明天只看今天，不问昨天。他拿《叶甫盖尼·奥涅金》的两万个字母来数元音辅音，证明不独立也有大数定律。
+排队论|Queueing theory|1909|埃尔朗|型|queueing theory;queuing theory;queueing system;queuing system;queueing model;queueing network|泊松过程||哥本哈根电话公司要装多少条线，接线员才不会忙不过来？从电话局到收费站，都是这一门。
+生灭过程|Birth–death process|1924|尤尔|型|birth and death process;birth death process;yule process;pure birth|分支过程||新种从旧种里分出来，大属越分越大。尤尔用它解释为什么一属里的种数那么悬殊。
+流行病模型|Compartmental epidemic model|1927|克马克、麦肯德里克|型|sir model;epidemic model;compartmental model;seir|分支过程||把人分成会得的、正得的、得过的三类。瘟疫不必等人死光才停，剩下会得的少到一定程度就停了。
+遍历定理|Ergodic theorem|1931|伯克霍夫|理|ergodic theorem;ergodicity|大数定律,马尔可夫链||跟着一个走很久，和同时看很多个，平均下来一样。没有它，一条时间序列就只是一个样本。
+莱维过程|Lévy process|1934|莱维|型|levy process|布朗运动,泊松过程||布朗运动加上跳跃。连续地抖，偶尔猛地一跳。
+伊藤公式|Itô calculus|1944|伊藤清|理|stochastic differential equation;ito formula;ito calculus;stochastic calculus|布朗运动||在随机的世界里求导，会多出一项来。战时的日本，论文印在油印刊物上。
+更新理论|Renewal theory|1948|费勒、杜布|理|renewal theory;renewal process;renewal equation|泊松过程||灯泡坏了就换，长久下来多久换一回？
+考克斯过程|Cox process|1955|考克斯|型|cox process;doubly stochastic poisson|泊松过程||快慢本身也在随机变的泊松过程。考克斯那时研究纺织机断线。
+秘书问题|Secretary problem|1960|加德纳、林德利|法|secretary problem;optimal stopping|期望||一个一个面试，拒了不能回头，怎样挑到最好的？先放过前 37%，之后碰上比他们都强的就要。
+利特尔法则|Little's law|1961|利特尔|理|little law|排队论||店里的人数，等于来客的快慢乘以每人待多久。不问分布，什么店都成立。
+隐马尔可夫模型|Hidden Markov model|1966|鲍姆、皮特里|型|hidden markov|马尔可夫链,最大似然法||看得见的是声音，看不见的是一个个音素在按马尔可夫链走。语音识别靠它活了三十年。
+检查悖论|Inspection paradox|1966|费勒|谬|inspection paradox;waiting time paradox;length biased|更新理论||公交平均十分钟一班，你平均要等的往往不止五分钟，因为你更容易撞进长的那段空档。
+霍克斯过程|Hawkes process|1971|霍克斯|型|hawkes process;self exciting|考克斯过程||一次地震引来余震，余震再引余震。发生过的，会催着下一次发生。
+点过程|Point process|1955|巴特利特、考克斯|型|point process|泊松过程,考克斯过程||星星、病例、地震，都是散在时间或空间里的点。先问它们是随便撒的，还是互相吸引、互相躲开。
+随机逼近|Stochastic approximation|1951|罗宾斯、门罗|法|stochastic approximation;robbins monro;stochastic gradient|鞅,大数定律||看不清山坡，每次只摸到一个带误差的斜度，步子越迈越小，照样走得到谷底。今天训练大模型用的就是它。

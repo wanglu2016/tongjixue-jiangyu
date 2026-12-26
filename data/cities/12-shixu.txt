@@ -1,0 +1,23 @@
+周期图|Periodogram|1898|舒斯特|法|periodogram;spectral analysis;spectral density|||太阳黑子究竟几年一个来回？把每一种周期都试一遍，看哪种对得上。
+自回归|Autoregression|1927|尤尔|型|autoregressive process;autoregressive model;autoregression|周期图,相关||一只摆，被淘气的孩子拿豆子乱打，还是摆，却再也不准时。尤尔拿它来说太阳黑子：明天靠今天，外加意外。
+移动平均的陷阱|Slutsky–Yule effect|1927|斯卢茨基|谬|slutsky;moving average process|自回归||他把开奖号码做滑动平均，出来一条和英国景气循环一模一样的曲线。原来周期可以从纯粹的偶然里长出来。
+平稳过程|Stationary process|1938|辛钦、沃尔德|理|stationary process;stationary time series;stationary sequence;wold decomposition|自回归||今年和去年不必一样，只要脾气一样。能预报的和纯属意外的，可以拆成干净的两半。
+维纳滤波|Wiener filter|1942|维纳、柯尔莫哥洛夫|法|wiener filter|平稳过程||战时要打飞机，炮口得指向它几秒以后在的地方。报告封面是黄的，难得要命，工程师叫它“黄祸”。
+布里尔评分|Brier score|1950|布里尔|法|brier score;proper scoring rule;scoring rule;probabilistic forecast*|||说降水概率 70%，结果下了，该得几分？要让预报员说心里话最合算，分数得这样打。
+变点检测|Change-point detection|1954|佩奇|法|change point;changepoint;structural break;structural change test*|||机器是从哪一刻开始不对劲的？
+指数平滑|Exponential smoothing|1957|布朗、霍尔特、温特斯|法|exponential smoothing;holt winters|||越近的越要紧，越远的越淡。算起来只要记一个数，仓库管理员用了七十年。
+卡尔曼滤波|Kalman filter|1960|卡尔曼|法|kalman filter*;state space model;kalman|维纳滤波,贝叶斯定理||先猜，再看，再按谁更可信往中间挪一点。阿波罗飞船靠它找到月亮，你手机里的定位也是。
+季节调整|Seasonal adjustment|1965|希斯金|法|seasonal adjust*;seasonally adjusted|指数平滑||冷饮夏天卖得多，不算本事。把每年都有的起伏扣掉，才看得出好坏。
+快速傅里叶变换|Fast Fourier transform|1965|库利、图基|法|fast fourier transform|周期图||本来要算一年，现在一个下午。起因是想从远处的地震仪里听出苏联有没有试爆。高斯一百六十年前其实写过。
+格兰杰因果|Granger causality|1969|格兰杰|念|granger caus*|自回归||知道甲的过去，能不能更好地猜乙的将来？这不是真的因果，是先后。公鸡也“格兰杰导致”天亮。
+预测组合|Forecast combination|1969|贝茨、格兰杰|法|forecast combination;combining forecasts;combination of forecasts|||两个预测各有各的错，取个平均，往往比哪一个都好。简单平均好得让人难为情。
+博克斯–詹金斯方法|Box–Jenkins (ARIMA)|1970|博克斯、詹金斯|法|arima;box jenkins;arma;autoregressive moving average|自回归,移动平均的陷阱,平稳过程||差分、认形状、估参数、查残差，一套手艺写成一本书，教了两代人。
+虚假回归|Spurious regression|1974|尤尔、格兰杰、纽博尔德|谬|spurious regression;nonsense correlation|虚假相关,随机游走||两条互不相干的随机游走，回归一下，十有七八“极其显著”。
+门限自回归|Threshold autoregression|1980|汤家豪|型|threshold autoregress*;threshold model;regime switching;markov switching;nonlinear time series|自回归||猞猁多的年头和少的年头，走的不是同一条规则。
+向量自回归|Vector autoregression|1980|西姆斯|型|vector autoregress*|自回归,格兰杰因果|联立方程模型|西姆斯说，那些大模型里的假定都是“不可信的”。不如让几个变量互相解释，谁也别先当主子。
+单位根检验|Unit root test|1979|迪基、富勒|法|unit root;dickey fuller;augmented dickey|虚假回归||国民产出跌了一跤，是会爬回原来的路，还是从此走上另一条？
+长记忆|Long memory|1951|赫斯特、曼德尔布罗、格兰杰|型|long memory;long range dependence;fractional brownian;fractionally integrated;hurst|布朗运动||赫斯特在埃及算尼罗河水库该修多高，翻了几百年水位：旱年扎堆，涝年也扎堆，隔很久还记得。
+条件异方差|ARCH / GARCH|1982|恩格尔、博勒斯列夫|型|garch;arch model;conditional heteroskedastic*;conditional heteroscedastic*;autoregressive conditional|自回归||大跌之后多半还要大起大落，平静之后多半还是平静。平均数猜不到，波动猜得到。
+预测竞赛|M-Competition|1982|马克里达基斯|数|m competition;forecasting competition;m4 competition;m3 competition;m5 competition|指数平滑,博克斯–詹金斯方法|博克斯–詹金斯方法|一千零一条序列，二十几种方法比武。复杂的没有赢过简单的，统计学家很不高兴。
+协整|Cointegration|1987|恩格尔、格兰杰|型|cointegrat*;error correction model|单位根检验,虚假回归||醉汉牵着狗，两个都乱走，可是谁也离不开谁太远。
+随机波动率|Stochastic volatility|1986|泰勒|型|stochastic volatility;realized volatility;realised volatility|条件异方差||波动自己也是一条看不见的随机曲线。

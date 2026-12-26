@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分布 · 统计学疆域图</title><meta name="description" content="二十四种分布的亲戚图。点一条路，看一个怎样变成另一个，当场抽样给你看。"><meta property="og:title" content="分布 · 统计学疆域图"><meta property="og:description" content="二十四种分布的亲戚图。点一条路，看一个怎样变成另一个，当场抽样给你看。"><meta property="og:type" content="website"><meta property="og:url" content="https://wanglu2016.github.io/tongjixue-jiangyu/fenbu.html"><meta property="og:image" content="https://wanglu2016.github.io/tongjixue-jiangyu/assets/preview-fenbu.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"></head>
+<body class="p-fenbu"><header class="bar"><a class="name" href="index.html">统计学疆域图</a><nav aria-label="页面"><a href="duanya.html">断崖</a><a href="shumu.html">数目</a><a href="fenbu.html" aria-current=page>分布</a><a href="jiuzhang.html">旧账</a></nav><a class="src" href="https://github.com/wanglu2016/tongjixue-jiangyu">源码与数据</a></header>
+<script src="assets/site.js"></script>
+<div class="mm"><div class="wrap">
+<section class="lead"><h2>分布的亲戚图</h2><p>二十四种分布，看着各是各的，其实一家人。把几个加起来，取最大的一个，翻个倒数，就走到了另一家。点一家看它自己，点一条路看怎样走过去：全是当场抽的样，一颗一颗落下来。</p></section>
+<div class="sheet" id="mapbox"><canvas id="map" role="img" aria-label="二十四种分布的关系图"></canvas></div>
+<div class="sheet stage" id="stage"><header><h3 id="st"></h3><p id="sd"></p></header><div class="ctl" id="sc"></div><canvas id="sv" style="height:340px"></canvas><div class="roads" id="roads"></div></div>
+</div></div>
+<section class="sec"><div class="wrap"><div class="txt small" style="font-size:14px;margin-top:0"><p>曲线是分布函数的公式，点是用随机数一颗颗抽出来的，两样互不相干，对得上就说明这条路走得通。极限关系只在“很多”“很大”时成立，这里用了有限的数目，写在每条路的说明里，所以会有一点点对不齐。</p><p>分布远不止二十四种，路也不止这些。利米斯和麦奎斯顿 2008 年画过一张七十六种的。</p></div></div></section>
+<style>#mapbox{overflow-x:auto}#map{height:600px;min-width:900px;cursor:pointer}.stage{border-top:0}.stage header{padding:16px 20px 12px;border-bottom:1px solid var(--rule)}.stage h3{font-size:25px}.stage header p{margin:6px 0 0;max-width:50em;color:var(--ink2)}.roads{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px 16px;border-top:1px solid var(--rule);font-size:14px;align-items:center}.roads button{border:1px solid var(--ink3);background:none;padding:2px 10px;font-size:14px;line-height:24px}.roads button:hover{border-color:var(--red);color:var(--red)}.roads button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.roads span{color:var(--ink3)}#sc:empty{display:none}
+@media(max-width:760px){#sv{height:420px!important}}</style>
+<script src="assets/fenbu.js"></script>
+<footer class="foot"><div class="wrap"><div>《统计学疆域图》。文字和条目由 AI（Claude）编写，数字由程序从公开数据里算出，没有逐条请专家核对。发现错误请<a href="https://github.com/wanglu2016/tongjixue-jiangyu/issues">告诉我们</a>。</div><div>论文目录与摘要统计来自 <a href="https://openalex.org">OpenAlex</a> 全库快照（CC0）。源码、数据与算法见 <a href="https://github.com/wanglu2016/tongjixue-jiangyu">GitHub</a>。</div></div></footer>
+</body></html>

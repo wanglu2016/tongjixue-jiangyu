@@ -1,0 +1,26 @@
+蒲丰投针|Buffon's needle|1777|蒲丰|数|buffon needle|期望||在画了平行线的地板上扔针，数它压线几次，就能算出圆周率。用偶然算出必然，这是头一回。
+蒙特卡洛方法|Monte Carlo method|1946|乌拉姆、冯·诺依曼|法|monte carlo|蒲丰投针,大数定律||乌拉姆病中玩纸牌，算不出赢的机会，心想不如多玩几把数一数。后来用它算中子怎么乱撞。名字取自他叔叔爱去的赌场。
+随机数发生器|Random number generator|1949|莱默、冯·诺依曼|具|random number generat*;pseudorandom number;pseudo random number;mersenne twister|随机数表,蒙特卡洛方法||让机器照死规矩吐出看着没规矩的数。冯·诺依曼说，谁这样做，谁就是有罪之人。他自己照做。
+重要性抽样|Importance sampling|1949|卡恩|法|importance sampling|蒙特卡洛方法||要算百万分之一的事，别傻等。故意往出事的地方多扔几枪，回头再把份量打折。
+刀切法|Jackknife|1956|昆努耶、图基|法|jackknife|||每次拿走一个数，看结论晃多少。图基说它像童子军的折刀，样样能干，样样不精。
+梅特罗波利斯算法|Metropolis algorithm|1953|梅特罗波利斯、罗森布卢特夫妇、泰勒夫妇|法|metropolis hastings;metropolis algorithm;metropolis monte carlo|蒙特卡洛方法,马尔可夫链||在山里瞎走：上坡一定走，下坡看手气。走久了，在每处待的时间恰好和它的高度成比例。
+吉布斯采样|Gibbs sampling|1984|吉曼兄弟、盖尔芬德、史密斯|法|gibbs sampl*|梅特罗波利斯算法,马尔可夫随机场||一百个未知数同时猜太难，就轮流：别人都不动，只重抽一个。起初是用来修模糊的照片。
+马尔可夫链蒙特卡洛|Markov chain Monte Carlo|1990|盖尔芬德、史密斯|法|markov chain monte carlo;mcmc|吉布斯采样,逆概率||物理学家用了四十年，统计学家才恍然大悟。从此算不出来的贝叶斯都算得出来了，两百年的冷板凳坐完了。
+置换检验|Permutation test|1937|费希尔、皮特曼|法|permutation test;randomization test;randomisation test;permutation based|随机化,t 检验||要是分组根本无所谓，把标签打乱重分一万次，真的那次还显得特别吗？
+交叉验证|Cross-validation|1974|斯通、盖瑟|法|cross validat*;leave one out|刀切法,赤池信息量||留一份不给模型看，最后拿来考它。
+EM 算法|EM algorithm|1977|登普斯特、莱尔德、鲁宾|法|em algorithm;expectation maximi*|最大似然法||不知道谁属于哪一类，就先猜，按猜的去算，再按算的去猜，一圈比一圈好。各行各业早有人在用，这篇给了它名字。
+自助法|Bootstrap|1979|埃弗龙|法|bootstrap|刀切法,蒙特卡洛方法||没法把研究重做一千次，就把手里这一百个数当成全世界，有放回地再抽一千遍。这张图的一百条国界，就是这样画的。
+S 语言|S language|1976|钱伯斯|具|s language;s plus|||贝尔实验室的人想把脑子里的念头很快变成程序。R 是它的孩子。
+SAS|SAS|1976|古德奈特等|具|sas software;sas institute;proc mixed;sas macro;sas proc|方差分析||北卡罗来纳州算农业试验用的程序，后来进了每一家药厂。
+SPSS|SPSS|1968|尼、本特、赫尔|具|spss|||三个研究生给政治系写的。社会科学家从此不必懂矩阵。
+哈密顿蒙特卡洛|Hamiltonian Monte Carlo|1987|杜安、尼尔|法|hamiltonian monte carlo;hybrid monte carlo;no u turn|梅特罗波利斯算法||不要瞎走。把它当成一个在碗里滚的小球，推一把，滑到老远的地方再停。
+BUGS|BUGS|1989|斯皮格尔霍尔特、托马斯|具|winbugs;openbugs;bugs software;jags|吉布斯采样,分层贝叶斯||你写模型，它去抽样。不会编程的医生也做得起贝叶斯。
+R 语言|R|1993|伊哈卡、金特尔曼|具|r package;r software;r project for statistical;r statistical software;r statistical computing;comprehensive r archive;r programming|S 语言||新西兰两位老师写来教课的，名字取他俩的头一个字母。一分钱不要，如今两万多个扩展包都是大家白送的。
+粒子滤波|Particle filter|1993|戈登、萨尔蒙德、史密斯|法|particle filter*;sequential monte carlo|卡尔曼滤波,重要性抽样||放出一千个分身各走各的，跟观测对不上的淘汰，对得上的多复制几个。
+近似贝叶斯计算|Approximate Bayesian computation|1997|塔瓦雷、普里查德等|法|approximate bayesian computation;likelihood free;simulation based inference;synthetic likelihood|贝叶斯定理,蒙特卡洛方法||写不出概率，但会模拟？那就乱试参数，模拟得像的留下。
+变分推断|Variational inference|1999|乔丹等|法|variational inference;variational bayes*;variational approximation|马尔可夫链蒙特卡洛||不抽样了，找一个简单的分布去贴它，贴得最紧的就算。快得多，也总是过于自信。
+拟蒙特卡洛|Quasi-Monte Carlo|1951|里希特迈耶|法|quasi monte carlo;low discrepancy|蒙特卡洛方法||随机撒点会扎堆，不如排得匀一点。一个点都不随机，却算得更准。
+可重复研究|Reproducible research|1992|克拉鲍特、多诺霍、谢益辉|念|reproducible research;knitr;reproducible analys*|||论文只是广告，数据和代码才是学问本身。点一下，全篇的数字重算一遍。
+科学 Python|Scientific Python|2010|麦金尼、佩德雷戈萨等|具|scikit learn;python package;scipy|R 语言||学统计的用 R，学计算机的用它，两边互相看不上了好几年。
+Stan|Stan|2012|卡彭特、格尔曼等|具|stan software;rstan;probabilistic programming;in stan|哈密顿蒙特卡洛,BUGS||以蒙特卡洛方法的发明人斯坦尼斯瓦夫·乌拉姆命名。
+分治与子抽样|Divide and conquer|2013|克莱纳等|法|divide and conquer;subsampling;massive data;distributed inference|自助法||一台机器装不下？切成一千份，各算各的，再平均。难的是这样算出来的还准不准。

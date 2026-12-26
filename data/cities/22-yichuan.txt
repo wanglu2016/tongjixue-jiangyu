@@ -1,0 +1,22 @@
+优生学|Eugenics|1883|高尔顿|谬|eugenic*|平均人||高尔顿、皮尔逊、费希尔，现代统计学的三位祖师都信它。相关、回归、方差分析，最初有一半是为了证明谁的血统更好。这笔账该记着。
+双生子|Twin study|1875|高尔顿|法|twin study;twin studies;twin data;monozygotic|||同卵的一模一样，异卵的只像一半。两种双胞胎一比，先天后天就能拆开，至少看上去能。
+哈迪–温伯格定律|Hardy–Weinberg law|1908|哈迪、温伯格|理|hardy weinberg|期望||显性的不会越来越多，比例一代就定下来，然后不动。哈迪一辈子以研究没用的数学为荣，偏偏这条到处用。
+亲属之间的相关|Variance components in genetics|1918|费希尔|理|heritability;variance component;genetic variance;genetic correlation|相关||孟德尔说一颗颗的，皮尔逊说连绵一片的，吵了十几年。费希尔算出：许多颗小的加在一起，就是连绵一片。“方差”这个词从这篇来。
+孟德尔的数据太好|Too good to be true|1936|费希尔|谬|mendel data;mendel experiment;mendel pea;fabricated data;data fabrication|卡方检验||孟德尔的豌豆数，和理论贴得太近了，近得靠运气只有几万分之一。费希尔猜是助手知道他想要什么。
+连锁分析|Linkage analysis|1955|莫顿|法|lod score;linkage analysis;genetic linkage|似然比检验,序贯检验||病和哪段染色体总是一起传下来？一家不够，加一家，加到一千比一为止。
+育种值|Breeding value (BLUP)|1950|亨德森|法|blup;best linear unbiased predict*;breeding value;genomic selection;genomic prediction|混合效应模型,亲属之间的相关||公牛不产奶，怎么知道它的女儿能产多少？看它一家子。奶牛的产量半个世纪翻了一番多，一半是这么算出来的。
+系统发育似然|Phylogenetic likelihood|1981|费尔森斯坦|法|maximum likelihood phylogen*;phylogenetic tree;phylogenetic inference|最大似然法,马尔可夫链||哪一棵进化树，最能让今天这些 DNA 显得不稀奇？
+溯祖理论|Coalescent|1982|金曼|理|coalescent|生灭过程||别从祖先往下看，从今天往回倒：你和我往上数，在哪一代碰到同一个人？
+数量性状定位|QTL mapping|1989|兰德、博特斯坦|法|quantitative trait lo*;qtl|连锁分析,EM 算法||番茄的甜度由哪几段管？一段一段地试，哪里冒尖就在哪里。
+序列比对的显著性|Alignment statistics|1990|卡林、阿特舒尔|理|blast search;sequence alignment;local alignment|极值理论||两段 DNA 这么像，是亲戚还是碰巧？在几十亿个字母里找最像的，碰巧也会很像，那是极值的事。
+传递不平衡检验|Transmission disequilibrium test|1993|斯皮尔曼等|法|transmission disequilibrium;family based association|随机化||父母各有两份，传给病孩子的是哪一份？没传下去的那份，正好是最公道的对照。
+隐马尔可夫找基因|Gene finding|1994|克罗格、伯奇|型|gene finding;hidden markov model for;profile hidden markov;gene prediction|隐马尔可夫模型||三十亿个字母里没有标点，哪里开头，哪里结束？
+微阵列|Microarray analysis|2001|埃弗龙、图舍、史密斯|法|microarray*;differential expression;differentially expressed;gene expression data|错误发现率,经验贝叶斯||一万个基因，每组三个样本。方差估不准，就让一万个基因互相借。统计学家头一回被生物学家追着跑。
+群体结构|Population stratification|2006|普里查德、普赖斯|法|population stratification;population structure;genomic control;ancestry inference|主成分分析,混杂||用筷子的“基因”找到了，其实只是亚洲人多。把基因的前两个主成分画出来，竟是一张欧洲地图。
+全基因组关联|Genome-wide association|2007|威康信托病例对照协作组|法|genome wide association;gwas|多重比较,群体结构,比值比||把一百万个位点一个个比过去。门槛定在一亿分之五，从前那些“找到了某某基因”，十有八九过不了。
+基因集富集|Gene set enrichment|2005|苏布拉马尼安等|法|gene set enrichment;gene set analysis;pathway analysis|置换检验,微阵列||单看哪个基因都不显著，一条通路上的二十个却都往一边歪。
+批次效应|Batch effects|2007|约翰逊、李、拉宾诺维奇|谬|batch effect|微阵列,随机区组||星期一测的都是病人，星期四测的都是健康人。查出来的几千个差别，是星期一和星期四的差别。
+缺失的遗传率|Missing heritability|2009|马诺里奥等|谬|missing heritability|全基因组关联,亲属之间的相关||身高八成靠遗传，找到的基因加起来只解释得了百分之五。剩下的藏在成千上万个小得看不见的地方。
+多基因评分|Polygenic score|2009|珀塞尔等|法|polygenic risk;polygenic score*|全基因组关联,岭回归||一百万个小小的加分减分，合成一个数。对欧洲人算得还准，换到非洲就不灵。
+RNA 测序计数模型|RNA-seq count models|2010|鲁滨逊、安德斯、胡贝尔|型|rna seq;rna sequencing;deseq;edger|负二项分布,微阵列||数到的是片段，一个一个的，又比泊松散得开。绕了一圈，用的还是军火厂女工那条曲线。
+单细胞统计|Single-cell statistics|2015|众人|型|single cell rna;scrna seq;single cell transcriptom*|RNA 测序计数模型,零膨胀模型||一次测十万个细胞，每个细胞九成的格子是零。是真的没有，还是没捞着？

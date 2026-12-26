@@ -1,0 +1,22 @@
+卡方分布|Chi-squared distribution|1876|赫尔默特|型|chi square distribution;chi squared distribution|正态曲线||一堆正态误差各自平方，加起来是什么形状？测地的赫尔默特先算出来，皮尔逊二十多年后又算了一遍。
+对数正态分布|Log-normal distribution|1879|高尔顿、麦卡利斯特|型|lognormal;log normal|中心极限定理||许多小偶然是乘在一起，不是加在一起，就长成这个样子：一头挤着，一头拖着长尾。收入、药量、粉尘都像。
+混合分布|Mixture model|1894|皮尔逊|型|mixture model;finite mixture;mixture distribution;gaussian mixture|正态曲线||那不勒斯的一千只螃蟹，额宽画出来是歪的。皮尔逊说这是两种螃蟹混在一起，为了拆开它们，手解了一个九次方程。
+皮尔逊曲线族|Pearson system|1895|皮尔逊|型|pearson system;pearson curve;pearson type|正态曲线|正态曲线|世上的数据多半不对称，不能都塞进钟形。他排出一整套曲线，歪的、平的、一头齐的，各有各的位子。
+帕累托分布|Pareto distribution|1896|帕累托|型|pareto distribution|||他查各国的税单，发现穷富的分法到处相似：有钱人的尾巴又长又厚。“八二开”的说法是后人给的。
+峰度|Kurtosis|1905|皮尔逊|念|kurtosis|皮尔逊曲线族||两组数可以一样宽，一组的尾巴却厚得多。讲义上的配图是扁的鸭嘴兽和一对袋鼠，那是戈塞特画的。
+埃奇沃思展开|Edgeworth expansion|1905|埃奇沃思|理|edgeworth expansion|中心极限定理||正态近似不够准，就往上添几项，把歪和尖补回来。
+冯·米塞斯分布|von Mises distribution|1918|冯·米塞斯|型|von mises distribution;directional data;directional statistics;circular data|正态曲线||风向、鸟的去向、一天里的时刻，都长在圆上。359 度和 1 度的平均，不该是 180 度。
+负二项分布|Negative binomial|1920|格林伍德、尤尔|型|negative binomial|泊松分布||军火厂的女工，事故次数比泊松散得多。有人就是更容易出事，还是运气？这条曲线给不出答案，争了一百年。
+F 分布|F distribution|1924|费希尔、斯内德科|型|f distribution;variance ratio test|卡方分布,t 检验,方差分析||两份波动相比，差几倍才算真的差？斯内德科把它改成今天的样子，用费希尔的姓取了字母 F。
+齐普夫定律|Zipf's law|1935|齐普夫|型|zipf law;power law distribution|帕累托分布||第一常用的词，用得比第十常用的多十倍。城市、姓氏、网站也排成这样一条直线。
+指数族|Exponential family|1935|库普曼、皮特曼、达尔穆瓦|型|exponential family;exponential families|充分统计量||正态、泊松、二项、伽马，看着不相干，写开来是同一个式子。后来的广义线性模型靠的就是这层亲戚关系。
+韦布尔分布|Weibull distribution|1939|韦布尔|型|weibull|极值理论||链子断在最弱的一环。瑞典工程师用它算钢的强度，后来轴承、风速、生存期全用上了。
+顺序统计量|Order statistics|1902|高尔顿、皮尔逊|理|order statistic|||奖金一共一百镑，头名二名该怎么分？高尔顿的问题，要先算清排在前面的人通常领先多少。
+鞍点近似|Saddlepoint approximation|1954|丹尼尔斯|理|saddlepoint approximation;saddlepoint|埃奇沃思展开||样本只有五个，近似出来的尾巴概率也准得吓人。
+记录值|Record values|1952|钱德勒|型|record value|顺序统计量||纪录越往后越难破。若气候不变，一百年里热纪录平均只该刷新五次左右。
+连接函数|Copula|1959|斯克拉|型|copula|||把每个变量自己的样子和它们的牵连拆开，各配各的。2008 年之前，华尔街用高斯的那一种给次贷打包，低估了大家一起出事。
+零膨胀模型|Zero-inflated model|1992|兰伯特|型|zero inflated;hurdle model|负二项分布,泊松回归||印刷电路板上大多数没有瑕疵。零有两种：碰巧没有，和根本不会有。
+偏正态分布|Skew-normal distribution|1985|阿扎利尼|型|skew normal;skew t|正态曲线||给钟形曲线加一个旋钮，拧一拧就歪。
+特威迪分布|Tweedie distribution|1984|特威迪|型|tweedie|指数族||大多数保单一分不赔，赔的又大小不一。零和连续的金额，装在一个分布里。
+广义分布族|Generated families of distributions|2002|尤金、李、法莫耶|型|generated family of distributions;kumaraswamy;beta generated;exponentiated weibull;exponentiated exponential;transmuted;generalized family of distributions;new lifetime distribution;new family of distributions;odd log logistic|韦布尔分布||把一个分布套进另一个，又得一个新的。二十年里造出上千种，多数只在自己的论文里用过一次。
+特征函数|Characteristic function|1901|李雅普诺夫、莱维|理|characteristic function|中心极限定理||分布不好加，换成它就变成乘。中心极限定理的干净证明，靠的是它。

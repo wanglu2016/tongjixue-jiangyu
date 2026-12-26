@@ -1,0 +1,10328 @@
+{
+"guo": [
+[
+"gailv",
+"概率",
+"Probability",
+"极限与不等式"
+],
+[
+"guocheng",
+"过程",
+"Stochastic processes",
+"随机怎样随时间走"
+],
+[
+"fenbu",
+"分布",
+"Distributions",
+"偶然的各种形状"
+],
+[
+"tubiao",
+"图表",
+"Graphics",
+"把数画出来"
+],
+[
+"chouyang",
+"抽样",
+"Surveys & census",
+"数全体，或者问几个"
+],
+[
+"guji",
+"估计",
+"Estimation",
+"从数据猜真相"
+],
+[
+"jianyan",
+"检验",
+"Testing",
+"是碰巧吗"
+],
+[
+"beiyesi",
+"贝叶斯",
+"Bayesian",
+"带着看法看数据"
+],
+[
+"shiyan",
+"实验",
+"Design of experiments",
+"让数据来得公道"
+],
+[
+"huigui",
+"回归",
+"Regression",
+"一样东西怎样跟着另一样变"
+],
+[
+"duoyuan",
+"多元",
+"Multivariate",
+"许多变量一起看"
+],
+[
+"shixu",
+"时序",
+"Time series",
+"昨天和明天"
+],
+[
+"kongjian",
+"空间",
+"Spatial & extremes",
+"远近与极端"
+],
+[
+"shengcun",
+"生存",
+"Survival",
+"还有多久"
+],
+[
+"yixue",
+"临床",
+"Clinical & meta-analysis",
+"这药管用吗"
+],
+[
+"yinguo",
+"因果",
+"Causal inference",
+"是它造成的吗"
+],
+[
+"feican",
+"非参与稳健",
+"Nonparametric & robust",
+"少假定一点"
+],
+[
+"jisuan",
+"计算",
+"Computation",
+"让机器去掷骰子"
+],
+[
+"xuexi",
+"学习",
+"Learning & high dimensions",
+"让机器去猜"
+],
+[
+"celiang",
+"测量",
+"Psychometrics",
+"给看不见的东西一把尺"
+],
+[
+"zhiliang",
+"质量",
+"Quality & reliability",
+"管住晃动"
+],
+[
+"yichuan",
+"遗传",
+"Genetics & genomics",
+"血统、基因与账本"
+],
+[
+"jiliang",
+"计量经济",
+"Econometrics",
+"没有实验室的科学"
+]
+],
+"c": [
+{
+"n": "点数分配",
+"en": "Problem of points",
+"y": 1654,
+"who": "帕斯卡、费马",
+"k": "念",
+"g": 0,
+"ph": [
+"problem of points"
+],
+"cheng": [],
+"bo": [],
+"t": "赌局打到一半停了，桌上的钱怎么分？两人写信商量，办法是把还没发生的结局一个一个数出来。概率论从这几封信开始。"
+},
+{
+"n": "期望",
+"en": "Expectation",
+"y": 1657,
+"who": "惠更斯",
+"k": "念",
+"g": 0,
+"ph": [
+"expected value",
+"mathematical expectation"
+],
+"cheng": [
+0
+],
+"bo": [],
+"t": "惠更斯把信里的办法写成一本讲赌博的小册子。没有发生的事，第一次有了一个可以算的价钱。"
+},
+{
+"n": "圣彼得堡悖论",
+"en": "St. Petersburg paradox",
+"y": 1738,
+"who": "丹尼尔·伯努利",
+"k": "谬",
+"g": 0,
+"ph": [
+"st petersburg paradox",
+"saint petersburg paradox"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "一场期望赢无穷多钱的赌局，没有人肯花大价钱去玩。伯努利说，人算的不是钱，是钱带来的好处。"
+},
+{
+"n": "大数定律",
+"en": "Law of large numbers",
+"y": 1713,
+"who": "雅各布·伯努利",
+"k": "理",
+"g": 0,
+"ph": [
+"law of large numbers"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "抛得越多，频率越靠近概率。他想了二十年，死后八年才印出来。统计学敢从一部分说到全体，底气在这里。"
+},
+{
+"n": "正态曲线",
+"en": "Normal curve",
+"y": 1733,
+"who": "棣莫弗",
+"k": "型",
+"g": 0,
+"ph": [
+"normal distribution",
+"gaussian distribution",
+"normal curve"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "棣莫弗靠教书和替人算赌局过日子。他发现硬币抛得够多，正面的次数会堆成一口钟。这条曲线第一次露面。"
+},
+{
+"n": "赌徒谬误",
+"en": "Gambler's fallacy",
+"y": 1814,
+"who": "拉普拉斯",
+"k": "谬",
+"g": 0,
+"ph": [
+"gambler fallacy"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "连开五把红，下一把总该黑了吧？硬币没有记性。拉普拉斯说，连想要儿子的父亲也这样算。"
+},
+{
+"n": "中心极限定理",
+"en": "Central limit theorem",
+"y": 1810,
+"who": "拉普拉斯",
+"k": "理",
+"g": 0,
+"ph": [
+"central limit theorem"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "许多小偶然加在一起，不管每个原来是什么脾气，总和都长成一口钟。到 1901 年，李雅普诺夫才把证明补严。"
+},
+{
+"n": "泊松分布",
+"en": "Poisson distribution",
+"y": 1837,
+"who": "泊松",
+"k": "型",
+"g": 0,
+"ph": [
+"poisson distribution"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "稀罕事的次数服从它。泊松那本书本来算的，是陪审团判错案的机会。"
+},
+{
+"n": "切比雪夫不等式",
+"en": "Chebyshev's inequality",
+"y": 1867,
+"who": "比埃奈梅、切比雪夫",
+"k": "理",
+"g": 0,
+"ph": [
+"chebyshev inequality",
+"tchebycheff inequality",
+"chebychev inequality",
+"tchebychev inequality"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "只知道平均数和方差，就能担保离得太远的不会太多。对什么分布都成立，代价是总说得偏松。"
+},
+{
+"n": "高尔顿板",
+"en": "Galton board",
+"y": 1874,
+"who": "高尔顿",
+"k": "具",
+"g": 0,
+"ph": [
+"galton board",
+"quincunx"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "小球从钉子阵里掉下来，左一下右一下，最后堆成钟形。高尔顿把中心极限定理做成了一件玩具。"
+},
+{
+"n": "伯特兰悖论",
+"en": "Bertrand paradox",
+"y": 1889,
+"who": "伯特兰",
+"k": "谬",
+"g": 0,
+"ph": [
+"bertrand paradox"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "在圆里“随便”画一条弦，它比内接三角形的边长的机会是多少？三种随便法，三个答案。没说清怎么随机，就没有概率。"
+},
+{
+"n": "本福特定律",
+"en": "Benford's law",
+"y": 1881,
+"who": "纽科姆、本福特",
+"k": "型",
+"g": 0,
+"ph": [
+"benford law"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "对数表的前几页总是更脏。世上的数，打头是 1 的占三成，是 9 的不到半成。查假账的人爱用它。"
+},
+{
+"n": "林德伯格条件",
+"en": "Lindeberg condition",
+"y": 1922,
+"who": "林德伯格、费勒",
+"k": "理",
+"g": 0,
+"ph": [
+"lindeberg condition",
+"lindeberg feller",
+"lindeberg"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "什么时候能指望中心极限定理？只要没有哪一项大到独自说了算。"
+},
+{
+"n": "重对数律",
+"en": "Law of the iterated logarithm",
+"y": 1924,
+"who": "辛钦",
+"k": "理",
+"g": 0,
+"ph": [
+"law of the iterated logarithm",
+"iterated logarithm"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "随机游走能荡多远？有一条刚刚好的边界：它会无数次逼近，稍宽一点就再也够不着。"
+},
+{
+"n": "稳定分布",
+"en": "Stable distribution",
+"y": 1925,
+"who": "莱维",
+"k": "型",
+"g": 0,
+"ph": [
+"stable distribution",
+"stable law",
+"alpha stable"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "方差无穷大的时候，加起来也不成钟形，成了另一族曲线。股价的大跌常常像它。"
+},
+{
+"n": "强大数定律",
+"en": "Strong law of large numbers",
+"y": 1930,
+"who": "博雷尔、柯尔莫哥洛夫",
+"k": "理",
+"g": 0,
+"ph": [
+"strong law of large numbers"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "频率不只是“多半”靠近概率，是几乎必然走到那里，并且留下来。"
+},
+{
+"n": "柯尔莫哥洛夫公理",
+"en": "Kolmogorov axioms",
+"y": 1933,
+"who": "柯尔莫哥洛夫",
+"k": "理",
+"g": 0,
+"ph": [
+"kolmogorov axiom",
+"axioms of probability",
+"probability axiom"
+],
+"cheng": [
+15,
+1
+],
+"bo": [],
+"t": "概率到底是什么，吵了两百多年。他说先别吵，写下几条公理，当成总量为一的测度。概率论从此算是数学。"
+},
+{
+"n": "格里文科–坎泰利定理",
+"en": "Glivenko–Cantelli theorem",
+"y": 1933,
+"who": "格里文科、坎泰利",
+"k": "理",
+"g": 0,
+"ph": [
+"glivenko cantelli"
+],
+"cheng": [
+15
+],
+"bo": [],
+"t": "把样本从小到大画成一道阶梯，样本越多，整道阶梯就越贴着真的那条线。有人叫它统计学的基本定理。"
+},
+{
+"n": "大偏差",
+"en": "Large deviations",
+"y": 1938,
+"who": "克拉默",
+"k": "理",
+"g": 0,
+"ph": [
+"large deviation"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "罕见的事有多罕见，而且一旦发生，会以什么样子发生。起因是保险公司怕赔破产。"
+},
+{
+"n": "生日问题",
+"en": "Birthday problem",
+"y": 1939,
+"who": "冯·米塞斯",
+"k": "谬",
+"g": 0,
+"ph": [
+"birthday problem",
+"birthday paradox"
+],
+"cheng": [
+0
+],
+"bo": [],
+"t": "一屋子只要 23 个人，就有一半机会两人同一天生日。巧合比人以为的多得多。"
+},
+{
+"n": "鞅",
+"en": "Martingale",
+"y": 1939,
+"who": "维尔、杜布",
+"k": "型",
+"g": 0,
+"ph": [
+"martingale"
+],
+"cheng": [
+16
+],
+"bo": [],
+"t": "公平赌局的数学：明天的期望，就是今天的手头。任你换什么下注法，也赢不了公平。"
+},
+{
+"n": "贝里–埃森定理",
+"en": "Berry–Esseen theorem",
+"y": 1941,
+"who": "贝里、埃森",
+"k": "理",
+"g": 0,
+"ph": [
+"berry esseen"
+],
+"cheng": [
+12
+],
+"bo": [],
+"t": "正态近似差多少？误差按样本量的平方根往下掉，样本翻四倍，误差才减一半。"
+},
+{
+"n": "经验过程",
+"en": "Empirical process",
+"y": 1952,
+"who": "杜布、东斯克",
+"k": "理",
+"g": 0,
+"ph": [
+"empirical process"
+],
+"cheng": [
+17,
+31
+],
+"bo": [],
+"t": "把样本的阶梯线减去真的那条，放大了看，剩下的是一座两头拴住的布朗桥。"
+},
+{
+"n": "混合条件",
+"en": "Mixing conditions",
+"y": 1956,
+"who": "罗森布拉特",
+"k": "念",
+"g": 0,
+"ph": [
+"strong mixing",
+"alpha mixing",
+"mixing condition",
+"beta mixing"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "数据前后有牵连，定理还能用吗？只要隔得越远越不相干，就还能用。"
+},
+{
+"n": "集中不等式",
+"en": "Concentration inequality",
+"y": 1963,
+"who": "霍夫丁",
+"k": "理",
+"g": 0,
+"ph": [
+"hoeffding inequality",
+"concentration inequality",
+"bernstein inequality"
+],
+"cheng": [
+8
+],
+"bo": [],
+"t": "不必等样本趋于无穷。就这一百个数，平均数跑偏超过一点的机会最多多大，当场给上限。机器学习的地基。"
+},
+{
+"n": "斯坦因方法",
+"en": "Stein's method",
+"y": 1972,
+"who": "斯坦因",
+"k": "理",
+"g": 0,
+"ph": [
+"stein method"
+],
+"cheng": [
+21
+],
+"bo": [],
+"t": "要证一堆东西近似正态，不去算它的分布，只验一个小等式差多少。"
+},
+{
+"n": "蒙提霍尔问题",
+"en": "Monty Hall problem",
+"y": 1975,
+"who": "塞尔文",
+"k": "谬",
+"g": 0,
+"ph": [
+"monty hall"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "三扇门后有一辆车，主持人开掉一扇空门，你换不换？换。1990 年专栏作家莎凡特这样说，收到上万封信，许多是博士写来骂她的。"
+},
+{
+"n": "最优传输",
+"en": "Optimal transport",
+"y": 1781,
+"who": "蒙日、坎托罗维奇",
+"k": "理",
+"g": 0,
+"ph": [
+"wasserstein",
+"optimal transport",
+"earth mover"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "把一堆土搬成另一个形状，最少费多少力？蒙日想的是修工事，如今用来量两团数据隔得多远。"
+},
+{
+"n": "分支过程",
+"en": "Branching process",
+"y": 1874,
+"who": "高尔顿、沃森",
+"k": "型",
+"g": 1,
+"ph": [
+"branching process",
+"galton watson"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "英国的名门姓氏为什么一个个断了？不必怪血统衰落，平均每人不到一个儿子传姓，迟早要断。"
+},
+{
+"n": "泊松过程",
+"en": "Poisson process",
+"y": 1903,
+"who": "伦德伯格",
+"k": "型",
+"g": 1,
+"ph": [
+"poisson process"
+],
+"cheng": [
+7
+],
+"bo": [],
+"t": "理赔、电话、放射性的滴答声，一下一下来，不约而同。瑞典的保险精算最先把它写出来。"
+},
+{
+"n": "随机游走",
+"en": "Random walk",
+"y": 1905,
+"who": "皮尔逊",
+"k": "型",
+"g": 1,
+"ph": [
+"random walk"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "皮尔逊在《自然》上发问：一个人走一段就随便转个向，最后在哪里？瑞利答了。皮尔逊说，找醉汉，最好去他出发的地方找。"
+},
+{
+"n": "布朗运动",
+"en": "Brownian motion",
+"y": 1905,
+"who": "巴舍利耶、爱因斯坦、维纳",
+"k": "型",
+"g": 1,
+"ph": [
+"brownian motion",
+"wiener process"
+],
+"cheng": [
+30,
+6
+],
+"bo": [],
+"t": "花粉在水里乱抖，巴黎的债券价格乱跳，是同一种路线：处处连着，处处说不出方向。"
+},
+{
+"n": "马尔可夫链",
+"en": "Markov chain",
+"y": 1906,
+"who": "马尔可夫",
+"k": "型",
+"g": 1,
+"ph": [
+"markov chain"
+],
+"cheng": [
+3
+],
+"bo": [],
+"t": "明天只看今天，不问昨天。他拿《叶甫盖尼·奥涅金》的两万个字母来数元音辅音，证明不独立也有大数定律。"
+},
+{
+"n": "排队论",
+"en": "Queueing theory",
+"y": 1909,
+"who": "埃尔朗",
+"k": "型",
+"g": 1,
+"ph": [
+"queueing theory",
+"queuing theory",
+"queueing system",
+"queuing system",
+"queueing model",
+"queueing network"
+],
+"cheng": [
+29
+],
+"bo": [],
+"t": "哥本哈根电话公司要装多少条线，接线员才不会忙不过来？从电话局到收费站，都是这一门。"
+},
+{
+"n": "生灭过程",
+"en": "Birth–death process",
+"y": 1924,
+"who": "尤尔",
+"k": "型",
+"g": 1,
+"ph": [
+"birth and death process",
+"birth death process",
+"yule process",
+"pure birth"
+],
+"cheng": [
+28
+],
+"bo": [],
+"t": "新种从旧种里分出来，大属越分越大。尤尔用它解释为什么一属里的种数那么悬殊。"
+},
+{
+"n": "流行病模型",
+"en": "Compartmental epidemic model",
+"y": 1927,
+"who": "克马克、麦肯德里克",
+"k": "型",
+"g": 1,
+"ph": [
+"sir model",
+"epidemic model",
+"compartmental model",
+"seir"
+],
+"cheng": [
+28
+],
+"bo": [],
+"t": "把人分成会得的、正得的、得过的三类。瘟疫不必等人死光才停，剩下会得的少到一定程度就停了。"
+},
+{
+"n": "遍历定理",
+"en": "Ergodic theorem",
+"y": 1931,
+"who": "伯克霍夫",
+"k": "理",
+"g": 1,
+"ph": [
+"ergodic theorem",
+"ergodicity"
+],
+"cheng": [
+3,
+32
+],
+"bo": [],
+"t": "跟着一个走很久，和同时看很多个，平均下来一样。没有它，一条时间序列就只是一个样本。"
+},
+{
+"n": "莱维过程",
+"en": "Lévy process",
+"y": 1934,
+"who": "莱维",
+"k": "型",
+"g": 1,
+"ph": [
+"levy process"
+],
+"cheng": [
+31,
+29
+],
+"bo": [],
+"t": "布朗运动加上跳跃。连续地抖，偶尔猛地一跳。"
+},
+{
+"n": "伊藤公式",
+"en": "Itô calculus",
+"y": 1944,
+"who": "伊藤清",
+"k": "理",
+"g": 1,
+"ph": [
+"stochastic differential equation",
+"ito formula",
+"ito calculus",
+"stochastic calculus"
+],
+"cheng": [
+31
+],
+"bo": [],
+"t": "在随机的世界里求导，会多出一项来。战时的日本，论文印在油印刊物上。"
+},
+{
+"n": "更新理论",
+"en": "Renewal theory",
+"y": 1948,
+"who": "费勒、杜布",
+"k": "理",
+"g": 1,
+"ph": [
+"renewal theory",
+"renewal process",
+"renewal equation"
+],
+"cheng": [
+29
+],
+"bo": [],
+"t": "灯泡坏了就换，长久下来多久换一回？"
+},
+{
+"n": "考克斯过程",
+"en": "Cox process",
+"y": 1955,
+"who": "考克斯",
+"k": "型",
+"g": 1,
+"ph": [
+"cox process",
+"doubly stochastic poisson"
+],
+"cheng": [
+29
+],
+"bo": [],
+"t": "快慢本身也在随机变的泊松过程。考克斯那时研究纺织机断线。"
+},
+{
+"n": "秘书问题",
+"en": "Secretary problem",
+"y": 1960,
+"who": "加德纳、林德利",
+"k": "法",
+"g": 1,
+"ph": [
+"secretary problem",
+"optimal stopping"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "一个一个面试，拒了不能回头，怎样挑到最好的？先放过前 37%，之后碰上比他们都强的就要。"
+},
+{
+"n": "利特尔法则",
+"en": "Little's law",
+"y": 1961,
+"who": "利特尔",
+"k": "理",
+"g": 1,
+"ph": [
+"little law"
+],
+"cheng": [
+33
+],
+"bo": [],
+"t": "店里的人数，等于来客的快慢乘以每人待多久。不问分布，什么店都成立。"
+},
+{
+"n": "隐马尔可夫模型",
+"en": "Hidden Markov model",
+"y": 1966,
+"who": "鲍姆、皮特里",
+"k": "型",
+"g": 1,
+"ph": [
+"hidden markov"
+],
+"cheng": [
+32,
+135
+],
+"bo": [],
+"t": "看得见的是声音，看不见的是一个个音素在按马尔可夫链走。语音识别靠它活了三十年。"
+},
+{
+"n": "检查悖论",
+"en": "Inspection paradox",
+"y": 1966,
+"who": "费勒",
+"k": "谬",
+"g": 1,
+"ph": [
+"inspection paradox",
+"waiting time paradox",
+"length biased"
+],
+"cheng": [
+39
+],
+"bo": [],
+"t": "公交平均十分钟一班，你平均要等的往往不止五分钟，因为你更容易撞进长的那段空档。"
+},
+{
+"n": "霍克斯过程",
+"en": "Hawkes process",
+"y": 1971,
+"who": "霍克斯",
+"k": "型",
+"g": 1,
+"ph": [
+"hawkes process",
+"self exciting"
+],
+"cheng": [
+40
+],
+"bo": [],
+"t": "一次地震引来余震，余震再引余震。发生过的，会催着下一次发生。"
+},
+{
+"n": "点过程",
+"en": "Point process",
+"y": 1955,
+"who": "巴特利特、考克斯",
+"k": "型",
+"g": 1,
+"ph": [
+"point process"
+],
+"cheng": [
+29,
+40
+],
+"bo": [],
+"t": "星星、病例、地震，都是散在时间或空间里的点。先问它们是随便撒的，还是互相吸引、互相躲开。"
+},
+{
+"n": "随机逼近",
+"en": "Stochastic approximation",
+"y": 1951,
+"who": "罗宾斯、门罗",
+"k": "法",
+"g": 1,
+"ph": [
+"stochastic approximation",
+"robbins monro",
+"stochastic gradient"
+],
+"cheng": [
+20,
+3
+],
+"bo": [],
+"t": "看不清山坡，每次只摸到一个带误差的斜度，步子越迈越小，照样走得到谷底。今天训练大模型用的就是它。"
+},
+{
+"n": "卡方分布",
+"en": "Chi-squared distribution",
+"y": 1876,
+"who": "赫尔默特",
+"k": "型",
+"g": 2,
+"ph": [
+"chi square distribution",
+"chi squared distribution"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "一堆正态误差各自平方，加起来是什么形状？测地的赫尔默特先算出来，皮尔逊二十多年后又算了一遍。"
+},
+{
+"n": "对数正态分布",
+"en": "Log-normal distribution",
+"y": 1879,
+"who": "高尔顿、麦卡利斯特",
+"k": "型",
+"g": 2,
+"ph": [
+"lognormal",
+"log normal"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "许多小偶然是乘在一起，不是加在一起，就长成这个样子：一头挤着，一头拖着长尾。收入、药量、粉尘都像。"
+},
+{
+"n": "混合分布",
+"en": "Mixture model",
+"y": 1894,
+"who": "皮尔逊",
+"k": "型",
+"g": 2,
+"ph": [
+"mixture model",
+"finite mixture",
+"mixture distribution",
+"gaussian mixture"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "那不勒斯的一千只螃蟹，额宽画出来是歪的。皮尔逊说这是两种螃蟹混在一起，为了拆开它们，手解了一个九次方程。"
+},
+{
+"n": "皮尔逊曲线族",
+"en": "Pearson system",
+"y": 1895,
+"who": "皮尔逊",
+"k": "型",
+"g": 2,
+"ph": [
+"pearson system",
+"pearson curve",
+"pearson type"
+],
+"cheng": [
+4
+],
+"bo": [
+4
+],
+"t": "世上的数据多半不对称，不能都塞进钟形。他排出一整套曲线，歪的、平的、一头齐的，各有各的位子。"
+},
+{
+"n": "帕累托分布",
+"en": "Pareto distribution",
+"y": 1896,
+"who": "帕累托",
+"k": "型",
+"g": 2,
+"ph": [
+"pareto distribution"
+],
+"cheng": [],
+"bo": [],
+"t": "他查各国的税单，发现穷富的分法到处相似：有钱人的尾巴又长又厚。“八二开”的说法是后人给的。"
+},
+{
+"n": "峰度",
+"en": "Kurtosis",
+"y": 1905,
+"who": "皮尔逊",
+"k": "念",
+"g": 2,
+"ph": [
+"kurtosis"
+],
+"cheng": [
+51
+],
+"bo": [],
+"t": "两组数可以一样宽，一组的尾巴却厚得多。讲义上的配图是扁的鸭嘴兽和一对袋鼠，那是戈塞特画的。"
+},
+{
+"n": "埃奇沃思展开",
+"en": "Edgeworth expansion",
+"y": 1905,
+"who": "埃奇沃思",
+"k": "理",
+"g": 2,
+"ph": [
+"edgeworth expansion"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "正态近似不够准，就往上添几项，把歪和尖补回来。"
+},
+{
+"n": "冯·米塞斯分布",
+"en": "von Mises distribution",
+"y": 1918,
+"who": "冯·米塞斯",
+"k": "型",
+"g": 2,
+"ph": [
+"von mises distribution",
+"directional data",
+"directional statistics",
+"circular data"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "风向、鸟的去向、一天里的时刻，都长在圆上。359 度和 1 度的平均，不该是 180 度。"
+},
+{
+"n": "负二项分布",
+"en": "Negative binomial",
+"y": 1920,
+"who": "格林伍德、尤尔",
+"k": "型",
+"g": 2,
+"ph": [
+"negative binomial"
+],
+"cheng": [
+7
+],
+"bo": [],
+"t": "军火厂的女工，事故次数比泊松散得多。有人就是更容易出事，还是运气？这条曲线给不出答案，争了一百年。"
+},
+{
+"n": "F 分布",
+"en": "F distribution",
+"y": 1924,
+"who": "费希尔、斯内德科",
+"k": "型",
+"g": 2,
+"ph": [
+"f distribution",
+"variance ratio test"
+],
+"cheng": [
+48,
+159,
+210
+],
+"bo": [],
+"t": "两份波动相比，差几倍才算真的差？斯内德科把它改成今天的样子，用费希尔的姓取了字母 F。"
+},
+{
+"n": "齐普夫定律",
+"en": "Zipf's law",
+"y": 1935,
+"who": "齐普夫",
+"k": "型",
+"g": 2,
+"ph": [
+"zipf law",
+"power law distribution"
+],
+"cheng": [
+52
+],
+"bo": [],
+"t": "第一常用的词，用得比第十常用的多十倍。城市、姓氏、网站也排成这样一条直线。"
+},
+{
+"n": "指数族",
+"en": "Exponential family",
+"y": 1935,
+"who": "库普曼、皮特曼、达尔穆瓦",
+"k": "型",
+"g": 2,
+"ph": [
+"exponential family",
+"exponential families"
+],
+"cheng": [
+136
+],
+"bo": [],
+"t": "正态、泊松、二项、伽马，看着不相干，写开来是同一个式子。后来的广义线性模型靠的就是这层亲戚关系。"
+},
+{
+"n": "韦布尔分布",
+"en": "Weibull distribution",
+"y": 1939,
+"who": "韦布尔",
+"k": "型",
+"g": 2,
+"ph": [
+"weibull"
+],
+"cheng": [
+311
+],
+"bo": [],
+"t": "链子断在最弱的一环。瑞典工程师用它算钢的强度，后来轴承、风速、生存期全用上了。"
+},
+{
+"n": "顺序统计量",
+"en": "Order statistics",
+"y": 1902,
+"who": "高尔顿、皮尔逊",
+"k": "理",
+"g": 2,
+"ph": [
+"order statistic"
+],
+"cheng": [],
+"bo": [],
+"t": "奖金一共一百镑，头名二名该怎么分？高尔顿的问题，要先算清排在前面的人通常领先多少。"
+},
+{
+"n": "鞍点近似",
+"en": "Saddlepoint approximation",
+"y": 1954,
+"who": "丹尼尔斯",
+"k": "理",
+"g": 2,
+"ph": [
+"saddlepoint approximation",
+"saddlepoint"
+],
+"cheng": [
+54
+],
+"bo": [],
+"t": "样本只有五个，近似出来的尾巴概率也准得吓人。"
+},
+{
+"n": "记录值",
+"en": "Record values",
+"y": 1952,
+"who": "钱德勒",
+"k": "型",
+"g": 2,
+"ph": [
+"record value"
+],
+"cheng": [
+61
+],
+"bo": [],
+"t": "纪录越往后越难破。若气候不变，一百年里热纪录平均只该刷新五次左右。"
+},
+{
+"n": "连接函数",
+"en": "Copula",
+"y": 1959,
+"who": "斯克拉",
+"k": "型",
+"g": 2,
+"ph": [
+"copula"
+],
+"cheng": [],
+"bo": [],
+"t": "把每个变量自己的样子和它们的牵连拆开，各配各的。2008 年之前，华尔街用高斯的那一种给次贷打包，低估了大家一起出事。"
+},
+{
+"n": "零膨胀模型",
+"en": "Zero-inflated model",
+"y": 1992,
+"who": "兰伯特",
+"k": "型",
+"g": 2,
+"ph": [
+"zero inflated",
+"hurdle model"
+],
+"cheng": [
+56,
+243
+],
+"bo": [],
+"t": "印刷电路板上大多数没有瑕疵。零有两种：碰巧没有，和根本不会有。"
+},
+{
+"n": "偏正态分布",
+"en": "Skew-normal distribution",
+"y": 1985,
+"who": "阿扎利尼",
+"k": "型",
+"g": 2,
+"ph": [
+"skew normal",
+"skew t"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "给钟形曲线加一个旋钮，拧一拧就歪。"
+},
+{
+"n": "特威迪分布",
+"en": "Tweedie distribution",
+"y": 1984,
+"who": "特威迪",
+"k": "型",
+"g": 2,
+"ph": [
+"tweedie"
+],
+"cheng": [
+59
+],
+"bo": [],
+"t": "大多数保单一分不赔，赔的又大小不一。零和连续的金额，装在一个分布里。"
+},
+{
+"n": "广义分布族",
+"en": "Generated families of distributions",
+"y": 2002,
+"who": "尤金、李、法莫耶",
+"k": "型",
+"g": 2,
+"ph": [
+"generated family of distributions",
+"kumaraswamy",
+"beta generated",
+"exponentiated weibull",
+"exponentiated exponential",
+"transmuted",
+"generalized family of distributions",
+"new lifetime distribution",
+"new family of distributions",
+"odd log logistic"
+],
+"cheng": [
+60
+],
+"bo": [],
+"t": "把一个分布套进另一个，又得一个新的。二十年里造出上千种，多数只在自己的论文里用过一次。"
+},
+{
+"n": "特征函数",
+"en": "Characteristic function",
+"y": 1901,
+"who": "李雅普诺夫、莱维",
+"k": "理",
+"g": 2,
+"ph": [
+"characteristic function"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "分布不好加，换成它就变成乘。中心极限定理的干净证明，靠的是它。"
+},
+{
+"n": "时间线图",
+"en": "Chart of Biography",
+"y": 1765,
+"who": "普里斯特利",
+"k": "图",
+"g": 3,
+"ph": [
+"priestley chart"
+],
+"cheng": [],
+"bo": [],
+"t": "把两千个名人画成两千条横线，谁和谁同时活着，一眼就看见。"
+},
+{
+"n": "折线图与条形图",
+"en": "Line and bar charts",
+"y": 1786,
+"who": "普莱费尔",
+"k": "图",
+"g": 3,
+"ph": [
+"line chart",
+"bar chart",
+"bar graph",
+"line graph"
+],
+"cheng": [
+70
+],
+"bo": [],
+"t": "普莱费尔把进出口的数字画成线，自己说：看图五分钟，胜过背一整天的表。那时的读书人觉得这不够庄重。"
+},
+{
+"n": "饼图",
+"en": "Pie chart",
+"y": 1801,
+"who": "普莱费尔",
+"k": "图",
+"g": 3,
+"ph": [
+"pie chart"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "同一个人的发明。后来的统计学家大多劝你别用：人眼分不清角度。"
+},
+{
+"n": "分级统计地图",
+"en": "Choropleth map",
+"y": 1826,
+"who": "迪潘",
+"k": "图",
+"g": 3,
+"ph": [
+"choropleth",
+"thematic map"
+],
+"cheng": [],
+"bo": [],
+"t": "法国各省识字的人多少，涂成深浅。一条线把“开明的法国”和“蒙昧的法国”分开了。"
+},
+{
+"n": "散点图",
+"en": "Scatterplot",
+"y": 1833,
+"who": "赫歇尔",
+"k": "图",
+"g": 3,
+"ph": [
+"scatter plot",
+"scatterplot",
+"scatter diagram"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "为了算双星的轨道，赫歇尔把点撒在方格纸上，再顺着它们画一条曲线。科学论文里最常用的图。"
+},
+{
+"n": "霍乱地图",
+"en": "Snow's cholera map",
+"y": 1854,
+"who": "斯诺",
+"k": "图",
+"g": 3,
+"ph": [
+"broad street pump",
+"john snow"
+],
+"cheng": [
+73
+],
+"bo": [],
+"t": "伦敦苏豪区，死的人一条一条画在门口，围着宽街那口水泵。他卸掉了泵的把手，那时疫情其实已经在退。"
+},
+{
+"n": "玫瑰图",
+"en": "Rose diagram",
+"y": 1858,
+"who": "南丁格尔",
+"k": "图",
+"g": 3,
+"ph": [
+"polar area diagram",
+"rose diagram",
+"coxcomb",
+"nightingale rose"
+],
+"cheng": [
+72
+],
+"bo": [],
+"t": "克里米亚的英军，死于肮脏的远比死于刀枪的多。她把它画成一朵花，寄给能管事的人。"
+},
+{
+"n": "米纳尔的东征图",
+"en": "Minard's map",
+"y": 1869,
+"who": "米纳尔",
+"k": "图",
+"g": 3,
+"ph": [
+"minard map",
+"minard chart",
+"joseph minard",
+"minard graphic"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "四十二万人出发，一万人回来。一条带子越走越细，旁边一行是气温。有人说这是史上最好的一张图。"
+},
+{
+"n": "列线图",
+"en": "Nomogram",
+"y": 1884,
+"who": "多卡涅",
+"k": "图",
+"g": 3,
+"ph": [
+"nomogram",
+"nomograph"
+],
+"cheng": [],
+"bo": [],
+"t": "拿尺子连两个点，第三根轴上就是答案。计算器出来以后本该死掉，现在医生靠它算复发风险。"
+},
+{
+"n": "标准差",
+"en": "Standard deviation",
+"y": 1893,
+"who": "皮尔逊",
+"k": "念",
+"g": 3,
+"ph": [
+"standard deviation"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "散得有多开，给一个数。皮尔逊在讲课时取的名字。"
+},
+{
+"n": "直方图",
+"en": "Histogram",
+"y": 1891,
+"who": "皮尔逊",
+"k": "图",
+"g": 3,
+"ph": [
+"histogram"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "把数分箱，看堆成什么形状。箱子的宽窄换一换，山峰会冒出来又没掉。"
+},
+{
+"n": "中位数与百分位",
+"en": "Median and percentiles",
+"y": 1881,
+"who": "高尔顿",
+"k": "念",
+"g": 3,
+"ph": [
+"median",
+"percentile",
+"quantile"
+],
+"cheng": [],
+"bo": [],
+"t": "全村人排成一队，中间那个是中位数。高尔顿不必量每个人，只要会排队。"
+},
+{
+"n": "杜波依斯的数据画像",
+"en": "Du Bois data portraits",
+"y": 1900,
+"who": "杜波依斯",
+"k": "图",
+"g": 3,
+"ph": [
+"data portrait",
+"du bois data"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "巴黎博览会上六十来张手绘的图，讲黑奴的后代四十年里挣下了什么。红的、黑的、金的、绿的，像现代画。"
+},
+{
+"n": "概率纸",
+"en": "Probability paper",
+"y": 1914,
+"who": "黑曾",
+"k": "图",
+"g": 3,
+"ph": [
+"probability plot",
+"probability paper",
+"q q plot",
+"qq plot",
+"quantile quantile"
+],
+"cheng": [
+4,
+81
+],
+"bo": [],
+"t": "把纵轴拉成钟形曲线的比例，正态的数据画上去就是一条直线。本图的经纬线，用的就是这种纸。"
+},
+{
+"n": "图像统计",
+"en": "Isotype",
+"y": 1925,
+"who": "纽拉特、阿恩茨",
+"k": "图",
+"g": 3,
+"ph": [
+"vienna method of pictorial",
+"pictorial statistics",
+"pictogram"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "维也纳的工人不识字也看得懂：一个小人代表一万个人，多就多画几个，不把小人画大。"
+},
+{
+"n": "茎叶图",
+"en": "Stem-and-leaf plot",
+"y": 1972,
+"who": "图基",
+"k": "图",
+"g": 3,
+"ph": [
+"stem and leaf"
+],
+"cheng": [
+80
+],
+"bo": [],
+"t": "不用计算器，拿铅笔就能画的直方图，每个数还都留在上面。"
+},
+{
+"n": "安斯科姆四重奏",
+"en": "Anscombe's quartet",
+"y": 1973,
+"who": "安斯科姆",
+"k": "数",
+"g": 3,
+"ph": [
+"anscombe quartet",
+"anscombe"
+],
+"cheng": [
+74
+],
+"bo": [],
+"t": "四组数，平均、方差、相关、回归线全都一样，画出来四个样子。先看图，再算数。"
+},
+{
+"n": "切尔诺夫脸",
+"en": "Chernoff faces",
+"y": 1973,
+"who": "切尔诺夫",
+"k": "图",
+"g": 3,
+"ph": [
+"chernoff face"
+],
+"cheng": [],
+"bo": [],
+"t": "把十几个变量画成一张脸，嘴角是利润，眉毛是负债。人认脸最在行。好看，但没人真用。"
+},
+{
+"n": "箱线图",
+"en": "Box plot",
+"y": 1977,
+"who": "图基",
+"k": "图",
+"g": 3,
+"ph": [
+"box plot",
+"boxplot",
+"box and whisker"
+],
+"cheng": [
+81
+],
+"bo": [],
+"t": "五个数画成一只盒子两根须，几十组数据并排一站就能比。"
+},
+{
+"n": "探索性数据分析",
+"en": "Exploratory data analysis",
+"y": 1977,
+"who": "图基",
+"k": "念",
+"g": 3,
+"ph": [
+"exploratory data analysis"
+],
+"cheng": [
+88,
+85
+],
+"bo": [
+164
+],
+"t": "图基说，别急着审案子，先像侦探一样到现场看看。数据会说出你没想到要问的事。"
+},
+{
+"n": "数据墨水比",
+"en": "Data-ink ratio",
+"y": 1983,
+"who": "塔夫特",
+"k": "念",
+"g": 3,
+"ph": [
+"data ink",
+"chartjunk"
+],
+"cheng": [
+71
+],
+"bo": [],
+"t": "图上每一滴墨都该在说数据，别的都可以擦掉。"
+},
+{
+"n": "图形感知",
+"en": "Graphical perception",
+"y": 1984,
+"who": "克利夫兰、麦吉尔",
+"k": "念",
+"g": 3,
+"ph": [
+"graphical perception"
+],
+"cheng": [
+72
+],
+"bo": [],
+"t": "拿人做实验：比位置最准，比长度次之，比角度、面积、颜色越来越不准。饼图输在这里。"
+},
+{
+"n": "平行坐标",
+"en": "Parallel coordinates",
+"y": 1985,
+"who": "因塞尔伯格",
+"k": "图",
+"g": 3,
+"ph": [
+"parallel coordinate"
+],
+"cheng": [],
+"bo": [],
+"t": "二十个变量画不成二十维空间，就把轴一根根竖起来，每个样本是一条折线。"
+},
+{
+"n": "树图",
+"en": "Treemap",
+"y": 1991,
+"who": "施奈德曼",
+"k": "图",
+"g": 3,
+"ph": [
+"treemap"
+],
+"cheng": [
+72
+],
+"bo": [],
+"t": "硬盘满了，谁占的地方？他把文件夹画成大大小小的方块。"
+},
+{
+"n": "热图",
+"en": "Heat map",
+"y": 1998,
+"who": "艾森",
+"k": "图",
+"g": 3,
+"ph": [
+"heat map",
+"heatmap"
+],
+"cheng": [
+265
+],
+"bo": [],
+"t": "几千个基因乘几十个病人，红绿一片，再把相似的排到一起。基因组时代的标准像。"
+},
+{
+"n": "图形语法",
+"en": "Grammar of graphics",
+"y": 1999,
+"who": "威尔金森、威克姆",
+"k": "具",
+"g": 3,
+"ph": [
+"grammar of graphics",
+"ggplot2",
+"ggplot"
+],
+"cheng": [
+74,
+438
+],
+"bo": [],
+"t": "图不该一种一种地背。数据、坐标、形状、分面，像造句一样拼出来。ggplot2 照着它写成。"
+},
+{
+"n": "恐龙十二图",
+"en": "Datasaurus Dozen",
+"y": 2017,
+"who": "开罗、马特伊卡",
+"k": "数",
+"g": 3,
+"ph": [
+"datasaurus"
+],
+"cheng": [
+86
+],
+"bo": [],
+"t": "平均数、标准差、相关系数到小数点后两位都一样，画出来有一张是恐龙。"
+},
+{
+"n": "汉平帝户口",
+"en": "Han census",
+"y": 2,
+"who": "班固记",
+"k": "数",
+"g": 4,
+"ph": [],
+"cheng": [],
+"bo": [],
+"t": "《汉书·地理志》：户一千二百二十三万三千零六十二，口五千九百五十九万四千九百七十八。留到今天的最早一次全国人口数。"
+},
+{
+"n": "末日审判书",
+"en": "Domesday Book",
+"y": 1086,
+"who": "威廉一世",
+"k": "数",
+"g": 4,
+"ph": [
+"domesday"
+],
+"cheng": [],
+"bo": [],
+"t": "征服者威廉派人把英格兰一村一庄都问过：几张犁，几头猪，值多少钱。为的是收税。"
+},
+{
+"n": "黄册",
+"en": "Yellow Registers",
+"y": 1381,
+"who": "朱元璋",
+"k": "数",
+"g": 4,
+"ph": [],
+"cheng": [
+97
+],
+"bo": [],
+"t": "明朝每十年把全国人口田产重造一遍，存在南京后湖的岛上，怕火也怕人。后来越抄越假。"
+},
+{
+"n": "死亡公报的观察",
+"en": "Graunt's Observations",
+"y": 1662,
+"who": "格朗特",
+"k": "数",
+"g": 4,
+"ph": [
+"bills of mortality",
+"graunt"
+],
+"cheng": [],
+"bo": [],
+"t": "伦敦的布商翻了几十年的死亡单子，发现男孩生得比女孩多，城里死的比生的多。没人想到从那堆纸里能看出规律。"
+},
+{
+"n": "政治算术",
+"en": "Political arithmetic",
+"y": 1690,
+"who": "配第",
+"k": "念",
+"g": 4,
+"ph": [
+"political arithmetic"
+],
+"cheng": [
+100
+],
+"bo": [],
+"t": "配第说，他要用数目、重量和尺度来谈国事，不用形容词。"
+},
+{
+"n": "生命表",
+"en": "Life table",
+"y": 1693,
+"who": "哈雷",
+"k": "型",
+"g": 4,
+"ph": [
+"life table",
+"mortality table"
+],
+"cheng": [
+100
+],
+"bo": [],
+"t": "哈雷用布雷斯劳一个牧师送来的生死簿，算出各个年纪还能活几年。年金第一次可以照着算价钱。"
+},
+{
+"n": "国势学",
+"en": "Statistik",
+"y": 1749,
+"who": "阿亨瓦尔",
+"k": "念",
+"g": 4,
+"ph": [],
+"cheng": [],
+"bo": [],
+"t": "“统计学”原是讲国家的学问：疆域、物产、兵员、官制，多半不带数字。这门学问本来就是一张疆域图。"
+},
+{
+"n": "十年一次的人口普查",
+"en": "Decennial census",
+"y": 1790,
+"who": "美国宪法",
+"k": "数",
+"g": 4,
+"ph": [
+"decennial census",
+"population census",
+"census bureau"
+],
+"cheng": [],
+"bo": [],
+"t": "宪法规定，每十年数一次人，照数分议席。黑奴一个算五分之三。"
+},
+{
+"n": "平均人",
+"en": "Average man",
+"y": 1835,
+"who": "凯特勒",
+"k": "念",
+"g": 4,
+"ph": [
+"average man",
+"quetelet"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "比利时的天文学家量了五千多个苏格兰兵的胸围，也是一口钟。他说大自然瞄准的是一个“平均人”，我们都是射偏的箭。"
+},
+{
+"n": "伦敦统计学会",
+"en": "Statistical Society of London",
+"y": 1834,
+"who": "凯特勒、巴贝奇、马尔萨斯",
+"k": "具",
+"g": 4,
+"ph": [
+"statistical society"
+],
+"cheng": [
+101
+],
+"bo": [],
+"t": "会徽是一捆麦子，题词的意思是“留给别人去打”：我们只收集事实，不发表意见。后来把题词去掉了。"
+},
+{
+"n": "物价指数",
+"en": "Price index",
+"y": 1871,
+"who": "拉斯拜尔、帕舍、费雪",
+"k": "法",
+"g": 4,
+"ph": [
+"price index",
+"price indices",
+"consumer price index",
+"index number"
+],
+"cheng": [],
+"bo": [],
+"t": "今年的篮子里买什么，去年的篮子里买什么？选哪个篮子，物价就涨得不一样。"
+},
+{
+"n": "穿孔卡片",
+"en": "Punched cards",
+"y": 1890,
+"who": "霍列瑞斯",
+"k": "具",
+"g": 4,
+"ph": [
+"punched card",
+"punch card",
+"hollerith"
+],
+"cheng": [
+104
+],
+"bo": [],
+"t": "上一次普查用手数，数了七年多。这次一人一张卡，打上孔，电流穿过去就记一笔。他的公司后来叫 IBM。"
+},
+{
+"n": "代表性抽样",
+"en": "Representative sampling",
+"y": 1895,
+"who": "凯尔",
+"k": "法",
+"g": 4,
+"ph": [
+"representative sampling",
+"representative sample"
+],
+"cheng": [
+104
+],
+"bo": [],
+"t": "挪威的凯尔说，不必人人都问，挑一群像样的就行。同行大怒：哪有不数全就叫统计的。"
+},
+{
+"n": "随机数表",
+"en": "Random number table",
+"y": 1927,
+"who": "蒂皮特",
+"k": "具",
+"g": 4,
+"ph": [
+"random number table",
+"table of random",
+"random digits"
+],
+"cheng": [
+109
+],
+"bo": [],
+"t": "从普查报告里抄下四万多个数字，印成一本书，专供人随手翻。"
+},
+{
+"n": "国民收入",
+"en": "National income accounts",
+"y": 1934,
+"who": "库兹涅茨",
+"k": "数",
+"g": 4,
+"ph": [
+"national income",
+"gross domestic product",
+"national accounts"
+],
+"cheng": [
+107
+],
+"bo": [],
+"t": "大萧条时国会想知道，美国究竟穷了多少。他交了报告，同时警告：一国的福利，很难从国民收入里推出来。"
+},
+{
+"n": "随机抽样与分层",
+"en": "Stratified random sampling",
+"y": 1934,
+"who": "内曼",
+"k": "法",
+"g": 4,
+"ph": [
+"stratified sampling",
+"stratified random",
+"neyman allocation",
+"stratified sample",
+"simple random sampling"
+],
+"cheng": [
+109,
+209
+],
+"bo": [
+109
+],
+"t": "不要“挑”像样的，要让签来定。散得开的层多抽，花钱的层少抽。凯尔的办法从此退场。"
+},
+{
+"n": "文学文摘的惨败",
+"en": "Literary Digest poll",
+"y": 1936,
+"who": "《文学文摘》、盖洛普",
+"k": "谬",
+"g": 4,
+"ph": [
+"literary digest"
+],
+"cheng": [
+109
+],
+"bo": [],
+"t": "寄出一千万张明信片，收回两百多万张，说罗斯福要输。盖洛普只问了几万人，说他会赢。人多不管用，要看漏了谁。"
+},
+{
+"n": "马哈拉诺比斯的大调查",
+"en": "Large-scale sample surveys",
+"y": 1937,
+"who": "马哈拉诺比斯",
+"k": "法",
+"g": 4,
+"ph": [
+"cluster sampling",
+"multistage sampling",
+"two stage sampling",
+"cluster sample"
+],
+"cheng": [
+112
+],
+"bo": [],
+"t": "孟加拉的黄麻收成年年靠猜。他派人随机下田割一小块称一称，又便宜又准。印度的统计从这里起家。"
+},
+{
+"n": "失业率",
+"en": "Unemployment rate",
+"y": 1940,
+"who": "美国公共事业振兴署",
+"k": "数",
+"g": 4,
+"ph": [
+"labor force survey",
+"labour force survey",
+"current population survey",
+"unemployment rate"
+],
+"cheng": [
+112
+],
+"bo": [],
+"t": "大萧条过了十年，才有人每个月敲门去问：上星期你干活了吗？没干，找了吗？"
+},
+{
+"n": "配额抽样的翻车",
+"en": "Dewey defeats Truman",
+"y": 1948,
+"who": "盖洛普等",
+"k": "谬",
+"g": 4,
+"ph": [
+"quota sampling",
+"quota sample"
+],
+"cheng": [
+113,
+112
+],
+"bo": [],
+"t": "每个访员要凑够几个男人、几个穷人，具体找谁自己定。他们都挑好说话的人问。结果全猜错了总统。"
+},
+{
+"n": "霍维茨–汤普森估计",
+"en": "Horvitz–Thompson estimator",
+"y": 1952,
+"who": "霍维茨、汤普森",
+"k": "法",
+"g": 4,
+"ph": [
+"horvitz thompson",
+"unequal probability sampling",
+"inclusion probabilit*"
+],
+"cheng": [
+112
+],
+"bo": [],
+"t": "谁被抽中的机会小，他的话就该算得重。机会是千分之一，他就代表一千人。"
+},
+{
+"n": "中国第一次人口普查",
+"en": "China's first modern census",
+"y": 1953,
+"who": "国家统计局",
+"k": "数",
+"g": 4,
+"ph": [
+"census of china",
+"china census"
+],
+"cheng": [
+104
+],
+"bo": [],
+"t": "两百五十多万人上门登记，得 601,938,035 人，比谁猜的都多出一亿来口。"
+},
+{
+"n": "设计效应",
+"en": "Design effect",
+"y": 1965,
+"who": "基什",
+"k": "念",
+"g": 4,
+"ph": [
+"design effect"
+],
+"cheng": [
+114
+],
+"bo": [],
+"t": "一家五口都问，不如问五家各一口，因为一家人像。一千个样本，也许只顶三百个用。"
+},
+{
+"n": "随机应答",
+"en": "Randomized response",
+"y": 1965,
+"who": "沃纳",
+"k": "法",
+"g": 4,
+"ph": [
+"randomized response",
+"randomised response"
+],
+"cheng": [
+112
+],
+"bo": [],
+"t": "问“你吸毒吗”没人说实话。先让他背着你抛一枚硬币，正面就随便答是。单个人的话不可信，总数却算得出来。"
+},
+{
+"n": "标记重捕",
+"en": "Capture–recapture",
+"y": 1896,
+"who": "彼得森、林肯",
+"k": "法",
+"g": 4,
+"ph": [
+"capture recapture",
+"mark recapture",
+"capture mark recapture"
+],
+"cheng": [],
+"bo": [],
+"t": "湖里多少条鱼？捞一百条做上记号放回去，再捞一百条，看有几条见过。后来也用来数漏登的人和无名的死者。"
+},
+{
+"n": "小域估计",
+"en": "Small area estimation",
+"y": 1979,
+"who": "费伊、赫里奥特",
+"k": "法",
+"g": 4,
+"ph": [
+"small area estimation",
+"small area estimator"
+],
+"cheng": [
+147,
+112
+],
+"bo": [],
+"t": "全国抽了五万人，落到一个县只有七个。向邻县和相似的县借一点力气，再下结论。"
+},
+{
+"n": "校准加权",
+"en": "Calibration weighting",
+"y": 1992,
+"who": "德维尔、萨恩达尔",
+"k": "法",
+"g": 4,
+"ph": [
+"calibration estimator",
+"calibration weight*",
+"generalized regression estimator",
+"raking ratio",
+"raking method"
+],
+"cheng": [
+117
+],
+"bo": [],
+"t": "样本里老人多了，就把老人的话压轻，直到各项合计和普查对得上。"
+},
+{
+"n": "受访者驱动抽样",
+"en": "Respondent-driven sampling",
+"y": 1997,
+"who": "赫卡索恩",
+"k": "法",
+"g": 4,
+"ph": [
+"respondent driven sampling",
+"snowball sampling"
+],
+"cheng": [
+32
+],
+"bo": [],
+"t": "没有名单的人怎么抽？让找到的人去带他认识的人，一环一环，当成马尔可夫链来算。"
+},
+{
+"n": "多层回归与事后分层",
+"en": "Multilevel regression and poststratification",
+"y": 1997,
+"who": "格尔曼、利特尔",
+"k": "法",
+"g": 4,
+"ph": [
+"poststratification",
+"post stratification"
+],
+"cheng": [
+197,
+123
+],
+"bo": [],
+"t": "拿一批全是游戏机玩家的歪样本，照样算准了 2012 年的美国大选。"
+},
+{
+"n": "差分隐私",
+"en": "Differential privacy",
+"y": 2006,
+"who": "德沃克等",
+"k": "法",
+"g": 4,
+"ph": [
+"differential privacy",
+"differentially private"
+],
+"cheng": [
+120
+],
+"bo": [],
+"t": "往结果里掺一点刚刚好的噪声，使得有你没你，看上去都一样。2020 年美国普查用了它，吵得很凶。"
+},
+{
+"n": "非概率样本",
+"en": "Nonprobability samples",
+"y": 2013,
+"who": "贝克等",
+"k": "谬",
+"g": 4,
+"ph": [
+"nonprobability sample",
+"non probability sample",
+"nonprobability sampling",
+"opt in panel",
+"web survey"
+],
+"cheng": [
+112,
+113
+],
+"bo": [],
+"t": "电话没人接了，调查搬到网上，来的都是自愿的。八十年前的老问题，换了件衣服又站在门口。"
+},
+{
+"n": "大数据悖论",
+"en": "Big data paradox",
+"y": 2018,
+"who": "孟晓犁",
+"k": "谬",
+"g": 4,
+"ph": [
+"big data paradox",
+"data defect"
+],
+"cheng": [
+127,
+6
+],
+"bo": [],
+"t": "两百多万份自愿答卷，偏一点点，准确程度只抵四百来个随机抽的人。数据越大，越有把握地错。"
+},
+{
+"n": "取平均",
+"en": "Taking the mean",
+"y": 1722,
+"who": "科茨",
+"k": "念",
+"g": 5,
+"ph": [
+"arithmetic mean",
+"sample mean"
+],
+"cheng": [],
+"bo": [],
+"t": "同一颗星量了六次，六个数都不同，信哪个？从前的人挑“最好”的一次。科茨说，把它们放到秤上，取重心。"
+},
+{
+"n": "肖维涅准则",
+"en": "Outlier rejection",
+"y": 1863,
+"who": "皮尔斯、肖维涅",
+"k": "法",
+"g": 5,
+"ph": [
+"outlier detection",
+"outlier rejection",
+"chauvenet"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "离得太远的那个数，能不能扔？有人给出扔的标准，有人骂这是修改证据。至今没有吵完。"
+},
+{
+"n": "最小二乘法",
+"en": "Least squares",
+"y": 1805,
+"who": "勒让德、高斯",
+"k": "法",
+"g": 5,
+"ph": [
+"least squares"
+],
+"cheng": [
+129
+],
+"bo": [],
+"t": "让误差的平方加起来最小。高斯说自己 1795 年就在用，靠它找回了丢失的谷神星。两人为谁先谁后闹翻。"
+},
+{
+"n": "误差定律",
+"en": "Law of errors",
+"y": 1809,
+"who": "高斯",
+"k": "理",
+"g": 5,
+"ph": [
+"theory of errors",
+"law of errors",
+"law of error",
+"gaussian error"
+],
+"cheng": [
+4,
+131
+],
+"bo": [],
+"t": "误差要长什么样，取平均才是最好的办法？高斯倒着推，推出来就是那口钟。"
+},
+{
+"n": "高斯–马尔可夫定理",
+"en": "Gauss–Markov theorem",
+"y": 1821,
+"who": "高斯",
+"k": "理",
+"g": 5,
+"ph": [
+"gauss markov"
+],
+"cheng": [
+131
+],
+"bo": [],
+"t": "不管误差是不是钟形，只要不偏、不相干、一样散，线性的办法里没有比最小二乘更准的。"
+},
+{
+"n": "矩估计",
+"en": "Method of moments",
+"y": 1894,
+"who": "皮尔逊",
+"k": "法",
+"g": 5,
+"ph": [
+"method of moments",
+"moment estimator"
+],
+"cheng": [
+50
+],
+"bo": [],
+"t": "样本的平均数对上理论的平均数，样本的方差对上理论的方差，解方程。"
+},
+{
+"n": "最大似然法",
+"en": "Maximum likelihood",
+"y": 1922,
+"who": "费希尔",
+"k": "法",
+"g": 5,
+"ph": [
+"maximum likelihood"
+],
+"cheng": [
+132
+],
+"bo": [
+134
+],
+"t": "哪一种真相最能让眼前的数据显得不稀奇，就信哪一种。费希尔二十二岁起了头，十年后才想透。"
+},
+{
+"n": "充分统计量",
+"en": "Sufficient statistic",
+"y": 1922,
+"who": "费希尔",
+"k": "念",
+"g": 5,
+"ph": [
+"sufficient statistic",
+"minimal sufficient",
+"sufficiency principle"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "抛一百次硬币，只要记住正面几次，先后次序可以忘掉。一堆数据压成一两个数，一点不亏。"
+},
+{
+"n": "费希尔信息",
+"en": "Fisher information",
+"y": 1925,
+"who": "费希尔",
+"k": "念",
+"g": 5,
+"ph": [
+"fisher information",
+"information matrix"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "一个样本里到底有多少信息？看似然的山峰有多尖。"
+},
+{
+"n": "信仰推断",
+"en": "Fiducial inference",
+"y": 1930,
+"who": "费希尔",
+"k": "念",
+"g": 5,
+"ph": [
+"fiducial inference",
+"fiducial distribution",
+"fiducial argument",
+"fiducial probabilit*",
+"generalized fiducial",
+"fiducial interval",
+"fiducial limit"
+],
+"cheng": [
+135
+],
+"bo": [
+186
+],
+"t": "费希尔想不用先验就得到参数的概率。没人弄得懂，他自己也越说越乱。近年有人把它捡回来修。"
+},
+{
+"n": "置信区间",
+"en": "Confidence interval",
+"y": 1937,
+"who": "内曼",
+"k": "法",
+"g": 5,
+"ph": [
+"confidence interval",
+"confidence limit"
+],
+"cheng": [
+6
+],
+"bo": [
+138
+],
+"t": "说真值在 3 到 5 之间，有 95% 的把握。意思是照这个办法画一百个区间，约有九十五个套得住。几乎人人都理解错。"
+},
+{
+"n": "统计决策论",
+"en": "Statistical decision theory",
+"y": 1939,
+"who": "瓦尔德",
+"k": "理",
+"g": 5,
+"ph": [
+"statistical decision theory",
+"decision theoretic",
+"statistical decision function"
+],
+"cheng": [
+164
+],
+"bo": [],
+"t": "估计、检验、预测，都是在跟老天爷赌。先说清错了赔多少，再谈哪个办法好。"
+},
+{
+"n": "极小化极大",
+"en": "Minimax",
+"y": 1939,
+"who": "瓦尔德",
+"k": "念",
+"g": 5,
+"ph": [
+"minimax"
+],
+"cheng": [
+140
+],
+"bo": [],
+"t": "假定老天爷专跟你作对，怎样让最坏的情形不那么坏？"
+},
+{
+"n": "克拉默–拉奥下界",
+"en": "Cramér–Rao bound",
+"y": 1945,
+"who": "拉奥、克拉默",
+"k": "理",
+"g": 5,
+"ph": [
+"cramer rao"
+],
+"cheng": [
+137
+],
+"bo": [],
+"t": "再聪明的办法也有个准的极限。拉奥那年二十四岁，据说学生在课上问，他当晚就证了出来。"
+},
+{
+"n": "拉奥–布莱克韦尔定理",
+"en": "Rao–Blackwell theorem",
+"y": 1945,
+"who": "拉奥、布莱克韦尔",
+"k": "理",
+"g": 5,
+"ph": [
+"rao blackwell"
+],
+"cheng": [
+136
+],
+"bo": [],
+"t": "随便一个粗糙的估计，拿充分统计量过一遍，只会更准，不会更差。"
+},
+{
+"n": "无偏估计",
+"en": "Unbiased estimation",
+"y": 1950,
+"who": "莱曼、谢费",
+"k": "念",
+"g": 5,
+"ph": [
+"unbiased estimat*",
+"minimum variance unbiased",
+"umvu*"
+],
+"cheng": [
+143
+],
+"bo": [],
+"t": "平均来说不高不低。听着天经地义，后来发现，有时候故意偏一点更好。"
+},
+{
+"n": "超有效",
+"en": "Superefficiency",
+"y": 1951,
+"who": "霍奇斯",
+"k": "谬",
+"g": 5,
+"ph": [
+"superefficien*"
+],
+"cheng": [
+135
+],
+"bo": [
+135
+],
+"t": "他造了一个怪估计，在某一点上比最大似然还准。代价是在附近的点上糟得一塌糊涂。"
+},
+{
+"n": "巴苏定理",
+"en": "Basu's theorem",
+"y": 1955,
+"who": "巴苏",
+"k": "理",
+"g": 5,
+"ph": [
+"basu theorem"
+],
+"cheng": [
+136
+],
+"bo": [],
+"t": "知道了充分统计量，跟参数无关的那些量就和它各走各路。"
+},
+{
+"n": "斯坦因悖论",
+"en": "Stein's paradox",
+"y": 1956,
+"who": "斯坦因、詹姆斯",
+"k": "谬",
+"g": 5,
+"ph": [
+"stein paradox",
+"james stein",
+"stein estimator",
+"shrinkage estimat*",
+"stein type"
+],
+"cheng": [
+141
+],
+"bo": [
+144
+],
+"t": "同时估三样不相干的东西，比如小麦收成、击球率和茶叶价钱，分开取平均竟然不是最好的。把它们一起往中间缩一缩，总误差必定更小。"
+},
+{
+"n": "似然原则",
+"en": "Likelihood principle",
+"y": 1962,
+"who": "伯恩鲍姆",
+"k": "理",
+"g": 5,
+"ph": [
+"likelihood principle"
+],
+"cheng": [
+136
+],
+"bo": [
+160
+],
+"t": "他证明：接受两条谁都同意的道理，就得承认“本来可能看到但没看到”的数据不该算数。那么 p 值就站不住。很多人不肯接受。"
+},
+{
+"n": "估计方程",
+"en": "Estimating equations",
+"y": 1960,
+"who": "戈丹贝",
+"k": "法",
+"g": 5,
+"ph": [
+"estimating equation",
+"estimating function",
+"generalized estimating function"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "不必写出整个似然，有一个平均为零的方程就能往下做。"
+},
+{
+"n": "拟似然",
+"en": "Quasi-likelihood",
+"y": 1974,
+"who": "韦德伯恩",
+"k": "法",
+"g": 5,
+"ph": [
+"quasi likelihood"
+],
+"cheng": [
+149,
+242
+],
+"bo": [],
+"t": "分布说不清，方差怎样随平均数变总说得清。这就够用了。"
+},
+{
+"n": "渐近正态族",
+"en": "Local asymptotic normality",
+"y": 1960,
+"who": "勒卡姆",
+"k": "理",
+"g": 5,
+"ph": [
+"local asymptotic normality",
+"locally asymptotically normal",
+"le cam"
+],
+"cheng": [
+142
+],
+"bo": [],
+"t": "样本够多的时候，放大了看，难题都变成同一道题：给一个正态，猜它的中心。"
+},
+{
+"n": "赤池信息量",
+"en": "Akaike information criterion",
+"y": 1973,
+"who": "赤池弘次",
+"k": "法",
+"g": 5,
+"ph": [
+"akaike",
+"information criteri*",
+"model selection criteri*"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "参数多一个，拟合总会好一点，所以要罚。罚多少？赤池说在挤电车上班的路上想到的。"
+},
+{
+"n": "经验似然",
+"en": "Empirical likelihood",
+"y": 1988,
+"who": "欧文",
+"k": "法",
+"g": 5,
+"ph": [
+"empirical likelihood"
+],
+"cheng": [
+135,
+432
+],
+"bo": [],
+"t": "不假定分布，也能有似然。每个数据各拿一份权重，让它们自己去满足条件。"
+},
+{
+"n": "复合似然",
+"en": "Composite likelihood",
+"y": 1988,
+"who": "林赛",
+"k": "法",
+"g": 5,
+"ph": [
+"composite likelihood",
+"pseudolikelihood",
+"pseudo likelihood",
+"pairwise likelihood"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "整盘的概率算不动，就两个两个地算，乘起来凑合用，居然还对。"
+},
+{
+"n": "半参数效率",
+"en": "Semiparametric efficiency",
+"y": 1993,
+"who": "比克尔等",
+"k": "理",
+"g": 5,
+"ph": [
+"semiparametric efficien*",
+"efficient influence function",
+"efficient score",
+"semiparametric model"
+],
+"cheng": [
+151
+],
+"bo": [],
+"t": "只关心一个数，别的都不想假定。这时最准能准到哪里？"
+},
+{
+"n": "德尔塔方法",
+"en": "Delta method",
+"y": 1946,
+"who": "克拉默",
+"k": "法",
+"g": 5,
+"ph": [
+"delta method"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "知道平均数有多准，它的对数有多准？在那一点画条切线就行。"
+},
+{
+"n": "阿巴思诺特的男婴",
+"en": "Arbuthnot's test",
+"y": 1710,
+"who": "阿巴思诺特",
+"k": "法",
+"g": 6,
+"ph": [
+"sign test",
+"arbuthnot"
+],
+"cheng": [
+100
+],
+"bo": [],
+"t": "伦敦连着八十二年，男孩都生得比女孩多。全凭碰巧的话，机会是二的八十二次方分之一。他说，那就是上帝安排的。"
+},
+{
+"n": "卡方检验",
+"en": "Chi-squared test",
+"y": 1900,
+"who": "皮尔逊",
+"k": "法",
+"g": 6,
+"ph": [
+"chi square test",
+"chi squared test",
+"chi square statistic",
+"chi square",
+"chi squared",
+"χ2 test",
+"goodness of fit"
+],
+"cheng": [
+48
+],
+"bo": [],
+"t": "数据和理论差成这样，能算碰巧吗？蒙特卡洛赌场的轮盘记录，被他拿来一算，说不是碰巧。"
+},
+{
+"n": "t 检验",
+"en": "Student's t-test",
+"y": 1908,
+"who": "戈塞特",
+"k": "法",
+"g": 6,
+"ph": [
+"t test",
+"student t",
+"two sample t"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "戈塞特在吉尼斯啤酒厂管大麦，样本总是只有几个。公司不许员工发论文，他署名“学生”。"
+},
+{
+"n": "p 值",
+"en": "p-value",
+"y": 1925,
+"who": "皮尔逊、费希尔",
+"k": "念",
+"g": 6,
+"ph": [
+"p value"
+],
+"cheng": [
+158
+],
+"bo": [],
+"t": "假定什么都没发生，碰巧看到这么怪、甚至更怪的数据，机会有多大？它不是“结论为假的机会”。大半的人都弄反。"
+},
+{
+"n": "显著与 0.05",
+"en": "Significance level",
+"y": 1925,
+"who": "费希尔",
+"k": "念",
+"g": 6,
+"ph": [
+"significance level",
+"statistically significant",
+"statistical significance",
+"significantly different"
+],
+"cheng": [
+160
+],
+"bo": [],
+"t": "费希尔随口说，二十分之一是个方便的界线。后来全世界的论文都来挤这道门。"
+},
+{
+"n": "贝伦斯–费希尔问题",
+"en": "Behrens–Fisher problem",
+"y": 1929,
+"who": "贝伦斯、费希尔、韦尔奇",
+"k": "法",
+"g": 6,
+"ph": [
+"behrens fisher",
+"welch test",
+"welch t"
+],
+"cheng": [
+159
+],
+"bo": [],
+"t": "两组人的平均数一样吗？偏偏两组散得不一样。看着最简单的题，没有公认的精确答案。"
+},
+{
+"n": "拟合检验",
+"en": "Kolmogorov–Smirnov test",
+"y": 1933,
+"who": "柯尔莫哥洛夫、斯米尔诺夫",
+"k": "法",
+"g": 6,
+"ph": [
+"kolmogorov smirnov",
+"anderson darling",
+"cramer von mises"
+],
+"cheng": [
+17
+],
+"bo": [],
+"t": "样本的阶梯线，和理论的曲线，最远处差多少？"
+},
+{
+"n": "内曼–皮尔逊引理",
+"en": "Neyman–Pearson lemma",
+"y": 1933,
+"who": "内曼、小皮尔逊",
+"k": "理",
+"g": 6,
+"ph": [
+"neyman pearson",
+"most powerful test"
+],
+"cheng": [
+158
+],
+"bo": [
+160
+],
+"t": "冤枉好人和放走坏人，两种错不能都压到最小。先定好冤枉人的上限，再想办法少放走坏人。检验成了一门生意经。"
+},
+{
+"n": "检验功效",
+"en": "Statistical power",
+"y": 1933,
+"who": "内曼、小皮尔逊、科恩",
+"k": "念",
+"g": 6,
+"ph": [
+"statistical power",
+"power analysis",
+"sample size calculation",
+"sample size determination"
+],
+"cheng": [
+164
+],
+"bo": [],
+"t": "真有这回事，你的实验看得见吗？科恩翻了一本心理学杂志，看得见的机会平均还不到一半。"
+},
+{
+"n": "费希尔精确检验",
+"en": "Fisher's exact test",
+"y": 1934,
+"who": "费希尔",
+"k": "法",
+"g": 6,
+"ph": [
+"fisher exact"
+],
+"cheng": [
+158
+],
+"bo": [],
+"t": "人太少，近似靠不住，就把所有可能的表一张张数过来。"
+},
+{
+"n": "零假设",
+"en": "Null hypothesis",
+"y": 1935,
+"who": "费希尔",
+"k": "念",
+"g": 6,
+"ph": [
+"null hypothesis"
+],
+"cheng": [
+216
+],
+"bo": [],
+"t": "先假定没这回事，再看数据肯不肯答应。它永远不会被证明，只会一次次没被推翻。"
+},
+{
+"n": "似然比检验",
+"en": "Likelihood ratio test",
+"y": 1938,
+"who": "威尔克斯",
+"k": "法",
+"g": 6,
+"ph": [
+"likelihood ratio"
+],
+"cheng": [
+135,
+164
+],
+"bo": [],
+"t": "放宽条件以后，数据能多解释多少？乘上二，恰好服从卡方。"
+},
+{
+"n": "沃尔德检验",
+"en": "Wald test",
+"y": 1943,
+"who": "瓦尔德",
+"k": "法",
+"g": 6,
+"ph": [
+"wald test",
+"wald statistic"
+],
+"cheng": [
+168
+],
+"bo": [],
+"t": "估出来的数离零有几个标准误那么远。"
+},
+{
+"n": "序贯检验",
+"en": "Sequential analysis",
+"y": 1943,
+"who": "瓦尔德",
+"k": "法",
+"g": 6,
+"ph": [
+"sequential probability ratio",
+"sequential analysis",
+"sequential test",
+"sequential testing"
+],
+"cheng": [
+164
+],
+"bo": [],
+"t": "验炮弹很贵，何必先定好打多少发？打一发看一发，够了就停。省下一半炮弹，战时列为机密。"
+},
+{
+"n": "得分检验",
+"en": "Score test",
+"y": 1948,
+"who": "拉奥",
+"k": "法",
+"g": 6,
+"ph": [
+"score test",
+"lagrange multiplier test",
+"rao score"
+],
+"cheng": [
+137,
+169
+],
+"bo": [],
+"t": "站在零假设那一点，看脚下的坡陡不陡。不用真的爬过去。"
+},
+{
+"n": "多重比较",
+"en": "Multiple comparisons",
+"y": 1949,
+"who": "图基、谢费",
+"k": "法",
+"g": 6,
+"ph": [
+"multiple comparison",
+"tukey test",
+"tukey hsd",
+"honestly significant",
+"scheffe",
+"post hoc test"
+],
+"cheng": [
+210
+],
+"bo": [],
+"t": "七个品种两两相比是二十一次，总有一对会碰巧“显著”。图基给出一次管住全部的尺子。"
+},
+{
+"n": "林德利悖论",
+"en": "Lindley's paradox",
+"y": 1957,
+"who": "杰弗里斯、林德利",
+"k": "谬",
+"g": 6,
+"ph": [
+"lindley paradox"
+],
+"cheng": [
+160,
+190
+],
+"bo": [
+160
+],
+"t": "同一份数据，p 值说“推翻它”，贝叶斯说“更该信它”。样本越大，两边差得越远。"
+},
+{
+"n": "抽屉问题",
+"en": "Publication bias",
+"y": 1959,
+"who": "斯特林、罗森塔尔",
+"k": "谬",
+"g": 6,
+"ph": [
+"publication bias",
+"file drawer"
+],
+"cheng": [
+161
+],
+"bo": [
+161
+],
+"t": "斯特林翻了四种心理学杂志，97% 的检验都是显著的。没成的那些在哪里？在抽屉里。"
+},
+{
+"n": "邦费罗尼校正",
+"en": "Bonferroni correction",
+"y": 1961,
+"who": "邦费罗尼、邓恩",
+"k": "法",
+"g": 6,
+"ph": [
+"bonferroni"
+],
+"cheng": [
+172
+],
+"bo": [],
+"t": "做一百次检验，门槛就除以一百。粗暴，管用，常常过严。"
+},
+{
+"n": "效应量",
+"en": "Effect size",
+"y": 1962,
+"who": "科恩",
+"k": "念",
+"g": 6,
+"ph": [
+"effect size",
+"cohen d"
+],
+"cheng": [
+165
+],
+"bo": [
+161
+],
+"t": "别只问有没有，要问有多大。样本够大，一毫米的差别也能“极其显著”。"
+},
+{
+"n": "正态性检验",
+"en": "Normality test",
+"y": 1965,
+"who": "夏皮罗、威尔克",
+"k": "法",
+"g": 6,
+"ph": [
+"shapiro wilk",
+"normality test",
+"test for normality",
+"tests for normality",
+"test of normality"
+],
+"cheng": [
+83,
+163
+],
+"bo": [],
+"t": "数据是不是钟形的？人少的时候它看不出来，人多的时候它什么都嫌。"
+},
+{
+"n": "生物等效性",
+"en": "Equivalence testing",
+"y": 1987,
+"who": "舒尔曼",
+"k": "法",
+"g": 6,
+"ph": [
+"equivalence test",
+"bioequivalence",
+"tost"
+],
+"cheng": [
+139,
+365
+],
+"bo": [],
+"t": "仿制药要证明的不是“有差别”，是“差得不多”。没找到差别，不等于证明了一样。"
+},
+{
+"n": "错误发现率",
+"en": "False discovery rate",
+"y": 1995,
+"who": "本雅明尼、霍赫贝格",
+"k": "法",
+"g": 6,
+"ph": [
+"false discovery rate",
+"benjamini hochberg",
+"false discover*"
+],
+"cheng": [
+172
+],
+"bo": [
+175
+],
+"t": "不求一个都不错，只求挑出来的一百个里，错的不超过五个。投稿被拒了几回，碰上基因组时代，成了引用最多的统计论文之一。"
+},
+{
+"n": "高阶批判",
+"en": "Higher criticism",
+"y": 2004,
+"who": "图基、多诺霍、金加顺",
+"k": "法",
+"g": 6,
+"ph": [
+"higher criticism"
+],
+"cheng": [
+179
+],
+"bo": [],
+"t": "一万个检验里混着几十个很弱的信号，挑不出是哪几个，但能知道有。"
+},
+{
+"n": "研究结果多半为假",
+"en": "Why most published findings are false",
+"y": 2005,
+"who": "约安尼迪斯",
+"k": "谬",
+"g": 6,
+"ph": [
+"replication crisis",
+"reproducibility crisis",
+"irreproducib*",
+"replicability",
+"replication crises"
+],
+"cheng": [
+174,
+165
+],
+"bo": [],
+"t": "样本小，效应小，试的人多，又只有显著的能发表。他一算，发表出来的多半是错的。十年后大规模重做，果然塌了一片。"
+},
+{
+"n": "p 值操纵",
+"en": "p-hacking",
+"y": 2011,
+"who": "西蒙斯等",
+"k": "谬",
+"g": 6,
+"ph": [
+"p hacking",
+"questionable research practice",
+"researcher degrees of freedom",
+"garden of forking paths"
+],
+"cheng": [
+181,
+172
+],
+"bo": [],
+"t": "多量几个指标，再加二十个人，去掉两个怪的。他们照这套合规的做法，“证明”了听一首歌能让人年轻一岁半。"
+},
+{
+"n": "美国统计学会的声明",
+"en": "ASA statement on p-values",
+"y": 2016,
+"who": "瓦瑟斯坦、拉扎尔",
+"k": "念",
+"g": 6,
+"ph": [
+"asa statement",
+"retire statistical significance",
+"abandon statistical significance"
+],
+"cheng": [
+182
+],
+"bo": [
+161
+],
+"t": "学会一百七十多年来头一回，专门出来说一个工具不该怎么用。三年后，八百多位科学家签名，要“显著”这个词退休。"
+},
+{
+"n": "随时有效的推断",
+"en": "Anytime-valid inference",
+"y": 2019,
+"who": "沃夫克、格林瓦尔德、拉姆达斯",
+"k": "法",
+"g": 6,
+"ph": [
+"anytime valid",
+"e process",
+"test martingale",
+"safe testing",
+"confidence sequence",
+"e values"
+],
+"cheng": [
+170,
+20
+],
+"bo": [
+160
+],
+"t": "边看数据边决定停不停，p 值就作废了。换成一场赌局来记账：赢到二十倍，随时可以收手。"
+},
+{
+"n": "贝叶斯定理",
+"en": "Bayes' theorem",
+"y": 1763,
+"who": "贝叶斯",
+"k": "理",
+"g": 7,
+"ph": [
+"bayes theorem",
+"bayes rule",
+"bayes formula"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "看见结果，倒推原因。牧师贝叶斯没有发表，死后朋友普赖斯从遗稿里翻出来，寄给了皇家学会。"
+},
+{
+"n": "逆概率",
+"en": "Inverse probability",
+"y": 1774,
+"who": "拉普拉斯",
+"k": "法",
+"g": 7,
+"ph": [
+"principle of indifference",
+"rule of succession",
+"laplace rule"
+],
+"cheng": [
+185
+],
+"bo": [],
+"t": "太阳升起过这么多天，明天还升起的机会是多少？拉普拉斯给了个式子，又说：懂天文的人把握要大得多。"
+},
+{
+"n": "主观概率",
+"en": "Subjective probability",
+"y": 1926,
+"who": "拉姆齐、德菲内蒂",
+"k": "念",
+"g": 7,
+"ph": [
+"subjective probability",
+"personal probability",
+"subjective probabilities"
+],
+"cheng": [
+185
+],
+"bo": [
+3
+],
+"t": "概率不在骰子里，在你心里：你肯押几块钱赌它？德菲内蒂用大写字母写道：概率不存在。"
+},
+{
+"n": "可交换性",
+"en": "Exchangeability",
+"y": 1931,
+"who": "德菲内蒂",
+"k": "理",
+"g": 7,
+"ph": [
+"exchangeability",
+"exchangeable random",
+"exchangeable sequence",
+"exchangeable prior",
+"exchangeable variable",
+"partially exchangeable",
+"partial exchangeability"
+],
+"cheng": [
+187
+],
+"bo": [],
+"t": "只要你觉得先后次序无所谓，数学上你就等于承认，背后有一个你不知道的参数。"
+},
+{
+"n": "伯恩斯坦–冯·米塞斯定理",
+"en": "Bernstein–von Mises theorem",
+"y": 1917,
+"who": "伯恩斯坦、冯·米塞斯",
+"k": "理",
+"g": 7,
+"ph": [
+"bernstein von mises"
+],
+"cheng": [
+185,
+6
+],
+"bo": [],
+"t": "出发时各信各的，数据够多，最后都会走到一处。两派在这里握手。"
+},
+{
+"n": "贝叶斯因子",
+"en": "Bayes factor",
+"y": 1935,
+"who": "杰弗里斯",
+"k": "法",
+"g": 7,
+"ph": [
+"bayes factor"
+],
+"cheng": [
+186
+],
+"bo": [
+160
+],
+"t": "两种说法，数据偏向谁，偏多少倍？杰弗里斯是研究地震的，跟费希尔客客气气地吵了两年。"
+},
+{
+"n": "破译恩尼格玛",
+"en": "Banburismus",
+"y": 1941,
+"who": "图灵、古德",
+"k": "法",
+"g": 7,
+"ph": [
+"weight of evidence",
+"banburismus"
+],
+"cheng": [
+190
+],
+"bo": [],
+"t": "每条线索给猜测加几分，分数够了就去开机器试。图灵给证据的分量起了单位，叫“班”。"
+},
+{
+"n": "杰弗里斯先验",
+"en": "Jeffreys prior",
+"y": 1946,
+"who": "杰弗里斯",
+"k": "念",
+"g": 7,
+"ph": [
+"jeffreys prior",
+"noninformative prior",
+"non informative prior",
+"objective bayes*",
+"objective prior"
+],
+"cheng": [
+137,
+186
+],
+"bo": [],
+"t": "什么都不知道，该怎么写成概率？至少换个单位，不该换出个不同的答案。"
+},
+{
+"n": "萨维奇公理",
+"en": "Savage's axioms",
+"y": 1954,
+"who": "萨维奇",
+"k": "理",
+"g": 7,
+"ph": [
+"savage axiom",
+"subjective expected utility"
+],
+"cheng": [
+187,
+1
+],
+"bo": [],
+"t": "只要你的选择不自相矛盾，你心里就藏着一套概率，自己知道不知道都一样。"
+},
+{
+"n": "经验贝叶斯",
+"en": "Empirical Bayes",
+"y": 1956,
+"who": "罗宾斯",
+"k": "法",
+"g": 7,
+"ph": [
+"empirical bayes"
+],
+"cheng": [
+185,
+56
+],
+"bo": [],
+"t": "先验从哪里来？从成千上万个相似的问题里学。一次车祸也没出过的司机，明年出事的机会也算得出来。"
+},
+{
+"n": "共轭先验",
+"en": "Conjugate prior",
+"y": 1961,
+"who": "雷法、施莱弗",
+"k": "法",
+"g": 7,
+"ph": [
+"conjugate prior",
+"conjugate family"
+],
+"cheng": [
+185,
+59
+],
+"bo": [],
+"t": "挑一种先验，算完还是同一种样子，加几个数就行。没有计算机的年代，贝叶斯派只能这样过日子。"
+},
+{
+"n": "贝叶斯搜索",
+"en": "Bayesian search theory",
+"y": 1968,
+"who": "克雷文",
+"k": "法",
+"g": 7,
+"ph": [
+"bayesian search"
+],
+"cheng": [
+185,
+187
+],
+"bo": [],
+"t": "核潜艇“天蝎号”沉在大西洋。让各路专家各押各的赌注，画成一张概率图，每找空一格就改一遍，最后离图上的高点只差两百来米。"
+},
+{
+"n": "分层贝叶斯",
+"en": "Bayesian hierarchical model",
+"y": 1972,
+"who": "林德利、史密斯",
+"k": "型",
+"g": 7,
+"ph": [
+"bayesian hierarchical",
+"hierarchical bayes*",
+"hierarchical model"
+],
+"cheng": [
+194,
+188
+],
+"bo": [],
+"t": "八所学校八个小实验，各算各的太抖，全混在一起又太粗。让它们互相借一点。"
+},
+{
+"n": "狄利克雷过程",
+"en": "Dirichlet process",
+"y": 1973,
+"who": "弗格森",
+"k": "型",
+"g": 7,
+"ph": [
+"dirichlet process",
+"bayesian nonparametric",
+"nonparametric bayes*",
+"chinese restaurant process"
+],
+"cheng": [
+188
+],
+"bo": [],
+"t": "分成几类？不用先说。像进一家中餐馆，新客人多半坐到人多的桌，偶尔另开一桌。"
+},
+{
+"n": "参考先验",
+"en": "Reference prior",
+"y": 1979,
+"who": "伯纳多",
+"k": "念",
+"g": 7,
+"ph": [
+"reference prior",
+"reference analysis"
+],
+"cheng": [
+192
+],
+"bo": [],
+"t": "让数据说的话尽量多、先验说的话尽量少的那一种先验。"
+},
+{
+"n": "贝叶斯信息准则",
+"en": "Bayesian information criterion",
+"y": 1978,
+"who": "施瓦茨",
+"k": "法",
+"g": 7,
+"ph": [
+"bayesian information criteri*",
+"schwarz criteri*",
+"schwarz bayesian"
+],
+"cheng": [
+190,
+152
+],
+"bo": [
+152
+],
+"t": "样本越大，罚得越重。赤池要的是预测得准，他要的是挑出真的那个。"
+},
+{
+"n": "贝叶斯网络",
+"en": "Bayesian network",
+"y": 1985,
+"who": "珀尔",
+"k": "型",
+"g": 7,
+"ph": [
+"bayesian network",
+"belief network",
+"bayes net"
+],
+"cheng": [
+185
+],
+"bo": [],
+"t": "把“草湿了”“下雨了”“洒水器开着”连成一张图，知道一处，别处跟着改。"
+},
+{
+"n": "尖峰平板先验",
+"en": "Spike-and-slab prior",
+"y": 1988,
+"who": "米切尔、博尚",
+"k": "型",
+"g": 7,
+"ph": [
+"spike and slab"
+],
+"cheng": [
+197
+],
+"bo": [],
+"t": "每个系数先抛一枚硬币：要么就是零，要么随便多大。"
+},
+{
+"n": "后验预测检查",
+"en": "Posterior predictive check",
+"y": 1984,
+"who": "鲁宾、格尔曼",
+"k": "法",
+"g": 7,
+"ph": [
+"posterior predictive"
+],
+"cheng": [
+197
+],
+"bo": [],
+"t": "拿学好的模型编一批假数据，跟真的摆在一起。看得出哪张是假的，模型就还不行。"
+},
+{
+"n": "贝叶斯模型平均",
+"en": "Bayesian model averaging",
+"y": 1994,
+"who": "拉夫特里、马迪根",
+"k": "法",
+"g": 7,
+"ph": [
+"bayesian model averaging",
+"model averaging"
+],
+"cheng": [
+190
+],
+"bo": [],
+"t": "不必押宝在一个模型上，让它们照着可信的程度一起投票。"
+},
+{
+"n": "偏差信息准则",
+"en": "Deviance information criterion",
+"y": 2002,
+"who": "斯皮格尔霍尔特等",
+"k": "法",
+"g": 7,
+"ph": [
+"deviance information criterion",
+"waic",
+"widely applicable information"
+],
+"cheng": [
+152,
+197
+],
+"bo": [],
+"t": "分层模型到底有几个参数？借来借去，常常不是整数。"
+},
+{
+"n": "弱信息先验",
+"en": "Weakly informative prior",
+"y": 2006,
+"who": "格尔曼",
+"k": "念",
+"g": 7,
+"ph": [
+"weakly informative"
+],
+"cheng": [
+197
+],
+"bo": [
+192
+],
+"t": "不必假装一无所知。身高不会是三十米，把这点常识写进去，模型就不发疯了。"
+},
+{
+"n": "马蹄先验",
+"en": "Horseshoe prior",
+"y": 2009,
+"who": "卡瓦略、波尔森、斯科特",
+"k": "型",
+"g": 7,
+"ph": [
+"horseshoe prior",
+"global local shrinkage"
+],
+"cheng": [
+202,
+457
+],
+"bo": [],
+"t": "小的狠狠压到零，大的一点不碰。画出来像一只马蹄。"
+},
+{
+"n": "洛桑的百年麦田",
+"en": "Broadbalk experiment",
+"y": 1843,
+"who": "劳斯、吉尔伯特",
+"k": "数",
+"g": 8,
+"ph": [
+"broadbalk",
+"rothamsted"
+],
+"cheng": [],
+"bo": [],
+"t": "英国洛桑，一块麦地分成几条，每条施不同的肥，年年种，年年称，到今天没停过。六十多年攒下的数，后来等来了费希尔。"
+},
+{
+"n": "随机化",
+"en": "Randomization",
+"y": 1925,
+"who": "皮尔斯、费希尔",
+"k": "法",
+"g": 8,
+"ph": [
+"randomization",
+"randomisation",
+"randomized experiment",
+"randomised experiment",
+"random assignment",
+"random allocation"
+],
+"cheng": [
+373
+],
+"bo": [],
+"t": "哪块地施哪种肥，抽签来定。你想得到的、想不到的差别，一起交给签筒去摊平。"
+},
+{
+"n": "方差分析",
+"en": "Analysis of variance",
+"y": 1918,
+"who": "费希尔",
+"k": "法",
+"g": 8,
+"ph": [
+"analysis of variance",
+"anova",
+"manova"
+],
+"cheng": [
+131
+],
+"bo": [],
+"t": "一堆数为什么有高有低？多少因为品种，多少因为地块，剩多少说不清。把“散”拆成一份一份的账。"
+},
+{
+"n": "随机区组",
+"en": "Randomized blocks",
+"y": 1925,
+"who": "费希尔",
+"k": "法",
+"g": 8,
+"ph": [
+"randomized block",
+"randomised block",
+"blocking factor",
+"block design"
+],
+"cheng": [
+209,
+210
+],
+"bo": [],
+"t": "地有肥瘦，先切成几块，每块里各种品种都种一份，自己跟自己比。"
+},
+{
+"n": "拉丁方",
+"en": "Latin square",
+"y": 1925,
+"who": "欧拉、费希尔",
+"k": "法",
+"g": 8,
+"ph": [
+"latin square"
+],
+"cheng": [
+211
+],
+"bo": [],
+"t": "每行每列，每种都恰好出现一次。欧拉拿它做消遣，费希尔把它搬到土豆地里。"
+},
+{
+"n": "析因设计",
+"en": "Factorial design",
+"y": 1926,
+"who": "费希尔、耶茨",
+"k": "法",
+"g": 8,
+"ph": [
+"factorial design",
+"factorial experiment",
+"full factorial"
+],
+"cheng": [
+210
+],
+"bo": [],
+"t": "老师教的是一次只变一样。费希尔说不对：自然喜欢一次被问好几个问题，几样一起变，才看得见它们互相帮忙还是互相拆台。"
+},
+{
+"n": "协方差分析",
+"en": "Analysis of covariance",
+"y": 1932,
+"who": "费希尔",
+"k": "法",
+"g": 8,
+"ph": [
+"analysis of covariance",
+"ancova"
+],
+"cheng": [
+210,
+131
+],
+"bo": [],
+"t": "猪开头就有胖有瘦，先把这一截扣掉，再比饲料。"
+},
+{
+"n": "裂区设计",
+"en": "Split-plot design",
+"y": 1935,
+"who": "耶茨",
+"k": "法",
+"g": 8,
+"ph": [
+"split plot"
+],
+"cheng": [
+213
+],
+"bo": [],
+"t": "犁地只能大块大块地犁，撒种可以小块小块地撒。大块里套小块，误差要分两笔记。"
+},
+{
+"n": "女士品茶",
+"en": "Lady tasting tea",
+"y": 1935,
+"who": "费希尔",
+"k": "数",
+"g": 8,
+"ph": [
+"lady tasting tea",
+"tea tasting"
+],
+"cheng": [
+209
+],
+"bo": [],
+"t": "一位女士说，先放奶还是先放茶，她尝得出。八杯茶，打乱了端上来。《实验设计》这本书从这杯茶讲起。"
+},
+{
+"n": "平衡不完全区组",
+"en": "Balanced incomplete block",
+"y": 1936,
+"who": "耶茨",
+"k": "法",
+"g": 8,
+"ph": [
+"incomplete block"
+],
+"cheng": [
+211
+],
+"bo": [],
+"t": "一个评委一次最多尝四种酒，酒有十三种。怎样排，能让每两种都碰面同样多次？"
+},
+{
+"n": "部分析因设计",
+"en": "Fractional factorial",
+"y": 1945,
+"who": "芬尼",
+"k": "法",
+"g": 8,
+"ph": [
+"fractional factorial",
+"fractional replication",
+"screening design"
+],
+"cheng": [
+213
+],
+"bo": [],
+"t": "七个因素全试一遍要 128 次。挑出八次来，也能看出个大概。"
+},
+{
+"n": "正交表",
+"en": "Orthogonal array",
+"y": 1947,
+"who": "拉奥",
+"k": "法",
+"g": 8,
+"ph": [
+"orthogonal array"
+],
+"cheng": [
+212,
+218
+],
+"bo": [],
+"t": "一张排好的表，任挑两列，各种搭配都一样多。工厂照着做就行，不必懂为什么。"
+},
+{
+"n": "响应面法",
+"en": "Response surface methodology",
+"y": 1951,
+"who": "博克斯、威尔逊",
+"k": "法",
+"g": 8,
+"ph": [
+"response surface"
+],
+"cheng": [
+213
+],
+"bo": [],
+"t": "化工厂里找最好的温度和压力，像在大雾里爬山：先做几次试出坡向，走一段，再试。"
+},
+{
+"n": "最优设计",
+"en": "Optimal design",
+"y": 1959,
+"who": "基弗",
+"k": "理",
+"g": 8,
+"ph": [
+"optimal design",
+"d optimal",
+"optimum design",
+"optimality criteri*"
+],
+"cheng": [
+137
+],
+"bo": [],
+"t": "既然知道要估什么，就能算出数据该在哪里取。宣读论文那天，台下吵成一团。"
+},
+{
+"n": "交叉设计",
+"en": "Crossover trial",
+"y": 1949,
+"who": "威廉斯",
+"k": "法",
+"g": 8,
+"ph": [
+"crossover design",
+"crossover trial",
+"cross over trial",
+"cross over design",
+"crossover study"
+],
+"cheng": [
+212
+],
+"bo": [],
+"t": "同一个人，先吃甲药再吃乙药，另一半人倒过来。自己做自己的对照，只怕前一种药劲还没过。"
+},
+{
+"n": "多臂老虎机",
+"en": "Multi-armed bandit",
+"y": 1933,
+"who": "汤普森、罗宾斯",
+"k": "型",
+"g": 8,
+"ph": [
+"multi armed bandit",
+"thompson sampling",
+"bandit problem",
+"contextual bandit",
+"adaptive randomi*"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "几台老虎机，不知道哪台吐钱多。试得太少会错过好的，试得太多又白扔钱。"
+},
+{
+"n": "霍桑效应",
+"en": "Hawthorne effect",
+"y": 1939,
+"who": "梅奥、罗特利斯伯格",
+"k": "谬",
+"g": 8,
+"ph": [
+"hawthorne effect"
+],
+"cheng": [],
+"bo": [],
+"t": "工厂把灯调亮，女工干得更快；调暗，也更快。因为有人在看着她们。后来重查原始数据，效应其实没那么分明。"
+},
+{
+"n": "计算机试验",
+"en": "Computer experiments",
+"y": 1989,
+"who": "萨克斯等",
+"k": "法",
+"g": 8,
+"ph": [
+"computer experiment",
+"latin hypercube",
+"space filling design",
+"computer model calibration"
+],
+"cheng": [
+220,
+302
+],
+"bo": [],
+"t": "撞一次车要跑一整天的模拟，只跑得起一百次。这一百次撒在哪里，别处又怎么猜？"
+},
+{
+"n": "均匀设计",
+"en": "Uniform design",
+"y": 1980,
+"who": "方开泰、王元",
+"k": "法",
+"g": 8,
+"ph": [
+"uniform design"
+],
+"cheng": [
+219
+],
+"bo": [],
+"t": "导弹设计要考虑五个因素、每个十八档，试验不能超过五十次。两位中国数学家用数论里的点，把试验匀匀地撒开。"
+},
+{
+"n": "假重复",
+"en": "Pseudoreplication",
+"y": 1984,
+"who": "赫尔伯特",
+"k": "谬",
+"g": 8,
+"ph": [
+"pseudoreplicat*"
+],
+"cheng": [
+209,
+211
+],
+"bo": [],
+"t": "一个鱼缸里量二十条鱼，不是二十次重复，是一次。他翻了生态学论文，每四篇就有一篇犯这个错。"
+},
+{
+"n": "在线对照实验",
+"en": "A/B testing",
+"y": 2000,
+"who": "谷歌、科哈维",
+"k": "法",
+"g": 8,
+"ph": [
+"a b testing",
+"a b test",
+"online controlled experiment",
+"online experiment"
+],
+"cheng": [
+209
+],
+"bo": [],
+"t": "一半人看见蓝一点的链接，另一半看见更蓝一点的。网站上每天有成千上万场，你多半正在其中几场里。"
+},
+{
+"n": "向平均回归",
+"en": "Regression to the mean",
+"y": 1886,
+"who": "高尔顿",
+"k": "谬",
+"g": 9,
+"ph": [
+"regression toward the mean",
+"regression to the mean",
+"regression towards the mean"
+],
+"cheng": [
+9
+],
+"bo": [],
+"t": "高个子父母的孩子也高，但没那么高。高尔顿以为是遗传在往回拉，其实只要两样东西不是完全绑死，就一定会这样。"
+},
+{
+"n": "相关",
+"en": "Correlation",
+"y": 1888,
+"who": "高尔顿",
+"k": "念",
+"g": 9,
+"ph": [
+"correlation coefficient",
+"coefficient of correlation",
+"pearson correlation"
+],
+"cheng": [
+229,
+255
+],
+"bo": [],
+"t": "高尔顿躲雨时想到的：身高和前臂，两样单位不同的东西，牵连多紧也能给一个数。"
+},
+{
+"n": "虚假相关",
+"en": "Spurious correlation",
+"y": 1897,
+"who": "皮尔逊",
+"k": "谬",
+"g": 9,
+"ph": [
+"spurious correlation"
+],
+"cheng": [
+230
+],
+"bo": [],
+"t": "皮尔逊把骨头随便配对，再都除以同一个数，不相干的也相关了。冰淇淋和溺水的老话，也属于这一路。"
+},
+{
+"n": "多元回归",
+"en": "Multiple regression",
+"y": 1897,
+"who": "尤尔",
+"k": "法",
+"g": 9,
+"ph": [
+"multiple regression",
+"multiple linear regression",
+"linear regression",
+"regression analysis"
+],
+"cheng": [
+131,
+230
+],
+"bo": [],
+"t": "英国的穷人为什么多起来？尤尔把院外救济、老人比例、人口增减一起放进式子。社会科学从此有了主力兵器。"
+},
+{
+"n": "决定系数",
+"en": "Coefficient of determination",
+"y": 1921,
+"who": "赖特",
+"k": "念",
+"g": 9,
+"ph": [
+"coefficient of determination",
+"r squared"
+],
+"cheng": [
+232,
+230
+],
+"bo": [],
+"t": "你的模型解释了多少？从零到一，给个分数。高了不一定对，低了不一定没用。"
+},
+{
+"n": "概率单位模型",
+"en": "Probit model",
+"y": 1934,
+"who": "布利斯",
+"k": "型",
+"g": 9,
+"ph": [
+"probit"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "多大的药量能毒死一半的虫？每只虫有自己扛得住的线，那条线照正态分布。"
+},
+{
+"n": "多重共线性",
+"en": "Multicollinearity",
+"y": 1934,
+"who": "弗里希",
+"k": "谬",
+"g": 9,
+"ph": [
+"multicollinearity",
+"collinearity",
+"collinear"
+],
+"cheng": [
+232
+],
+"bo": [],
+"t": "两个变量总是一起动，功劳就分不清是谁的。系数会忽正忽负，标准误大得吓人。"
+},
+{
+"n": "生态谬误",
+"en": "Ecological fallacy",
+"y": 1950,
+"who": "鲁滨逊",
+"k": "谬",
+"g": 9,
+"ph": [
+"ecological fallacy",
+"ecological correlation",
+"ecological inference"
+],
+"cheng": [
+230,
+305
+],
+"bo": [],
+"t": "移民多的州，识字率高；可移民自己识字的反而少，他们只是爱往识字的州搬。整体的相关，不能套到个人头上。"
+},
+{
+"n": "混合效应模型",
+"en": "Mixed-effects model",
+"y": 1950,
+"who": "亨德森、莱尔德、韦尔",
+"k": "型",
+"g": 9,
+"ph": [
+"mixed model",
+"mixed effect",
+"random effect",
+"mixed effects model",
+"linear mixed"
+],
+"cheng": [
+210
+],
+"bo": [],
+"t": "同一个学校的孩子像，同一头牛的几次产奶像。给每个学校、每头牛一个自己的偏差，再说这些偏差从同一口钟里来。"
+},
+{
+"n": "逻辑斯谛回归",
+"en": "Logistic regression",
+"y": 1958,
+"who": "伯克森、考克斯",
+"k": "法",
+"g": 9,
+"ph": [
+"logistic regression",
+"logistic model",
+"logit model"
+],
+"cheng": [
+234
+],
+"bo": [],
+"t": "答案只有是和否，直线会冲到零以下、一以上，就把它掰成一条 S。医学论文里用得最多的模型之一。"
+},
+{
+"n": "逐步回归",
+"en": "Stepwise regression",
+"y": 1960,
+"who": "埃弗罗伊姆森",
+"k": "谬",
+"g": 9,
+"ph": [
+"stepwise regression",
+"stepwise selection",
+"stepwise procedure",
+"forward selection",
+"backward elimination"
+],
+"cheng": [
+232
+],
+"bo": [],
+"t": "让机器替你挑变量，进一个出一个，直到全都显著。省事，挑出来的 p 值却全是虚的。"
+},
+{
+"n": "博克斯–考克斯变换",
+"en": "Box–Cox transformation",
+"y": 1964,
+"who": "博克斯、考克斯",
+"k": "法",
+"g": 9,
+"ph": [
+"box cox"
+],
+"cheng": [
+49,
+135
+],
+"bo": [],
+"t": "该取对数还是开方？让数据自己挑。两人合写，据说一半是因为名字押韵。"
+},
+{
+"n": "对数线性模型",
+"en": "Log-linear model",
+"y": 1970,
+"who": "古德曼、毕晓普",
+"k": "型",
+"g": 9,
+"ph": [
+"loglinear model",
+"log linear model",
+"log linear",
+"loglinear"
+],
+"cheng": [
+158,
+7
+],
+"bo": [],
+"t": "性别、阶级、投票，三张四张表叠在一起，谁和谁有牵连，一层层拆。"
+},
+{
+"n": "广义线性模型",
+"en": "Generalized linear model",
+"y": 1972,
+"who": "内尔德、韦德伯恩",
+"k": "型",
+"g": 9,
+"ph": [
+"generalized linear model",
+"generalised linear model"
+],
+"cheng": [
+59,
+234,
+238,
+241
+],
+"bo": [],
+"t": "回归、逻辑斯谛、泊松、方差分析，原来是一家人，一个算法全管。"
+},
+{
+"n": "泊松回归",
+"en": "Poisson regression",
+"y": 1972,
+"who": "内尔德、韦德伯恩",
+"k": "法",
+"g": 9,
+"ph": [
+"poisson regression",
+"poisson model",
+"overdispersion",
+"count data"
+],
+"cheng": [
+242,
+7
+],
+"bo": [],
+"t": "次数怎么回归？每万人多少起，跟着什么翻倍。"
+},
+{
+"n": "加权最小二乘与稳健标准误",
+"en": "Sandwich variance",
+"y": 1967,
+"who": "胡贝尔、怀特",
+"k": "法",
+"g": 9,
+"ph": [
+"heteroskedasticity consistent",
+"sandwich estimator",
+"robust standard error",
+"robust variance estimat*",
+"heteroscedasticity"
+],
+"cheng": [
+131
+],
+"bo": [],
+"t": "误差散得不匀，系数还能信，标准误不能信。两片面包夹一层肉，把它修好。"
+},
+{
+"n": "回归诊断",
+"en": "Regression diagnostics",
+"y": 1977,
+"who": "库克",
+"k": "法",
+"g": 9,
+"ph": [
+"regression diagnostic",
+"cook distance",
+"influential observation",
+"influential point"
+],
+"cheng": [
+232
+],
+"bo": [],
+"t": "拿掉这一个点，结论会不会翻？一个点说了算的回归，不该拿出来见人。"
+},
+{
+"n": "分位数回归",
+"en": "Quantile regression",
+"y": 1978,
+"who": "科恩克、巴西特",
+"k": "法",
+"g": 9,
+"ph": [
+"quantile regression",
+"regression quantile"
+],
+"cheng": [
+81,
+131
+],
+"bo": [],
+"t": "教育让平均工资涨多少，是一个问题；让最穷的一成涨多少，是另一个。"
+},
+{
+"n": "比例优势模型",
+"en": "Proportional odds model",
+"y": 1980,
+"who": "麦卡拉",
+"k": "型",
+"g": 9,
+"ph": [
+"proportional odds",
+"ordinal regression",
+"ordinal logistic",
+"cumulative logit",
+"ordered probit",
+"ordered logit"
+],
+"cheng": [
+238
+],
+"bo": [],
+"t": "不好、一般、好、很好。有先后，没有间距，不能当 1234 来算。"
+},
+{
+"n": "多层模型",
+"en": "Multilevel model",
+"y": 1986,
+"who": "戈德斯坦、布赖克",
+"k": "型",
+"g": 9,
+"ph": [
+"multilevel model",
+"hierarchical linear model",
+"multilevel analysis",
+"multilevel modelling",
+"multilevel modeling"
+],
+"cheng": [
+237
+],
+"bo": [],
+"t": "学生在班里，班在校里，校在县里。一层有一层的差别。"
+},
+{
+"n": "广义估计方程",
+"en": "Generalized estimating equations",
+"y": 1986,
+"who": "梁赓义、泽格",
+"k": "法",
+"g": 9,
+"ph": [
+"generalized estimating equation",
+"generalised estimating equation"
+],
+"cheng": [
+150,
+244
+],
+"bo": [],
+"t": "一个人来复诊五次，五次之间有牵连。牵连猜错了也不要紧，结论照样对。"
+},
+{
+"n": "广义可加模型",
+"en": "Generalized additive model",
+"y": 1986,
+"who": "哈斯蒂、蒂布希拉尼",
+"k": "型",
+"g": 9,
+"ph": [
+"generalized additive model",
+"generalised additive model",
+"generalized additive mixed"
+],
+"cheng": [
+242,
+413
+],
+"bo": [],
+"t": "不再假定是直线，每个变量给一条自己弯的曲线，再加起来。"
+},
+{
+"n": "函数型数据分析",
+"en": "Functional data analysis",
+"y": 1991,
+"who": "拉姆齐",
+"k": "型",
+"g": 9,
+"ph": [
+"functional data",
+"functional linear model",
+"functional regression",
+"functional principal component"
+],
+"cheng": [
+256,
+413
+],
+"bo": [],
+"t": "一个孩子的长高，不是十个数，是一条曲线。把整条曲线当成一个样本。"
+},
+{
+"n": "变系数模型",
+"en": "Varying-coefficient model",
+"y": 1993,
+"who": "哈斯蒂、蒂布希拉尼",
+"k": "型",
+"g": 9,
+"ph": [
+"varying coefficient"
+],
+"cheng": [
+250
+],
+"bo": [],
+"t": "药的效果随年龄变，那就让系数自己随年龄走。"
+},
+{
+"n": "纵向数据分析",
+"en": "Longitudinal data analysis",
+"y": 1982,
+"who": "莱尔德、韦尔",
+"k": "型",
+"g": 9,
+"ph": [
+"longitudinal data",
+"repeated measure",
+"panel count data",
+"growth curve"
+],
+"cheng": [
+237
+],
+"bo": [],
+"t": "同一批人，一年一年量下去。看的不是人和人差多少，是每个人怎样变。"
+},
+{
+"n": "测量误差模型",
+"en": "Measurement error model",
+"y": 1987,
+"who": "富勒、卡罗尔",
+"k": "型",
+"g": 9,
+"ph": [
+"measurement error",
+"errors in variables"
+],
+"cheng": [
+232
+],
+"bo": [],
+"t": "量得不准，斜率就被压平。先弄清尺子有多不准，再把它扳回来。"
+},
+{
+"n": "多元正态分布",
+"en": "Multivariate normal",
+"y": 1886,
+"who": "布拉维、高尔顿、迪克森",
+"k": "型",
+"g": 10,
+"ph": [
+"multivariate normal",
+"bivariate normal",
+"multivariate gaussian",
+"multinormal"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "父母的身高和孩子的身高画在一张表上，数目相同的格子连起来，是一圈套一圈的椭圆。"
+},
+{
+"n": "主成分分析",
+"en": "Principal component analysis",
+"y": 1901,
+"who": "皮尔逊、霍特林",
+"k": "法",
+"g": 10,
+"ph": [
+"principal component",
+"principal components analysis"
+],
+"cheng": [
+230,
+131
+],
+"bo": [],
+"t": "一团豆芽似的点，哪个方向拉得最长？把二十个变量压成两根轴，丢掉的尽量少。"
+},
+{
+"n": "威沙特分布",
+"en": "Wishart distribution",
+"y": 1928,
+"who": "威沙特",
+"k": "型",
+"g": 10,
+"ph": [
+"wishart"
+],
+"cheng": [
+255,
+48
+],
+"bo": [],
+"t": "一个样本方差照卡方走，一整张协方差表照什么走？"
+},
+{
+"n": "霍特林 T²",
+"en": "Hotelling's T-squared",
+"y": 1931,
+"who": "霍特林",
+"k": "法",
+"g": 10,
+"ph": [
+"hotelling t"
+],
+"cheng": [
+159,
+257
+],
+"bo": [],
+"t": "身高、体重、血压一起比，不要分三次。"
+},
+{
+"n": "判别分析",
+"en": "Discriminant analysis",
+"y": 1936,
+"who": "费希尔",
+"k": "法",
+"g": 10,
+"ph": [
+"discriminant analysis",
+"linear discriminant",
+"discriminant function"
+],
+"cheng": [
+210,
+255
+],
+"bo": [],
+"t": "量了花瓣和花萼，怎样加加减减，能把两种鸢尾分得最开？"
+},
+{
+"n": "鸢尾花",
+"en": "Iris data",
+"y": 1936,
+"who": "安德森、费希尔",
+"k": "数",
+"g": 10,
+"ph": [
+"iris data",
+"iris dataset",
+"iris flower"
+],
+"cheng": [
+259
+],
+"bo": [],
+"t": "150 朵花，三种，四个尺寸。植物学家安德森在加斯佩半岛的草地上一朵朵量的，九十年来每个学分类的人都从它开始。"
+},
+{
+"n": "马氏距离",
+"en": "Mahalanobis distance",
+"y": 1936,
+"who": "马哈拉诺比斯",
+"k": "念",
+"g": 10,
+"ph": [
+"mahalanobis"
+],
+"cheng": [
+230,
+255
+],
+"bo": [],
+"t": "一米九、五十公斤，单看哪个都不算怪，合起来很怪。量距离要把相关算进去。"
+},
+{
+"n": "典型相关",
+"en": "Canonical correlation",
+"y": 1936,
+"who": "霍特林",
+"k": "法",
+"g": 10,
+"ph": [
+"canonical correlation"
+],
+"cheng": [
+230,
+256
+],
+"bo": [],
+"t": "一边是读书算数的成绩，一边是体能，两组东西之间最紧的那根绳子在哪里？"
+},
+{
+"n": "低秩近似",
+"en": "Low-rank approximation",
+"y": 1936,
+"who": "埃卡特、扬",
+"k": "理",
+"g": 10,
+"ph": [
+"singular value decomposition",
+"low rank approximation",
+"low rank matrix",
+"reduced rank"
+],
+"cheng": [
+256
+],
+"bo": [],
+"t": "一张大表，用几行几列的乘积去凑，凑得最像的是哪一个？推荐电影的算法从这里来。"
+},
+{
+"n": "多维尺度",
+"en": "Multidimensional scaling",
+"y": 1952,
+"who": "托格森、克鲁斯卡尔",
+"k": "法",
+"g": 10,
+"ph": [
+"multidimensional scaling"
+],
+"cheng": [
+261,
+263
+],
+"bo": [],
+"t": "只告诉你城市两两之间多远，它能把地图画出来，只是分不清南北。"
+},
+{
+"n": "系统聚类",
+"en": "Hierarchical clustering",
+"y": 1963,
+"who": "沃德、索卡尔、斯尼思",
+"k": "法",
+"g": 10,
+"ph": [
+"cluster analysis",
+"hierarchical clustering",
+"hierarchical cluster",
+"agglomerative"
+],
+"cheng": [
+261
+],
+"bo": [],
+"t": "最像的两个先并成一家，一家家并上去，画出来是一棵倒长的树。"
+},
+{
+"n": "K 均值",
+"en": "k-means",
+"y": 1957,
+"who": "斯坦豪斯、劳埃德、麦奎因",
+"k": "法",
+"g": 10,
+"ph": [
+"k means"
+],
+"cheng": [
+129
+],
+"bo": [],
+"t": "先随便插 K 面旗，各人投奔最近的一面；旗子移到人群正中，再投奔一次，直到没人动。"
+},
+{
+"n": "双标图",
+"en": "Biplot",
+"y": 1971,
+"who": "加布里埃尔",
+"k": "图",
+"g": 10,
+"ph": [
+"biplot"
+],
+"cheng": [
+256
+],
+"bo": [],
+"t": "行是点，列是箭头，一张表的人和事画在同一张图上。"
+},
+{
+"n": "高斯图模型",
+"en": "Gaussian graphical model",
+"y": 1972,
+"who": "登普斯特",
+"k": "型",
+"g": 10,
+"ph": [
+"graphical model",
+"covariance selection",
+"conditional independence",
+"concentration matrix"
+],
+"cheng": [
+255
+],
+"bo": [],
+"t": "两个变量看着相关，知道了第三个，就不相关了？那它们之间就不画线。"
+},
+{
+"n": "对应分析",
+"en": "Correspondence analysis",
+"y": 1973,
+"who": "本泽克里",
+"k": "法",
+"g": 10,
+"ph": [
+"correspondence analysis"
+],
+"cheng": [
+158,
+256
+],
+"bo": [],
+"t": "职业和口味的一张大表，画成一张地图。布迪厄拿它画出了法国人的品味。"
+},
+{
+"n": "投影寻踪",
+"en": "Projection pursuit",
+"y": 1974,
+"who": "弗里德曼、图基",
+"k": "法",
+"g": 10,
+"ph": [
+"projection pursuit"
+],
+"cheng": [
+256
+],
+"bo": [],
+"t": "拿手电从各个方向照一团高维的点，找影子最有意思的那一面。"
+},
+{
+"n": "成分数据",
+"en": "Compositional data",
+"y": 1982,
+"who": "艾奇逊",
+"k": "型",
+"g": 10,
+"ph": [
+"compositional data",
+"log ratio transformation",
+"logratio"
+],
+"cheng": [
+231
+],
+"bo": [],
+"t": "百分比加起来总是一百，一个多了，别的只好少。先取比值的对数，再谈相关。"
+},
+{
+"n": "统计形状分析",
+"en": "Statistical shape analysis",
+"y": 1984,
+"who": "肯德尔、布克斯坦",
+"k": "法",
+"g": 10,
+"ph": [
+"shape analysis",
+"procrustes",
+"landmark data"
+],
+"cheng": [
+256
+],
+"bo": [],
+"t": "把位置、大小、方向都去掉，剩下的才叫形状。颅骨和手写数字都能这样比。"
+},
+{
+"n": "切片逆回归",
+"en": "Sliced inverse regression",
+"y": 1991,
+"who": "李克昭",
+"k": "法",
+"g": 10,
+"ph": [
+"sliced inverse regression",
+"sufficient dimension reduction",
+"central subspace"
+],
+"cheng": [
+256,
+232
+],
+"bo": [],
+"t": "倒过来想：别问 x 怎样决定 y，按 y 切成片，看每片里 x 的中心往哪边挪。"
+},
+{
+"n": "基于模型的聚类",
+"en": "Model-based clustering",
+"y": 1993,
+"who": "班菲尔德、拉夫特里",
+"k": "法",
+"g": 10,
+"ph": [
+"model based clustering"
+],
+"cheng": [
+50,
+431,
+200
+],
+"bo": [],
+"t": "分几类、什么形状，不再凭眼睛，交给似然去比。"
+},
+{
+"n": "独立成分分析",
+"en": "Independent component analysis",
+"y": 1994,
+"who": "科蒙",
+"k": "法",
+"g": 10,
+"ph": [
+"independent component analysis",
+"blind source separation"
+],
+"cheng": [
+256,
+53
+],
+"bo": [],
+"t": "鸡尾酒会上几个人同时说话，几支话筒录下来，能把每个人的声音拆开。"
+},
+{
+"n": "随机矩阵",
+"en": "Random matrix theory",
+"y": 1967,
+"who": "马尔琴科、帕斯图尔",
+"k": "理",
+"g": 10,
+"ph": [
+"marchenko pastur",
+"random matri*",
+"spiked covariance"
+],
+"cheng": [
+257
+],
+"bo": [],
+"t": "变量和样本一样多的时候，纯噪声的主成分也会大得像真的。这条曲线告诉你噪声能大到哪里。"
+},
+{
+"n": "大协方差阵估计",
+"en": "Covariance shrinkage",
+"y": 2004,
+"who": "勒杜瓦、沃尔夫",
+"k": "法",
+"g": 10,
+"ph": [
+"ledoit wolf",
+"covariance matrix estimat*",
+"large covariance",
+"precision matrix",
+"sparse covariance"
+],
+"cheng": [
+147,
+276
+],
+"bo": [],
+"t": "五百只股票，一年二百五十天，算出的协方差阵根本不能用。往一个简单的样子缩一缩就好了。"
+},
+{
+"n": "周期图",
+"en": "Periodogram",
+"y": 1898,
+"who": "舒斯特",
+"k": "法",
+"g": 11,
+"ph": [
+"periodogram",
+"spectral analysis",
+"spectral density"
+],
+"cheng": [],
+"bo": [],
+"t": "太阳黑子究竟几年一个来回？把每一种周期都试一遍，看哪种对得上。"
+},
+{
+"n": "自回归",
+"en": "Autoregression",
+"y": 1927,
+"who": "尤尔",
+"k": "型",
+"g": 11,
+"ph": [
+"autoregressive process",
+"autoregressive model",
+"autoregression"
+],
+"cheng": [
+278,
+230
+],
+"bo": [],
+"t": "一只摆，被淘气的孩子拿豆子乱打，还是摆，却再也不准时。尤尔拿它来说太阳黑子：明天靠今天，外加意外。"
+},
+{
+"n": "移动平均的陷阱",
+"en": "Slutsky–Yule effect",
+"y": 1927,
+"who": "斯卢茨基",
+"k": "谬",
+"g": 11,
+"ph": [
+"slutsky",
+"moving average process"
+],
+"cheng": [
+279
+],
+"bo": [],
+"t": "他把开奖号码做滑动平均，出来一条和英国景气循环一模一样的曲线。原来周期可以从纯粹的偶然里长出来。"
+},
+{
+"n": "平稳过程",
+"en": "Stationary process",
+"y": 1938,
+"who": "辛钦、沃尔德",
+"k": "理",
+"g": 11,
+"ph": [
+"stationary process",
+"stationary time series",
+"stationary sequence",
+"wold decomposition"
+],
+"cheng": [
+279
+],
+"bo": [],
+"t": "今年和去年不必一样，只要脾气一样。能预报的和纯属意外的，可以拆成干净的两半。"
+},
+{
+"n": "维纳滤波",
+"en": "Wiener filter",
+"y": 1942,
+"who": "维纳、柯尔莫哥洛夫",
+"k": "法",
+"g": 11,
+"ph": [
+"wiener filter"
+],
+"cheng": [
+281
+],
+"bo": [],
+"t": "战时要打飞机，炮口得指向它几秒以后在的地方。报告封面是黄的，难得要命，工程师叫它“黄祸”。"
+},
+{
+"n": "布里尔评分",
+"en": "Brier score",
+"y": 1950,
+"who": "布里尔",
+"k": "法",
+"g": 11,
+"ph": [
+"brier score",
+"proper scoring rule",
+"scoring rule",
+"probabilistic forecast*"
+],
+"cheng": [],
+"bo": [],
+"t": "说降水概率 70%，结果下了，该得几分？要让预报员说心里话最合算，分数得这样打。"
+},
+{
+"n": "变点检测",
+"en": "Change-point detection",
+"y": 1954,
+"who": "佩奇",
+"k": "法",
+"g": 11,
+"ph": [
+"change point",
+"changepoint",
+"structural break",
+"structural change test*"
+],
+"cheng": [],
+"bo": [],
+"t": "机器是从哪一刻开始不对劲的？"
+},
+{
+"n": "指数平滑",
+"en": "Exponential smoothing",
+"y": 1957,
+"who": "布朗、霍尔特、温特斯",
+"k": "法",
+"g": 11,
+"ph": [
+"exponential smoothing",
+"holt winters"
+],
+"cheng": [],
+"bo": [],
+"t": "越近的越要紧，越远的越淡。算起来只要记一个数，仓库管理员用了七十年。"
+},
+{
+"n": "卡尔曼滤波",
+"en": "Kalman filter",
+"y": 1960,
+"who": "卡尔曼",
+"k": "法",
+"g": 11,
+"ph": [
+"kalman filter*",
+"state space model",
+"kalman"
+],
+"cheng": [
+282,
+185
+],
+"bo": [],
+"t": "先猜，再看，再按谁更可信往中间挪一点。阿波罗飞船靠它找到月亮，你手机里的定位也是。"
+},
+{
+"n": "季节调整",
+"en": "Seasonal adjustment",
+"y": 1965,
+"who": "希斯金",
+"k": "法",
+"g": 11,
+"ph": [
+"seasonal adjust*",
+"seasonally adjusted"
+],
+"cheng": [
+285
+],
+"bo": [],
+"t": "冷饮夏天卖得多，不算本事。把每年都有的起伏扣掉，才看得出好坏。"
+},
+{
+"n": "快速傅里叶变换",
+"en": "Fast Fourier transform",
+"y": 1965,
+"who": "库利、图基",
+"k": "法",
+"g": 11,
+"ph": [
+"fast fourier transform"
+],
+"cheng": [
+278
+],
+"bo": [],
+"t": "本来要算一年，现在一个下午。起因是想从远处的地震仪里听出苏联有没有试爆。高斯一百六十年前其实写过。"
+},
+{
+"n": "格兰杰因果",
+"en": "Granger causality",
+"y": 1969,
+"who": "格兰杰",
+"k": "念",
+"g": 11,
+"ph": [
+"granger caus*"
+],
+"cheng": [
+279
+],
+"bo": [],
+"t": "知道甲的过去，能不能更好地猜乙的将来？这不是真的因果，是先后。公鸡也“格兰杰导致”天亮。"
+},
+{
+"n": "预测组合",
+"en": "Forecast combination",
+"y": 1969,
+"who": "贝茨、格兰杰",
+"k": "法",
+"g": 11,
+"ph": [
+"forecast combination",
+"combining forecasts",
+"combination of forecasts"
+],
+"cheng": [],
+"bo": [],
+"t": "两个预测各有各的错，取个平均，往往比哪一个都好。简单平均好得让人难为情。"
+},
+{
+"n": "博克斯–詹金斯方法",
+"en": "Box–Jenkins (ARIMA)",
+"y": 1970,
+"who": "博克斯、詹金斯",
+"k": "法",
+"g": 11,
+"ph": [
+"arima",
+"box jenkins",
+"arma",
+"autoregressive moving average"
+],
+"cheng": [
+279,
+280,
+281
+],
+"bo": [],
+"t": "差分、认形状、估参数、查残差，一套手艺写成一本书，教了两代人。"
+},
+{
+"n": "虚假回归",
+"en": "Spurious regression",
+"y": 1974,
+"who": "尤尔、格兰杰、纽博尔德",
+"k": "谬",
+"g": 11,
+"ph": [
+"spurious regression",
+"nonsense correlation"
+],
+"cheng": [
+231,
+30
+],
+"bo": [],
+"t": "两条互不相干的随机游走，回归一下，十有七八“极其显著”。"
+},
+{
+"n": "门限自回归",
+"en": "Threshold autoregression",
+"y": 1980,
+"who": "汤家豪",
+"k": "型",
+"g": 11,
+"ph": [
+"threshold autoregress*",
+"threshold model",
+"regime switching",
+"markov switching",
+"nonlinear time series"
+],
+"cheng": [
+279
+],
+"bo": [],
+"t": "猞猁多的年头和少的年头，走的不是同一条规则。"
+},
+{
+"n": "向量自回归",
+"en": "Vector autoregression",
+"y": 1980,
+"who": "西姆斯",
+"k": "型",
+"g": 11,
+"ph": [
+"vector autoregress*"
+],
+"cheng": [
+279,
+289
+],
+"bo": [
+549
+],
+"t": "西姆斯说，那些大模型里的假定都是“不可信的”。不如让几个变量互相解释，谁也别先当主子。"
+},
+{
+"n": "单位根检验",
+"en": "Unit root test",
+"y": 1979,
+"who": "迪基、富勒",
+"k": "法",
+"g": 11,
+"ph": [
+"unit root",
+"dickey fuller",
+"augmented dickey"
+],
+"cheng": [
+292
+],
+"bo": [],
+"t": "国民产出跌了一跤，是会爬回原来的路，还是从此走上另一条？"
+},
+{
+"n": "长记忆",
+"en": "Long memory",
+"y": 1951,
+"who": "赫斯特、曼德尔布罗、格兰杰",
+"k": "型",
+"g": 11,
+"ph": [
+"long memory",
+"long range dependence",
+"fractional brownian",
+"fractionally integrated",
+"hurst"
+],
+"cheng": [
+31
+],
+"bo": [],
+"t": "赫斯特在埃及算尼罗河水库该修多高，翻了几百年水位：旱年扎堆，涝年也扎堆，隔很久还记得。"
+},
+{
+"n": "条件异方差",
+"en": "ARCH / GARCH",
+"y": 1982,
+"who": "恩格尔、博勒斯列夫",
+"k": "型",
+"g": 11,
+"ph": [
+"garch",
+"arch model",
+"conditional heteroskedastic*",
+"conditional heteroscedastic*",
+"autoregressive conditional"
+],
+"cheng": [
+279
+],
+"bo": [],
+"t": "大跌之后多半还要大起大落，平静之后多半还是平静。平均数猜不到，波动猜得到。"
+},
+{
+"n": "预测竞赛",
+"en": "M-Competition",
+"y": 1982,
+"who": "马克里达基斯",
+"k": "数",
+"g": 11,
+"ph": [
+"m competition",
+"forecasting competition",
+"m4 competition",
+"m3 competition",
+"m5 competition"
+],
+"cheng": [
+285,
+291
+],
+"bo": [
+291
+],
+"t": "一千零一条序列，二十几种方法比武。复杂的没有赢过简单的，统计学家很不高兴。"
+},
+{
+"n": "协整",
+"en": "Cointegration",
+"y": 1987,
+"who": "恩格尔、格兰杰",
+"k": "型",
+"g": 11,
+"ph": [
+"cointegrat*",
+"error correction model"
+],
+"cheng": [
+295,
+292
+],
+"bo": [],
+"t": "醉汉牵着狗，两个都乱走，可是谁也离不开谁太远。"
+},
+{
+"n": "随机波动率",
+"en": "Stochastic volatility",
+"y": 1986,
+"who": "泰勒",
+"k": "型",
+"g": 11,
+"ph": [
+"stochastic volatility",
+"realized volatility",
+"realised volatility"
+],
+"cheng": [
+297
+],
+"bo": [],
+"t": "波动自己也是一条看不见的随机曲线。"
+},
+{
+"n": "空间自相关",
+"en": "Spatial autocorrelation",
+"y": 1950,
+"who": "莫兰、吉里",
+"k": "法",
+"g": 12,
+"ph": [
+"spatial autocorrelation",
+"moran i",
+"spatial dependence",
+"spatial correlation"
+],
+"cheng": [
+230
+],
+"bo": [],
+"t": "邻居总是比远处的更像。像多少，给一个数。"
+},
+{
+"n": "克里金法",
+"en": "Kriging",
+"y": 1951,
+"who": "克里格、马瑟龙",
+"k": "法",
+"g": 12,
+"ph": [
+"kriging",
+"variogram",
+"geostatistic*",
+"semivariogram"
+],
+"cheng": [
+301,
+133
+],
+"bo": [],
+"t": "南非的矿工程师克里格想知道，两口钻井之间的金子有多少。近的点话重，远的点话轻，轻重由数据来定。"
+},
+{
+"n": "高斯过程",
+"en": "Gaussian process",
+"y": 1960,
+"who": "马瑟龙、奥哈根",
+"k": "型",
+"g": 12,
+"ph": [
+"gaussian process",
+"gaussian random field",
+"gaussian field"
+],
+"cheng": [
+255,
+302
+],
+"bo": [],
+"t": "不猜一条曲线，猜一整把曲线。有数据的地方捏紧，没数据的地方散开。"
+},
+{
+"n": "地理学第一定律",
+"en": "Tobler's first law",
+"y": 1970,
+"who": "托布勒",
+"k": "念",
+"g": 12,
+"ph": [
+"first law of geography",
+"tobler"
+],
+"cheng": [
+301
+],
+"bo": [],
+"t": "万物都和万物相关，近的比远的更相关。"
+},
+{
+"n": "可变面元问题",
+"en": "Modifiable areal unit problem",
+"y": 1934,
+"who": "格尔克、奥彭肖",
+"k": "谬",
+"g": 12,
+"ph": [
+"modifiable areal unit"
+],
+"cheng": [
+73
+],
+"bo": [],
+"t": "同样的人口，区划一画一改，相关能从没有变到几乎完全相关。选区也是这样划出来的。"
+},
+{
+"n": "马尔可夫随机场",
+"en": "Markov random field",
+"y": 1974,
+"who": "贝萨格",
+"k": "型",
+"g": 12,
+"ph": [
+"markov random field",
+"conditional autoregressive",
+"conditional auto regressive",
+"auto logistic",
+"autologistic"
+],
+"cheng": [
+32,
+301
+],
+"bo": [],
+"t": "每一格只看紧挨着的几格。一张照片、一块田、一个县，都能这样拼。"
+},
+{
+"n": "空间点格局",
+"en": "Spatial point pattern",
+"y": 1977,
+"who": "里普利",
+"k": "法",
+"g": 12,
+"ph": [
+"ripley k",
+"spatial point process",
+"spatial point pattern"
+],
+"cheng": [
+46
+],
+"bo": [],
+"t": "林子里的树，是乱长的、扎堆的，还是互相躲着的？"
+},
+{
+"n": "疾病地图",
+"en": "Disease mapping",
+"y": 1991,
+"who": "贝萨格、约克、莫利耶",
+"k": "型",
+"g": 12,
+"ph": [
+"disease mapping",
+"disease map"
+],
+"cheng": [
+306,
+197
+],
+"bo": [],
+"t": "最高和最低的癌症发病率都出在小县，因为人少，碰巧的多。让邻县互相借一点，地图才能看。"
+},
+{
+"n": "地理加权回归",
+"en": "Geographically weighted regression",
+"y": 1996,
+"who": "福瑟林厄姆等",
+"k": "法",
+"g": 12,
+"ph": [
+"geographically weighted regression"
+],
+"cheng": [
+252
+],
+"bo": [],
+"t": "同样多一间房，在市中心和在郊外值的钱不一样。让系数跟着地方走。"
+},
+{
+"n": "空间扫描统计",
+"en": "Spatial scan statistic",
+"y": 1997,
+"who": "库尔多夫",
+"k": "法",
+"g": 12,
+"ph": [
+"spatial scan statistic",
+"scan statistic",
+"satscan"
+],
+"cheng": [
+307
+],
+"bo": [],
+"t": "拿大大小小的圆在地图上扫，看哪个圈里的病人多得不像碰巧，再为扫了这么多次扣掉分。"
+},
+{
+"n": "极值理论",
+"en": "Extreme value theory",
+"y": 1928,
+"who": "费希尔、蒂皮特、格涅坚科",
+"k": "理",
+"g": 12,
+"ph": [
+"extreme value",
+"extreme value distribution",
+"extreme value theory",
+"extreme order"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "很多数的平均是钟形，很多数的最大值是什么形？只有三种。"
+},
+{
+"n": "百年一遇",
+"en": "Return period",
+"y": 1941,
+"who": "冈贝尔",
+"k": "念",
+"g": 12,
+"ph": [
+"return period",
+"gumbel",
+"flood frequency",
+"return level"
+],
+"cheng": [
+311
+],
+"bo": [],
+"t": "不是说一百年来一回，是说每年都有百分之一。冈贝尔说，不可能的事总会发生，而且在它该发生的时候。"
+},
+{
+"n": "三角洲的堤",
+"en": "Delta Works",
+"y": 1953,
+"who": "范丹齐格、德哈恩",
+"k": "数",
+"g": 12,
+"ph": [
+"delta works",
+"dike height",
+"dike ring",
+"sea dike"
+],
+"cheng": [
+311
+],
+"bo": [],
+"t": "1953 年一夜风暴，荷兰淹死一千八百多人。堤该修多高？要防一万年一遇的水，可记录只有一百年。"
+},
+{
+"n": "超阈值模型",
+"en": "Peaks over threshold",
+"y": 1975,
+"who": "皮肯兹、巴尔克马、德哈恩",
+"k": "型",
+"g": 12,
+"ph": [
+"generalized pareto",
+"peaks over threshold",
+"peak over threshold",
+"threshold exceedance"
+],
+"cheng": [
+311,
+52
+],
+"bo": [],
+"t": "别只看每年最高的一次，凡是越过线的都算进来。"
+},
+{
+"n": "最大稳定过程",
+"en": "Max-stable process",
+"y": 1984,
+"who": "德哈恩、史密斯",
+"k": "型",
+"g": 12,
+"ph": [
+"max stable",
+"extremal dependence",
+"tail dependence",
+"multivariate extreme"
+],
+"cheng": [
+311,
+303
+],
+"bo": [],
+"t": "一场热浪不会只热一个站。极端的事在空间上怎样连成片？"
+},
+{
+"n": "未见物种",
+"en": "Unseen species",
+"y": 1943,
+"who": "费希尔、古德、赵莲菊",
+"k": "法",
+"g": 12,
+"ph": [
+"species richness estimat*",
+"chao1",
+"unseen species",
+"species accumulation",
+"number of unseen"
+],
+"cheng": [
+121
+],
+"bo": [],
+"t": "在马来亚捉了几年蝴蝶，还有多少种没捉到？看那些只见过一次的有多少。有人用它估过莎士比亚认得却没写下的词。"
+},
+{
+"n": "距离抽样",
+"en": "Distance sampling",
+"y": 1993,
+"who": "巴克兰等",
+"k": "法",
+"g": 12,
+"ph": [
+"distance sampling",
+"line transect"
+],
+"cheng": [
+121
+],
+"bo": [],
+"t": "沿一条直线走，远处的鸟会漏看。漏多少，从看见的距离里就能算出来。"
+},
+{
+"n": "占域模型",
+"en": "Occupancy model",
+"y": 2002,
+"who": "麦肯齐等",
+"k": "型",
+"g": 12,
+"ph": [
+"occupancy model*",
+"site occupancy",
+"imperfect detection"
+],
+"cheng": [
+43
+],
+"bo": [],
+"t": "没看见老虎，是没有，还是没看见？多去几次就分得开。"
+},
+{
+"n": "环境监测的空间预测",
+"en": "Spatio-temporal modelling",
+"y": 1999,
+"who": "克雷西、维克尔",
+"k": "型",
+"g": 12,
+"ph": [
+"spatio temporal",
+"spatiotemporal model*",
+"space time model",
+"space time covariance"
+],
+"cheng": [
+302,
+286
+],
+"bo": [],
+"t": "雾霾在地图上飘。空间要管，时间也要管，还得算得动。"
+},
+{
+"n": "嵌套拉普拉斯近似",
+"en": "INLA",
+"y": 2009,
+"who": "鲁埃、马蒂诺、肖邦",
+"k": "法",
+"g": 12,
+"ph": [
+"integrated nested laplace",
+"inla",
+"spde approach"
+],
+"cheng": [
+306,
+197
+],
+"bo": [
+428
+],
+"t": "贝叶斯模型要跑一整夜？对这一大类，几秒钟就够，而且几乎一样准。"
+},
+{
+"n": "极端事件归因",
+"en": "Extreme event attribution",
+"y": 2004,
+"who": "斯托特、斯通、艾伦",
+"k": "法",
+"g": 12,
+"ph": [
+"event attribution",
+"detection and attribution",
+"attribution of extreme"
+],
+"cheng": [
+311,
+373
+],
+"bo": [],
+"t": "2003 年欧洲热死几万人，该怪谁？没有人类排放的世界里，这样的夏天少一半以上。"
+},
+{
+"n": "竞争风险",
+"en": "Competing risks",
+"y": 1760,
+"who": "丹尼尔·伯努利",
+"k": "法",
+"g": 13,
+"ph": [
+"competing risk*",
+"cumulative incidence function",
+"subdistribution"
+],
+"cheng": [
+102
+],
+"bo": [],
+"t": "要是没有天花，人能多活几年？没死于天花的，也会死于别的。他算出来：多三年。"
+},
+{
+"n": "冈珀茨定律",
+"en": "Gompertz law",
+"y": 1825,
+"who": "冈珀茨",
+"k": "型",
+"g": 13,
+"ph": [
+"gompertz"
+],
+"cheng": [
+102
+],
+"bo": [],
+"t": "成年以后，每过八年左右，死的机会就翻一倍。人寿保险靠它定价，两百年了还差不多。"
+},
+{
+"n": "删失",
+"en": "Censoring",
+"y": 1949,
+"who": "博格、伯克森",
+"k": "念",
+"g": 13,
+"ph": [
+"right censored",
+"censored data",
+"censored observation",
+"censoring",
+"random censorship"
+],
+"cheng": [],
+"bo": [],
+"t": "研究结束了，这个人还活着。不知道他能活多久，只知道比这久。扔掉他，就白白冤枉了疗效。"
+},
+{
+"n": "幸存者偏差",
+"en": "Survivorship bias",
+"y": 1943,
+"who": "瓦尔德",
+"k": "谬",
+"g": 13,
+"ph": [
+"survivorship bias",
+"survivor bias",
+"survival bias"
+],
+"cheng": [],
+"bo": [],
+"t": "飞回来的轰炸机，弹孔多在机翼。瓦尔德说，该加固的是没有弹孔的地方：打中那里的，没有回来。"
+},
+{
+"n": "卡普兰–迈耶曲线",
+"en": "Kaplan–Meier curve",
+"y": 1958,
+"who": "卡普兰、迈耶",
+"k": "法",
+"g": 13,
+"ph": [
+"kaplan meier",
+"product limit estimat*"
+],
+"cheng": [
+324,
+102
+],
+"bo": [],
+"t": "一级一级往下走的楼梯，每死一个人下一级。两人各写了一篇，杂志让他们合成一篇，用了四年。全部科学里被引用最多的论文之一。"
+},
+{
+"n": "对数秩检验",
+"en": "Log-rank test",
+"y": 1966,
+"who": "曼特尔",
+"k": "法",
+"g": 13,
+"ph": [
+"log rank test",
+"logrank test",
+"logrank",
+"log rank"
+],
+"cheng": [
+326,
+351
+],
+"bo": [],
+"t": "两条楼梯，哪条下得慢，慢得算不算数？"
+},
+{
+"n": "纳尔逊–阿伦估计",
+"en": "Nelson–Aalen estimator",
+"y": 1969,
+"who": "纳尔逊、阿伦",
+"k": "法",
+"g": 13,
+"ph": [
+"nelson aalen",
+"cumulative hazard"
+],
+"cheng": [
+324
+],
+"bo": [],
+"t": "把每一刻的危险加起来，看加得多快。"
+},
+{
+"n": "考克斯模型",
+"en": "Cox proportional hazards model",
+"y": 1972,
+"who": "考克斯",
+"k": "型",
+"g": 13,
+"ph": [
+"proportional hazard*",
+"cox regression",
+"cox model",
+"proportional hazards regression"
+],
+"cheng": [
+326,
+238
+],
+"bo": [],
+"t": "不必知道危险随时间怎样起落，只问吃药的比不吃药的低几成。这篇论文几乎重画了整个临床医学。"
+},
+{
+"n": "偏似然",
+"en": "Partial likelihood",
+"y": 1975,
+"who": "考克斯",
+"k": "法",
+"g": 13,
+"ph": [
+"partial likelihood"
+],
+"cheng": [
+329,
+135
+],
+"bo": [],
+"t": "每次有人出事，只问一句：为什么偏偏是他，不是当时还在场的别人？"
+},
+{
+"n": "区间删失",
+"en": "Interval censoring",
+"y": 1976,
+"who": "特恩布尔",
+"k": "法",
+"g": 13,
+"ph": [
+"interval censored",
+"interval censoring",
+"current status data"
+],
+"cheng": [
+324
+],
+"bo": [],
+"t": "去年查没有，今年查有了，到底是哪一天得的？只知道在中间。"
+},
+{
+"n": "计数过程",
+"en": "Counting processes",
+"y": 1978,
+"who": "阿伦",
+"k": "理",
+"g": 13,
+"ph": [
+"counting process*"
+],
+"cheng": [
+20,
+46,
+329
+],
+"bo": [],
+"t": "每出一次事就跳一格。用鞅来看，几十种生存分析的办法忽然成了同一件事。"
+},
+{
+"n": "脆弱模型",
+"en": "Frailty model",
+"y": 1979,
+"who": "沃佩尔等",
+"k": "型",
+"g": 13,
+"ph": [
+"frailty model",
+"shared frailty",
+"gamma frailty"
+],
+"cheng": [
+237,
+329
+],
+"bo": [],
+"t": "弱的人先死，留下来的越来越结实，于是老人的死亡率看上去升得慢了。并不是谁变年轻了。"
+},
+{
+"n": "不朽时间偏倚",
+"en": "Immortal time bias",
+"y": 1972,
+"who": "盖尔、苏伊萨",
+"k": "谬",
+"g": 13,
+"ph": [
+"immortal time bias"
+],
+"cheng": [
+325
+],
+"bo": [],
+"t": "得过奥斯卡奖的演员更长寿？要活到得奖那天才算得奖的人，那几十年是白送的。"
+},
+{
+"n": "加速失效模型",
+"en": "Accelerated failure time model",
+"y": 1974,
+"who": "米勒、巴克利",
+"k": "型",
+"g": 13,
+"ph": [
+"accelerated failure time"
+],
+"cheng": [
+329,
+60
+],
+"bo": [],
+"t": "狗的一年顶人的七年。药不是降低危险，是把钟拨慢。"
+},
+{
+"n": "治愈模型",
+"en": "Cure model",
+"y": 1949,
+"who": "博格、伯克森、盖奇",
+"k": "型",
+"g": 13,
+"ph": [
+"cure model",
+"cure rate model",
+"mixture cure",
+"long term survivor"
+],
+"cheng": [
+50,
+324
+],
+"bo": [],
+"t": "楼梯最后走平了，不再往下。剩下的人不是活得久，是好了。"
+},
+{
+"n": "多状态模型",
+"en": "Multi-state model",
+"y": 1978,
+"who": "阿伦、约翰森",
+"k": "型",
+"g": 13,
+"ph": [
+"multistate model",
+"multi state model"
+],
+"cheng": [
+332,
+32
+],
+"bo": [],
+"t": "健康、患病、住院、出院、死。人在几间屋子里走来走去，只有最后一间进去不出来。"
+},
+{
+"n": "C 指数",
+"en": "Concordance index",
+"y": 1982,
+"who": "哈雷尔",
+"k": "法",
+"g": 13,
+"ph": [
+"concordance index",
+"c index",
+"harrell c",
+"c statistic"
+],
+"cheng": [
+356,
+324
+],
+"bo": [],
+"t": "随便挑两个病人，模型说谁先出事，说中的有几成？"
+},
+{
+"n": "复发事件",
+"en": "Recurrent events",
+"y": 1982,
+"who": "安德森、吉尔",
+"k": "型",
+"g": 13,
+"ph": [
+"recurrent event"
+],
+"cheng": [
+332
+],
+"bo": [],
+"t": "一个病人住院三次，不能只算第一次。"
+},
+{
+"n": "联合模型",
+"en": "Joint model",
+"y": 1997,
+"who": "伍尔夫松、齐亚蒂斯",
+"k": "型",
+"g": 13,
+"ph": [
+"joint model*"
+],
+"cheng": [
+253,
+329
+],
+"bo": [],
+"t": "指标一路变坏的人先退出了，剩下的看着越来越好。指标和生死，要放在一起算。"
+},
+{
+"n": "限制平均生存时间",
+"en": "Restricted mean survival time",
+"y": 2011,
+"who": "罗伊斯顿、帕马、魏立人",
+"k": "法",
+"g": 13,
+"ph": [
+"restricted mean survival",
+"rmst"
+],
+"cheng": [
+326
+],
+"bo": [
+329
+],
+"t": "“危险比 0.7”没人听得懂。换成“五年里平均多活四个月”，就懂了。"
+},
+{
+"n": "坏血病试验",
+"en": "Lind's scurvy trial",
+"y": 1747,
+"who": "林德",
+"k": "数",
+"g": 14,
+"ph": [
+"james lind"
+],
+"cheng": [],
+"bo": [],
+"t": "十二个水手，两人一组，六种吃法。吃橘子柠檬的两个，六天就能起来干活。海军过了四十多年才肯照办。"
+},
+{
+"n": "路易的数值方法",
+"en": "Numerical method",
+"y": 1835,
+"who": "路易",
+"k": "法",
+"g": 14,
+"ph": [
+"pierre louis",
+"numerical method in medicine"
+],
+"cheng": [],
+"bo": [],
+"t": "巴黎的医生人人放血。路易把病人一个个数过来，早放晚放，死的差不了多少。同行说，病人不是数字。"
+},
+{
+"n": "洗手的数字",
+"en": "Semmelweis's data",
+"y": 1847,
+"who": "塞麦尔维斯",
+"k": "数",
+"g": 14,
+"ph": [
+"semmelweis",
+"puerperal fever"
+],
+"cheng": [],
+"bo": [],
+"t": "同一家医院两个产房，一个死一成，一个死四分。差别只在医生刚从解剖室出来。他让大家洗手，死亡率立刻掉了下来，没人谢他。"
+},
+{
+"n": "灵敏度与特异度",
+"en": "Sensitivity and specificity",
+"y": 1947,
+"who": "耶鲁沙尔米",
+"k": "念",
+"g": 14,
+"ph": [
+"sensitivity and specificity",
+"diagnostic accuracy",
+"diagnostic test"
+],
+"cheng": [
+185
+],
+"bo": [],
+"t": "有病的查得出几成，没病的放得过几成。病越少见，查出来是阳性的人里冤枉的越多。"
+},
+{
+"n": "随机对照试验",
+"en": "Randomized controlled trial",
+"y": 1948,
+"who": "希尔",
+"k": "法",
+"g": 14,
+"ph": [
+"randomized controlled",
+"randomised controlled",
+"randomized clinical trial",
+"randomised clinical trial",
+"randomized trial",
+"randomised trial",
+"controlled clinical trial"
+],
+"cheng": [
+209
+],
+"bo": [],
+"t": "链霉素治肺结核，药只够五十来个人用。希尔把名字封进信封，抽到谁是谁。药荒倒逼出了最公道的办法。"
+},
+{
+"n": "吸烟与肺癌",
+"en": "Smoking and lung cancer",
+"y": 1950,
+"who": "多尔、希尔",
+"k": "数",
+"g": 14,
+"ph": [
+"smoking and lung cancer",
+"british doctors"
+],
+"cheng": [
+346
+],
+"bo": [],
+"t": "两位英国人问了七百多个肺癌病人和同样多的别的病人。多尔自己抽烟，做到三分之二就戒了。"
+},
+{
+"n": "比值比",
+"en": "Odds ratio",
+"y": 1951,
+"who": "康菲尔德",
+"k": "念",
+"g": 14,
+"ph": [
+"odds ratio",
+"case control"
+],
+"cheng": [
+158,
+347
+],
+"bo": [],
+"t": "没法等二十年看谁得癌，就倒过来：得了的和没得的，从前各抽多少烟？只要病不常见，这个比就够用。"
+},
+{
+"n": "沙克疫苗试验",
+"en": "Salk vaccine field trial",
+"y": 1954,
+"who": "弗朗西斯",
+"k": "数",
+"g": 14,
+"ph": [
+"salk vaccine",
+"polio vaccine"
+],
+"cheng": [
+346
+],
+"bo": [],
+"t": "一百多万小学生，一半打疫苗，一半打盐水，谁也不知道自己打的是什么。结果宣布那天，教堂敲了钟。"
+},
+{
+"n": "双盲",
+"en": "Double blinding",
+"y": 1948,
+"who": "希尔等",
+"k": "法",
+"g": 14,
+"ph": [
+"double blind",
+"placebo controlled",
+"placebo"
+],
+"cheng": [
+346,
+216
+],
+"bo": [],
+"t": "病人不知道，医生也不知道。人会不自觉地把希望看成疗效。"
+},
+{
+"n": "曼特尔–亨塞尔法",
+"en": "Mantel–Haenszel method",
+"y": 1959,
+"who": "曼特尔、亨塞尔",
+"k": "法",
+"g": 14,
+"ph": [
+"mantel haenszel"
+],
+"cheng": [
+348,
+376
+],
+"bo": [],
+"t": "老人一张表，年轻人一张表，分开比，再合成一个数。"
+},
+{
+"n": "意向性治疗",
+"en": "Intention to treat",
+"y": 1961,
+"who": "希尔",
+"k": "念",
+"g": 14,
+"ph": [
+"intention to treat",
+"intent to treat"
+],
+"cheng": [
+346
+],
+"bo": [],
+"t": "分到哪组就算哪组，吃没吃药都算。不按时吃药的人本来就容易死，剔掉他们，随机就白做了。"
+},
+{
+"n": "成组序贯试验",
+"en": "Group sequential trial",
+"y": 1977,
+"who": "波科克、奥布赖恩、弗莱明",
+"k": "法",
+"g": 14,
+"ph": [
+"group sequential",
+"interim analys*",
+"alpha spending",
+"stopping boundar*"
+],
+"cheng": [
+170,
+346
+],
+"bo": [],
+"t": "中途偷看几次可以，但每看一次都要花掉一点犯错的额度。"
+},
+{
+"n": "荟萃分析",
+"en": "Meta-analysis",
+"y": 1976,
+"who": "皮尔逊、格拉斯",
+"k": "法",
+"g": 14,
+"ph": [
+"meta analys*",
+"metaanalys*"
+],
+"cheng": [
+237
+],
+"bo": [],
+"t": "二十个小试验各说各话，合起来听。格拉斯起了这个名字，为的是反驳一位说心理治疗没用的名人。"
+},
+{
+"n": "弗雷明汉风险评分",
+"en": "Framingham risk score",
+"y": 1976,
+"who": "坎内尔等",
+"k": "型",
+"g": 14,
+"ph": [
+"framingham",
+"risk score",
+"risk prediction model",
+"prognostic model"
+],
+"cheng": [
+238
+],
+"bo": [],
+"t": "一座小镇五千人，跟了一辈子。“危险因素”这个词就是从这里来的。"
+},
+{
+"n": "ROC 曲线",
+"en": "ROC curve",
+"y": 1954,
+"who": "彼得森、伯索尔、哈雷、麦克尼尔",
+"k": "图",
+"g": 14,
+"ph": [
+"roc curve",
+"receiver operating characteristic",
+"area under the curve"
+],
+"cheng": [
+345,
+164
+],
+"bo": [],
+"t": "门槛放松一点，多抓几个病人，也多冤枉几个好人。雷达兵认飞机的老问题，画成一条弓。"
+},
+{
+"n": "布兰德–奥特曼图",
+"en": "Bland–Altman plot",
+"y": 1986,
+"who": "布兰德、奥特曼",
+"k": "图",
+"g": 14,
+"ph": [
+"bland altman",
+"limits of agreement",
+"method comparison"
+],
+"cheng": [
+74
+],
+"bo": [
+230
+],
+"t": "两种血压计相关 0.99，不等于能互换。画差值，看差多少。《柳叶刀》上被引用最多的论文之一。"
+},
+{
+"n": "随机效应荟萃",
+"en": "DerSimonian–Laird method",
+"y": 1986,
+"who": "德西莫尼安、莱尔德",
+"k": "法",
+"g": 14,
+"ph": [
+"dersimonian laird",
+"random effects meta",
+"between study"
+],
+"cheng": [
+354
+],
+"bo": [],
+"t": "二十个试验测的不是同一个数，是一群相近的数。"
+},
+{
+"n": "亚组的星座",
+"en": "Zodiac subgroup",
+"y": 1988,
+"who": "ISIS-2 协作组",
+"k": "谬",
+"g": 14,
+"ph": [
+"subgroup analys*",
+"zodiac"
+],
+"cheng": [
+172,
+346
+],
+"bo": [],
+"t": "杂志要他们按亚组分析阿司匹林。他们照办，按星座分了：双子座和天秤座吃了没用。"
+},
+{
+"n": "替代终点",
+"en": "Surrogate endpoint",
+"y": 1989,
+"who": "普伦蒂斯",
+"k": "念",
+"g": 14,
+"ph": [
+"surrogate endpoint",
+"surrogate marker",
+"surrogate outcome"
+],
+"cheng": [],
+"bo": [],
+"t": "药让心跳变齐了，人却死得更多。1989 年的一场试验教大家：指标不是命。"
+},
+{
+"n": "连续重新评估法",
+"en": "Continual reassessment method",
+"y": 1990,
+"who": "奥奎格利",
+"k": "法",
+"g": 14,
+"ph": [
+"continual reassessment",
+"dose finding",
+"dose escalation",
+"phase i trial"
+],
+"cheng": [
+185,
+170
+],
+"bo": [],
+"t": "新抗癌药先给几毫克？每治一个病人，就把曲线重画一次。"
+},
+{
+"n": "科克伦协作网",
+"en": "Cochrane Collaboration",
+"y": 1993,
+"who": "查默斯",
+"k": "具",
+"g": 14,
+"ph": [
+"cochrane review",
+"cochrane collaboration",
+"systematic review"
+],
+"cheng": [
+354
+],
+"bo": [],
+"t": "早产儿用激素能救命，七个试验早就证明了，因为没人把它们放到一起看，又白死了几万个孩子。"
+},
+{
+"n": "CONSORT 声明",
+"en": "CONSORT statement",
+"y": 1996,
+"who": "奥特曼等",
+"k": "念",
+"g": 14,
+"ph": [
+"consort statement",
+"consort guideline",
+"consort checklist",
+"consort extension"
+],
+"cheng": [
+346
+],
+"bo": [],
+"t": "怎样随机的，几个人中途走了，都得写出来。论文终于有了清单。"
+},
+{
+"n": "漏斗图",
+"en": "Funnel plot",
+"y": 1997,
+"who": "莱特、皮勒默、埃格",
+"k": "图",
+"g": 14,
+"ph": [
+"funnel plot",
+"egger test"
+],
+"cheng": [
+174,
+354
+],
+"bo": [],
+"t": "小研究散得开，大研究聚得拢，该像个倒扣的漏斗。左下角空了一块，就是有人没发表。"
+},
+{
+"n": "非劣效试验",
+"en": "Non-inferiority trial",
+"y": 1977,
+"who": "布莱克韦尔德、达根",
+"k": "法",
+"g": 14,
+"ph": [
+"noninferiority",
+"non inferiority"
+],
+"cheng": [
+346,
+164
+],
+"bo": [],
+"t": "新药不求更好，只求不差太多，因为它便宜，或者不用打针。差多少算不差？吵的都是这个。"
+},
+{
+"n": "异质性 I²",
+"en": "I-squared",
+"y": 2002,
+"who": "希金斯、汤普森",
+"k": "法",
+"g": 14,
+"ph": [
+"heterogeneity in meta",
+"i2 statistic",
+"between study heterogeneity"
+],
+"cheng": [
+358
+],
+"bo": [],
+"t": "几个试验意见不一，有几成是真不一样，有几成只是运气？"
+},
+{
+"n": "网状荟萃分析",
+"en": "Network meta-analysis",
+"y": 2002,
+"who": "拉姆利",
+"k": "法",
+"g": 14,
+"ph": [
+"network meta analys*",
+"mixed treatment comparison",
+"indirect comparison"
+],
+"cheng": [
+354
+],
+"bo": [],
+"t": "甲比过乙，乙比过丙，甲和丙没直接比过。绕一圈，也能排个名次。"
+},
+{
+"n": "决策曲线",
+"en": "Decision curve analysis",
+"y": 2006,
+"who": "维克斯、埃尔金",
+"k": "法",
+"g": 14,
+"ph": [
+"decision curve",
+"net benefit"
+],
+"cheng": [
+356,
+140
+],
+"bo": [
+356
+],
+"t": "曲线下面积高零点零二，病人会好一点吗？要看你愿意为抓住一个癌，多扎几个没病的人。"
+},
+{
+"n": "试验预先登记",
+"en": "Trial registration",
+"y": 2005,
+"who": "国际医学期刊编辑委员会",
+"k": "念",
+"g": 14,
+"ph": [
+"trial registr*",
+"preregist*",
+"clinicaltrials gov",
+"pre regist*"
+],
+"cheng": [
+174
+],
+"bo": [],
+"t": "不先登记，就不给发表。打靶之前，先把靶子画好。"
+},
+{
+"n": "平台试验",
+"en": "Platform trial",
+"y": 2020,
+"who": "RECOVERY 协作组",
+"k": "法",
+"g": 14,
+"ph": [
+"platform trial",
+"adaptive design",
+"adaptive trial",
+"basket trial",
+"umbrella trial",
+"master protocol"
+],
+"cheng": [
+353,
+223
+],
+"bo": [],
+"t": "新冠来了，十几种药排队进同一场试验，一百天就查出一种几块钱的激素能救命，也查出好几种没用。"
+},
+{
+"n": "估计目标",
+"en": "Estimand",
+"y": 2019,
+"who": "国际人用药品注册技术协调会",
+"k": "念",
+"g": 14,
+"ph": [
+"estimand"
+],
+"cheng": [
+352,
+373
+],
+"bo": [],
+"t": "先说清你到底想知道什么，再谈怎么算。听着是废话，写进药监局的规矩花了几十年。"
+},
+{
+"n": "路径分析",
+"en": "Path analysis",
+"y": 1921,
+"who": "赖特",
+"k": "法",
+"g": 15,
+"ph": [
+"path analysis",
+"path coefficient"
+],
+"cheng": [
+230,
+232
+],
+"bo": [],
+"t": "豚鼠身上的花斑，几成来自父母，几成来自胎里的运气？他画上箭头，一条条写系数。因果第一次能画出来。"
+},
+{
+"n": "潜在结果",
+"en": "Potential outcomes",
+"y": 1923,
+"who": "内曼、鲁宾",
+"k": "念",
+"g": 15,
+"ph": [
+"potential outcome",
+"rubin causal"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "吃药的你和没吃药的你，只能看见一个。因果推断就是在补那个永远看不见的格子。"
+},
+{
+"n": "工具变量",
+"en": "Instrumental variables",
+"y": 1928,
+"who": "菲利普·赖特",
+"k": "法",
+"g": 15,
+"ph": [
+"instrumental variable",
+"two stage least squares"
+],
+"cheng": [
+372
+],
+"bo": [],
+"t": "油价和销量一起动，分不清谁推谁。找一样只推一头的东西，比如下雨。藏在一本讲关税的书的附录里，过了几十年才有人当回事。"
+},
+{
+"n": "伯克森悖论",
+"en": "Berkson's paradox",
+"y": 1946,
+"who": "伯克森",
+"k": "谬",
+"g": 15,
+"ph": [
+"berkson bias",
+"berkson paradox",
+"collider bias",
+"collider stratification"
+],
+"cheng": [],
+"bo": [],
+"t": "为什么好看的人脾气都坏？又难看又坏脾气的，你根本没跟他约会过。"
+},
+{
+"n": "辛普森悖论",
+"en": "Simpson's paradox",
+"y": 1951,
+"who": "尤尔、辛普森",
+"k": "谬",
+"g": 15,
+"ph": [
+"simpson paradox"
+],
+"cheng": [
+158,
+231
+],
+"bo": [],
+"t": "每个科室都是甲医院强，加到一起变成乙医院强。因为甲医院专收重病人。"
+},
+{
+"n": "希尔的九条",
+"en": "Bradford Hill criteria",
+"y": 1965,
+"who": "希尔",
+"k": "念",
+"g": 15,
+"ph": [
+"bradford hill",
+"hill criteria"
+],
+"cheng": [
+347
+],
+"bo": [],
+"t": "相关什么时候可以当因果？强不强，先后对不对，量越大越明显吗……他说这不是打分表。大家还是拿它打分。"
+},
+{
+"n": "混杂",
+"en": "Confounding",
+"y": 1959,
+"who": "康菲尔德、米耶蒂宁",
+"k": "念",
+"g": 15,
+"ph": [
+"confounding",
+"confounder",
+"unmeasured confounding"
+],
+"cheng": [
+347
+],
+"bo": [],
+"t": "喝咖啡的人肺癌多，因为喝咖啡的人也抽烟。费希尔拿这一招替烟草辩护，康菲尔德算给他看：要有这样一个原因，它得比香烟还厉害九倍。"
+},
+{
+"n": "伯克利录取案",
+"en": "Berkeley admissions",
+"y": 1975,
+"who": "比克尔、哈默尔、奥康奈尔",
+"k": "数",
+"g": 15,
+"ph": [
+"graduate admissions",
+"berkeley admission"
+],
+"cheng": [
+376
+],
+"bo": [],
+"t": "男生录取 44%，女生 35%，看着像歧视。一个系一个系看，多半的系女生还占点便宜：她们报的都是难进的系。"
+},
+{
+"n": "缺失数据",
+"en": "Missing data",
+"y": 1976,
+"who": "鲁宾",
+"k": "念",
+"g": 15,
+"ph": [
+"missing data",
+"missing at random",
+"missing not at random",
+"incomplete data"
+],
+"cheng": [
+373
+],
+"bo": [],
+"t": "空着的格子为什么空？忘了填，和不愿意填，是两回事。"
+},
+{
+"n": "多重插补",
+"en": "Multiple imputation",
+"y": 1978,
+"who": "鲁宾",
+"k": "法",
+"g": 15,
+"ph": [
+"multiple imputation",
+"multiply imputed"
+],
+"cheng": [
+380,
+185
+],
+"bo": [],
+"t": "空格不能只填一个数，那是假装知道。填五份不一样的，各算一遍，再合起来。"
+},
+{
+"n": "倾向评分",
+"en": "Propensity score",
+"y": 1983,
+"who": "罗森鲍姆、鲁宾",
+"k": "法",
+"g": 15,
+"ph": [
+"propensity score",
+"propensity matching"
+],
+"cheng": [
+373,
+238
+],
+"bo": [],
+"t": "不能抽签分组，就先算每个人“本来会吃药”的机会，机会一样的两个人拿来比。"
+},
+{
+"n": "中介分析",
+"en": "Mediation analysis",
+"y": 1986,
+"who": "巴伦、肯尼、罗宾斯、珀尔",
+"k": "法",
+"g": 15,
+"ph": [
+"mediation analysis",
+"mediation effect",
+"mediated effect",
+"causal mediation",
+"mediation model"
+],
+"cheng": [
+372
+],
+"bo": [],
+"t": "读书让人长寿，是因为懂得多，还是因为挣得多？"
+},
+{
+"n": "边际结构模型",
+"en": "Marginal structural model",
+"y": 2000,
+"who": "罗宾斯、埃尔南",
+"k": "法",
+"g": 15,
+"ph": [
+"marginal structural model",
+"inverse probability weight*",
+"inverse probability of treatment",
+"inverse propensity",
+"g computation",
+"g formula"
+],
+"cheng": [
+117,
+382
+],
+"bo": [],
+"t": "病重了才加药，加了药又影响病。像抽样那样给人加权，造出一群仿佛抽过签的人。"
+},
+{
+"n": "双重稳健",
+"en": "Doubly robust estimation",
+"y": 1994,
+"who": "罗宾斯、罗特尼茨基、赵",
+"k": "法",
+"g": 15,
+"ph": [
+"doubly robust",
+"double robust*",
+"augmented inverse probability"
+],
+"cheng": [
+382,
+155
+],
+"bo": [],
+"t": "两个模型，只要有一个对了就行。"
+},
+{
+"n": "因果图",
+"en": "Causal diagrams",
+"y": 1995,
+"who": "珀尔",
+"k": "型",
+"g": 15,
+"ph": [
+"directed acyclic graph",
+"causal diagram",
+"do calculus",
+"causal graph",
+"causal dag",
+"structural causal model"
+],
+"cheng": [
+201,
+372,
+391
+],
+"bo": [],
+"t": "哪些变量要控制，哪些千万别碰？画张箭头图，照规则走。控制得越多不一定越好。"
+},
+{
+"n": "依从者因果效应",
+"en": "Complier average causal effect",
+"y": 1996,
+"who": "安格里斯特、因本斯、鲁宾",
+"k": "理",
+"g": 15,
+"ph": [
+"local average treatment",
+"complier",
+"principal stratification",
+"noncompliance"
+],
+"cheng": [
+374,
+373
+],
+"bo": [],
+"t": "征兵抽签抽中了，有人去，有人躲。工具变量量到的，只是那些“抽中才去”的人。2021 年得了诺贝尔奖。"
+},
+{
+"n": "孟德尔随机化",
+"en": "Mendelian randomization",
+"y": 2003,
+"who": "卡坦、戴维·史密斯",
+"k": "法",
+"g": 15,
+"ph": [
+"mendelian randomi*"
+],
+"cheng": [
+374,
+209
+],
+"bo": [],
+"t": "受精那一刻，基因已经替你抽过签了。喝酒护心脏？天生不能喝酒的人，心脏也没有更差。"
+},
+{
+"n": "动态治疗方案",
+"en": "Dynamic treatment regime",
+"y": 2003,
+"who": "墨菲",
+"k": "法",
+"g": 15,
+"ph": [
+"dynamic treatment regime",
+"individualized treatment",
+"treatment regime",
+"precision medicine"
+],
+"cheng": [
+384
+],
+"bo": [],
+"t": "药不灵就加量，还是换一种？要学的是一套走一步看一步的规矩。"
+},
+{
+"n": "目标学习",
+"en": "Targeted learning",
+"y": 2006,
+"who": "范德兰",
+"k": "法",
+"g": 15,
+"ph": [
+"targeted maximum likelihood",
+"targeted minimum loss",
+"targeted learning"
+],
+"cheng": [
+385,
+155
+],
+"bo": [],
+"t": "先让机器尽管去拟合，最后朝着你真想知道的那个数，轻轻推一把。"
+},
+{
+"n": "因果发现",
+"en": "Causal discovery",
+"y": 1993,
+"who": "斯珀茨、格利穆尔、沙因斯",
+"k": "法",
+"g": 15,
+"ph": [
+"causal discovery",
+"causal structure learning",
+"structure learning"
+],
+"cheng": [
+201,
+268
+],
+"bo": [],
+"t": "只看数据，能不能猜出箭头朝哪边？有时能猜一半。"
+},
+{
+"n": "目标试验模拟",
+"en": "Target trial emulation",
+"y": 2016,
+"who": "埃尔南、罗宾斯",
+"k": "法",
+"g": 15,
+"ph": [
+"target trial"
+],
+"cheng": [
+346,
+334
+],
+"bo": [],
+"t": "没法真做试验，就先把那场试验的方案写出来，再到病历里去找。许多老笑话，一写方案就露馅。"
+},
+{
+"n": "E 值",
+"en": "E-value (sensitivity)",
+"y": 2017,
+"who": "范德维勒、丁鹏",
+"k": "法",
+"g": 15,
+"ph": [
+"unmeasured confounder",
+"sensitivity analysis for",
+"e value for"
+],
+"cheng": [
+378
+],
+"bo": [],
+"t": "要推翻这个结论，藏着的那个原因得有多强？报一个数，让读者自己掂量。"
+},
+{
+"n": "双重机器学习",
+"en": "Double machine learning",
+"y": 2018,
+"who": "切尔诺茹科夫等",
+"k": "法",
+"g": 15,
+"ph": [
+"double machine learning",
+"debiased machine learning",
+"double debiased",
+"orthogonal machine learning"
+],
+"cheng": [
+385,
+459
+],
+"bo": [],
+"t": "把两边能猜的都交给机器猜掉，剩下的渣子回归一下，就是因果。"
+},
+{
+"n": "因果森林",
+"en": "Causal forest",
+"y": 2018,
+"who": "韦杰、阿西",
+"k": "法",
+"g": 15,
+"ph": [
+"causal forest",
+"heterogeneous treatment effect",
+"conditional average treatment",
+"treatment effect heterogeneity"
+],
+"cheng": [
+459,
+373
+],
+"bo": [],
+"t": "平均有效，对谁有效？"
+},
+{
+"n": "柯西的反例",
+"en": "Cauchy distribution",
+"y": 1853,
+"who": "柯西",
+"k": "谬",
+"g": 16,
+"ph": [
+"cauchy distribution",
+"cauchy prior",
+"cauchy error",
+"cauchy noise"
+],
+"cheng": [
+3
+],
+"bo": [
+129
+],
+"t": "有一种误差，量一万次取平均，和只量一次一样不准。平均数不是万灵药。"
+},
+{
+"n": "秩相关",
+"en": "Spearman's rank correlation",
+"y": 1904,
+"who": "斯皮尔曼",
+"k": "法",
+"g": 16,
+"ph": [
+"spearman rank",
+"spearman rho",
+"spearman correlation",
+"rank correlation"
+],
+"cheng": [
+230
+],
+"bo": [],
+"t": "不管差多少，只管排第几。"
+},
+{
+"n": "弗里德曼检验",
+"en": "Friedman test",
+"y": 1937,
+"who": "米尔顿·弗里德曼",
+"k": "法",
+"g": 16,
+"ph": [
+"friedman test"
+],
+"cheng": [
+210,
+397
+],
+"bo": [],
+"t": "几位评委给几种酒排座次，意见一致吗？发明它的人后来当了货币主义的头领。"
+},
+{
+"n": "肯德尔 τ",
+"en": "Kendall's tau",
+"y": 1938,
+"who": "肯德尔",
+"k": "法",
+"g": 16,
+"ph": [
+"kendall tau"
+],
+"cheng": [
+397
+],
+"bo": [],
+"t": "随便挑两个人，两个榜上谁先谁后说法一致的，占几成？"
+},
+{
+"n": "威尔科克森检验",
+"en": "Wilcoxon test",
+"y": 1945,
+"who": "威尔科克森",
+"k": "法",
+"g": 16,
+"ph": [
+"wilcoxon",
+"signed rank",
+"rank sum test"
+],
+"cheng": [
+159
+],
+"bo": [],
+"t": "化学家威尔科克森嫌 t 检验算得慢，把数换成名次加一加。论文只有四页。"
+},
+{
+"n": "曼–惠特尼检验",
+"en": "Mann–Whitney U test",
+"y": 1947,
+"who": "曼、惠特尼",
+"k": "法",
+"g": 16,
+"ph": [
+"mann whitney"
+],
+"cheng": [
+400
+],
+"bo": [],
+"t": "甲组随便一个人比乙组随便一个人高，机会有多大？"
+},
+{
+"n": "U 统计量",
+"en": "U-statistics",
+"y": 1948,
+"who": "霍夫丁",
+"k": "理",
+"g": 16,
+"ph": [
+"u statistic"
+],
+"cheng": [
+6
+],
+"bo": [],
+"t": "把每一对、每三个都拿来算一遍再平均。看着乱成一团，照样归到正态。"
+},
+{
+"n": "相对效率",
+"en": "Asymptotic relative efficiency",
+"y": 1948,
+"who": "皮特曼",
+"k": "念",
+"g": 16,
+"ph": [
+"asymptotic relative efficiency",
+"pitman efficiency",
+"asymptotic efficiency"
+],
+"cheng": [
+400
+],
+"bo": [],
+"t": "改用名次会亏多少？数据真是钟形时只亏 4.5%；要是有怪数，反而赚大了。"
+},
+{
+"n": "最近邻",
+"en": "Nearest neighbours",
+"y": 1951,
+"who": "菲克斯、霍奇斯",
+"k": "法",
+"g": 16,
+"ph": [
+"nearest neighbor",
+"nearest neighbour"
+],
+"cheng": [],
+"bo": [],
+"t": "找身边最像你的几个人，看他们是什么，你多半也是。"
+},
+{
+"n": "克鲁斯卡尔–沃利斯检验",
+"en": "Kruskal–Wallis test",
+"y": 1952,
+"who": "克鲁斯卡尔、沃利斯",
+"k": "法",
+"g": 16,
+"ph": [
+"kruskal wallis"
+],
+"cheng": [
+400,
+210
+],
+"bo": [],
+"t": "三组以上，用名次做的方差分析。"
+},
+{
+"n": "保序回归",
+"en": "Isotonic regression",
+"y": 1955,
+"who": "艾尔、布伦克",
+"k": "法",
+"g": 16,
+"ph": [
+"isotonic regression",
+"isotonic",
+"shape constrained",
+"shape restricted",
+"monotone regression",
+"log concave"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "只知道药量越大反应越大，别的什么都不说，也能画出一条线来。"
+},
+{
+"n": "核密度估计",
+"en": "Kernel density estimation",
+"y": 1956,
+"who": "罗森布拉特、帕曾",
+"k": "法",
+"g": 16,
+"ph": [
+"kernel density",
+"kernel estimat*",
+"parzen",
+"density estimation"
+],
+"cheng": [
+80
+],
+"bo": [],
+"t": "每个点上放一座小山丘，加起来就是地形。山丘多宽，看到的山就多不一样。这张地图就是这样画出来的。"
+},
+{
+"n": "核回归",
+"en": "Kernel regression",
+"y": 1964,
+"who": "纳达拉亚、沃森",
+"k": "法",
+"g": 16,
+"ph": [
+"kernel regression",
+"nadaraya watson",
+"nonparametric regression",
+"kernel smoothing"
+],
+"cheng": [
+407
+],
+"bo": [],
+"t": "不猜直线还是抛物线，拿一扇窗子滑过去，窗里的取个平均。"
+},
+{
+"n": "稳健估计",
+"en": "Robust estimation",
+"y": 1964,
+"who": "图基、胡贝尔",
+"k": "法",
+"g": 16,
+"ph": [
+"robust estimat*",
+"robust statistic",
+"m estimator",
+"m estimation",
+"huber"
+],
+"cheng": [
+135,
+420
+],
+"bo": [],
+"t": "数据里混进百分之几的坏点，平均数就完了。折中一下：近的照平均算，远的照中位数算。"
+},
+{
+"n": "影响函数",
+"en": "Influence function",
+"y": 1968,
+"who": "汉佩尔",
+"k": "念",
+"g": 16,
+"ph": [
+"influence function"
+],
+"cheng": [
+409
+],
+"bo": [],
+"t": "往数据里添一个点，添在这里，结论会挪多少？"
+},
+{
+"n": "崩溃点",
+"en": "Breakdown point",
+"y": 1968,
+"who": "汉佩尔、多诺霍",
+"k": "念",
+"g": 16,
+"ph": [
+"breakdown point"
+],
+"cheng": [
+409
+],
+"bo": [],
+"t": "坏到几成，这个办法就彻底没用了？平均数是零，中位数是一半。"
+},
+{
+"n": "数据深度",
+"en": "Data depth",
+"y": 1975,
+"who": "图基、刘瑞",
+"k": "念",
+"g": 16,
+"ph": [
+"data depth",
+"halfspace depth",
+"simplicial depth",
+"depth function",
+"tukey depth"
+],
+"cheng": [
+81
+],
+"bo": [],
+"t": "一条线上有中间，一团点的中间在哪里？从外往里一层层剥，剥到最后那个。"
+},
+{
+"n": "样条平滑",
+"en": "Smoothing spline",
+"y": 1975,
+"who": "沃赫拜",
+"k": "法",
+"g": 16,
+"ph": [
+"smoothing spline",
+"penalized spline",
+"p spline",
+"spline smoothing",
+"regression spline",
+"b spline"
+],
+"cheng": [
+408
+],
+"bo": [],
+"t": "一根有弹性的尺子，又要靠近每个点，又不肯弯得太急。软硬由交叉验证来调。"
+},
+{
+"n": "局部加权回归",
+"en": "LOWESS",
+"y": 1979,
+"who": "克利夫兰",
+"k": "法",
+"g": 16,
+"ph": [
+"lowess",
+"loess",
+"locally weighted"
+],
+"cheng": [
+408,
+409
+],
+"bo": [],
+"t": "在每个地方各画一小段直线，接起来就是一条顺滑的曲线。散点图上那条弯线多半是它。"
+},
+{
+"n": "最小中位数平方",
+"en": "Least median of squares",
+"y": 1984,
+"who": "鲁索",
+"k": "法",
+"g": 16,
+"ph": [
+"least median of squares",
+"least trimmed squares",
+"minimum covariance determinant",
+"high breakdown"
+],
+"cheng": [
+411
+],
+"bo": [],
+"t": "让误差的中位数最小。一半的数据都是坏的，它还站得住。"
+},
+{
+"n": "局部多项式回归",
+"en": "Local polynomial regression",
+"y": 1992,
+"who": "范剑青",
+"k": "法",
+"g": 16,
+"ph": [
+"local polynomial",
+"local linear",
+"bandwidth selection",
+"bandwidth selector"
+],
+"cheng": [
+408,
+414
+],
+"bo": [],
+"t": "窗子滑到边上，平均会偏。改画一小段斜线，毛病自己就没了。"
+},
+{
+"n": "小波收缩",
+"en": "Wavelet shrinkage",
+"y": 1994,
+"who": "多诺霍、约翰斯通",
+"k": "法",
+"g": 16,
+"ph": [
+"wavelet shrinkage",
+"wavelet threshold*",
+"wavelet denoising",
+"wavelet estimat*",
+"wavelet regression"
+],
+"cheng": [
+408,
+147
+],
+"bo": [],
+"t": "把信号拆成大大小小的波纹，太小的当噪声扔掉。尖角留得住，毛刺去得掉。"
+},
+{
+"n": "距离相关",
+"en": "Distance correlation",
+"y": 2007,
+"who": "塞凯伊、里佐",
+"k": "法",
+"g": 16,
+"ph": [
+"distance correlation",
+"distance covariance",
+"energy distance"
+],
+"cheng": [
+230
+],
+"bo": [],
+"t": "相关系数是零，不等于没关系：抛物线就是零。这个数等于零，才是真的不相干。"
+},
+{
+"n": "核两样本检验",
+"en": "Kernel two-sample test",
+"y": 2012,
+"who": "格雷顿等",
+"k": "法",
+"g": 16,
+"ph": [
+"maximum mean discrepancy",
+"kernel two sample",
+"reproducing kernel hilbert",
+"hilbert schmidt independence"
+],
+"cheng": [
+401,
+455
+],
+"bo": [],
+"t": "两堆图片是不是同一个来源？让一个最挑剔的裁判去找它们的差别，找不出就算一样。"
+},
+{
+"n": "切尾均值",
+"en": "Trimmed mean",
+"y": 1960,
+"who": "图基",
+"k": "法",
+"g": 16,
+"ph": [
+"trimmed mean",
+"winsori*",
+"contaminated normal"
+],
+"cheng": [
+81,
+130
+],
+"bo": [],
+"t": "去掉一个最高分，去掉一个最低分。"
+},
+{
+"n": "蒲丰投针",
+"en": "Buffon's needle",
+"y": 1777,
+"who": "蒲丰",
+"k": "数",
+"g": 17,
+"ph": [
+"buffon needle"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "在画了平行线的地板上扔针，数它压线几次，就能算出圆周率。用偶然算出必然，这是头一回。"
+},
+{
+"n": "蒙特卡洛方法",
+"en": "Monte Carlo method",
+"y": 1946,
+"who": "乌拉姆、冯·诺依曼",
+"k": "法",
+"g": 17,
+"ph": [
+"monte carlo"
+],
+"cheng": [
+421,
+3
+],
+"bo": [],
+"t": "乌拉姆病中玩纸牌，算不出赢的机会，心想不如多玩几把数一数。后来用它算中子怎么乱撞。名字取自他叔叔爱去的赌场。"
+},
+{
+"n": "随机数发生器",
+"en": "Random number generator",
+"y": 1949,
+"who": "莱默、冯·诺依曼",
+"k": "具",
+"g": 17,
+"ph": [
+"random number generat*",
+"pseudorandom number",
+"pseudo random number",
+"mersenne twister"
+],
+"cheng": [
+110,
+422
+],
+"bo": [],
+"t": "让机器照死规矩吐出看着没规矩的数。冯·诺依曼说，谁这样做，谁就是有罪之人。他自己照做。"
+},
+{
+"n": "重要性抽样",
+"en": "Importance sampling",
+"y": 1949,
+"who": "卡恩",
+"k": "法",
+"g": 17,
+"ph": [
+"importance sampling"
+],
+"cheng": [
+422
+],
+"bo": [],
+"t": "要算百万分之一的事，别傻等。故意往出事的地方多扔几枪，回头再把份量打折。"
+},
+{
+"n": "刀切法",
+"en": "Jackknife",
+"y": 1956,
+"who": "昆努耶、图基",
+"k": "法",
+"g": 17,
+"ph": [
+"jackknife"
+],
+"cheng": [],
+"bo": [],
+"t": "每次拿走一个数，看结论晃多少。图基说它像童子军的折刀，样样能干，样样不精。"
+},
+{
+"n": "梅特罗波利斯算法",
+"en": "Metropolis algorithm",
+"y": 1953,
+"who": "梅特罗波利斯、罗森布卢特夫妇、泰勒夫妇",
+"k": "法",
+"g": 17,
+"ph": [
+"metropolis hastings",
+"metropolis algorithm",
+"metropolis monte carlo"
+],
+"cheng": [
+422,
+32
+],
+"bo": [],
+"t": "在山里瞎走：上坡一定走，下坡看手气。走久了，在每处待的时间恰好和它的高度成比例。"
+},
+{
+"n": "吉布斯采样",
+"en": "Gibbs sampling",
+"y": 1984,
+"who": "吉曼兄弟、盖尔芬德、史密斯",
+"k": "法",
+"g": 17,
+"ph": [
+"gibbs sampl*"
+],
+"cheng": [
+426,
+306
+],
+"bo": [],
+"t": "一百个未知数同时猜太难，就轮流：别人都不动，只重抽一个。起初是用来修模糊的照片。"
+},
+{
+"n": "马尔可夫链蒙特卡洛",
+"en": "Markov chain Monte Carlo",
+"y": 1990,
+"who": "盖尔芬德、史密斯",
+"k": "法",
+"g": 17,
+"ph": [
+"markov chain monte carlo",
+"mcmc"
+],
+"cheng": [
+427,
+186
+],
+"bo": [],
+"t": "物理学家用了四十年，统计学家才恍然大悟。从此算不出来的贝叶斯都算得出来了，两百年的冷板凳坐完了。"
+},
+{
+"n": "置换检验",
+"en": "Permutation test",
+"y": 1937,
+"who": "费希尔、皮特曼",
+"k": "法",
+"g": 17,
+"ph": [
+"permutation test",
+"randomization test",
+"randomisation test",
+"permutation based"
+],
+"cheng": [
+209,
+159
+],
+"bo": [],
+"t": "要是分组根本无所谓，把标签打乱重分一万次，真的那次还显得特别吗？"
+},
+{
+"n": "交叉验证",
+"en": "Cross-validation",
+"y": 1974,
+"who": "斯通、盖瑟",
+"k": "法",
+"g": 17,
+"ph": [
+"cross validat*",
+"leave one out"
+],
+"cheng": [
+425,
+152
+],
+"bo": [],
+"t": "留一份不给模型看，最后拿来考它。"
+},
+{
+"n": "EM 算法",
+"en": "EM algorithm",
+"y": 1977,
+"who": "登普斯特、莱尔德、鲁宾",
+"k": "法",
+"g": 17,
+"ph": [
+"em algorithm",
+"expectation maximi*"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "不知道谁属于哪一类，就先猜，按猜的去算，再按算的去猜，一圈比一圈好。各行各业早有人在用，这篇给了它名字。"
+},
+{
+"n": "自助法",
+"en": "Bootstrap",
+"y": 1979,
+"who": "埃弗龙",
+"k": "法",
+"g": 17,
+"ph": [
+"bootstrap"
+],
+"cheng": [
+425,
+422
+],
+"bo": [],
+"t": "没法把研究重做一千次，就把手里这一百个数当成全世界，有放回地再抽一千遍。这张图的一百条国界，就是这样画的。"
+},
+{
+"n": "S 语言",
+"en": "S language",
+"y": 1976,
+"who": "钱伯斯",
+"k": "具",
+"g": 17,
+"ph": [
+"s language",
+"s plus"
+],
+"cheng": [],
+"bo": [],
+"t": "贝尔实验室的人想把脑子里的念头很快变成程序。R 是它的孩子。"
+},
+{
+"n": "SAS",
+"en": "SAS",
+"y": 1976,
+"who": "古德奈特等",
+"k": "具",
+"g": 17,
+"ph": [
+"sas software",
+"sas institute",
+"proc mixed",
+"sas macro",
+"sas proc"
+],
+"cheng": [
+210
+],
+"bo": [],
+"t": "北卡罗来纳州算农业试验用的程序，后来进了每一家药厂。"
+},
+{
+"n": "SPSS",
+"en": "SPSS",
+"y": 1968,
+"who": "尼、本特、赫尔",
+"k": "具",
+"g": 17,
+"ph": [
+"spss"
+],
+"cheng": [],
+"bo": [],
+"t": "三个研究生给政治系写的。社会科学家从此不必懂矩阵。"
+},
+{
+"n": "哈密顿蒙特卡洛",
+"en": "Hamiltonian Monte Carlo",
+"y": 1987,
+"who": "杜安、尼尔",
+"k": "法",
+"g": 17,
+"ph": [
+"hamiltonian monte carlo",
+"hybrid monte carlo",
+"no u turn"
+],
+"cheng": [
+426
+],
+"bo": [],
+"t": "不要瞎走。把它当成一个在碗里滚的小球，推一把，滑到老远的地方再停。"
+},
+{
+"n": "BUGS",
+"en": "BUGS",
+"y": 1989,
+"who": "斯皮格尔霍尔特、托马斯",
+"k": "具",
+"g": 17,
+"ph": [
+"winbugs",
+"openbugs",
+"bugs software",
+"jags"
+],
+"cheng": [
+427,
+197
+],
+"bo": [],
+"t": "你写模型，它去抽样。不会编程的医生也做得起贝叶斯。"
+},
+{
+"n": "R 语言",
+"en": "R",
+"y": 1993,
+"who": "伊哈卡、金特尔曼",
+"k": "具",
+"g": 17,
+"ph": [
+"r package",
+"r software",
+"r project for statistical",
+"r statistical software",
+"r statistical computing",
+"comprehensive r archive",
+"r programming"
+],
+"cheng": [
+433
+],
+"bo": [],
+"t": "新西兰两位老师写来教课的，名字取他俩的头一个字母。一分钱不要，如今两万多个扩展包都是大家白送的。"
+},
+{
+"n": "粒子滤波",
+"en": "Particle filter",
+"y": 1993,
+"who": "戈登、萨尔蒙德、史密斯",
+"k": "法",
+"g": 17,
+"ph": [
+"particle filter*",
+"sequential monte carlo"
+],
+"cheng": [
+286,
+424
+],
+"bo": [],
+"t": "放出一千个分身各走各的，跟观测对不上的淘汰，对得上的多复制几个。"
+},
+{
+"n": "近似贝叶斯计算",
+"en": "Approximate Bayesian computation",
+"y": 1997,
+"who": "塔瓦雷、普里查德等",
+"k": "法",
+"g": 17,
+"ph": [
+"approximate bayesian computation",
+"likelihood free",
+"simulation based inference",
+"synthetic likelihood"
+],
+"cheng": [
+185,
+422
+],
+"bo": [],
+"t": "写不出概率，但会模拟？那就乱试参数，模拟得像的留下。"
+},
+{
+"n": "变分推断",
+"en": "Variational inference",
+"y": 1999,
+"who": "乔丹等",
+"k": "法",
+"g": 17,
+"ph": [
+"variational inference",
+"variational bayes*",
+"variational approximation"
+],
+"cheng": [
+428
+],
+"bo": [],
+"t": "不抽样了，找一个简单的分布去贴它，贴得最紧的就算。快得多，也总是过于自信。"
+},
+{
+"n": "拟蒙特卡洛",
+"en": "Quasi-Monte Carlo",
+"y": 1951,
+"who": "里希特迈耶",
+"k": "法",
+"g": 17,
+"ph": [
+"quasi monte carlo",
+"low discrepancy"
+],
+"cheng": [
+422
+],
+"bo": [],
+"t": "随机撒点会扎堆，不如排得匀一点。一个点都不随机，却算得更准。"
+},
+{
+"n": "可重复研究",
+"en": "Reproducible research",
+"y": 1992,
+"who": "克拉鲍特、多诺霍、谢益辉",
+"k": "念",
+"g": 17,
+"ph": [
+"reproducible research",
+"knitr",
+"reproducible analys*"
+],
+"cheng": [],
+"bo": [],
+"t": "论文只是广告，数据和代码才是学问本身。点一下，全篇的数字重算一遍。"
+},
+{
+"n": "科学 Python",
+"en": "Scientific Python",
+"y": 2010,
+"who": "麦金尼、佩德雷戈萨等",
+"k": "具",
+"g": 17,
+"ph": [
+"scikit learn",
+"python package",
+"scipy"
+],
+"cheng": [
+438
+],
+"bo": [],
+"t": "学统计的用 R，学计算机的用它，两边互相看不上了好几年。"
+},
+{
+"n": "Stan",
+"en": "Stan",
+"y": 2012,
+"who": "卡彭特、格尔曼等",
+"k": "具",
+"g": 17,
+"ph": [
+"stan software",
+"rstan",
+"probabilistic programming",
+"in stan"
+],
+"cheng": [
+436,
+437
+],
+"bo": [],
+"t": "以蒙特卡洛方法的发明人斯坦尼斯瓦夫·乌拉姆命名。"
+},
+{
+"n": "分治与子抽样",
+"en": "Divide and conquer",
+"y": 2013,
+"who": "克莱纳等",
+"k": "法",
+"g": 17,
+"ph": [
+"divide and conquer",
+"subsampling",
+"massive data",
+"distributed inference"
+],
+"cheng": [
+432
+],
+"bo": [],
+"t": "一台机器装不下？切成一千份，各算各的，再平均。难的是这样算出来的还准不准。"
+},
+{
+"n": "维数灾难",
+"en": "Curse of dimensionality",
+"y": 1957,
+"who": "贝尔曼",
+"k": "念",
+"g": 18,
+"ph": [
+"curse of dimensionality"
+],
+"cheng": [],
+"bo": [],
+"t": "线上一百个点够密了，十维里要十的二十次方个才一样密。人人都住在角落里，谁也没有邻居。"
+},
+{
+"n": "感知机",
+"en": "Perceptron",
+"y": 1958,
+"who": "罗森布拉特",
+"k": "型",
+"g": 18,
+"ph": [
+"perceptron"
+],
+"cheng": [
+47
+],
+"bo": [],
+"t": "《纽约时报》说它将来会走路、说话、知道自己存在。十年后有人证明它连异或都学不会。"
+},
+{
+"n": "岭回归",
+"en": "Ridge regression",
+"y": 1970,
+"who": "霍尔、肯纳德",
+"k": "法",
+"g": 18,
+"ph": [
+"ridge regression",
+"ridge estimator",
+"tikhonov"
+],
+"cheng": [
+147,
+235
+],
+"bo": [
+144
+],
+"t": "给矩阵对角线垫上一道小山脊，系数就不疯跑了。偏了一点，稳了很多。"
+},
+{
+"n": "VC 维",
+"en": "VC dimension",
+"y": 1971,
+"who": "瓦普尼克、切尔沃年基斯",
+"k": "理",
+"g": 18,
+"ph": [
+"vc dimension",
+"vapnik chervonenkis",
+"statistical learning theory",
+"empirical risk"
+],
+"cheng": [
+17,
+24
+],
+"bo": [],
+"t": "一族函数能把几个点随便怎样分都分得开？这个数有限，才学得会。"
+},
+{
+"n": "分类回归树",
+"en": "CART",
+"y": 1984,
+"who": "布莱曼、弗里德曼等",
+"k": "法",
+"g": 18,
+"ph": [
+"classification and regression tree",
+"regression tree",
+"decision tree",
+"classification tree"
+],
+"cheng": [],
+"bo": [],
+"t": "一连串是非题问到底：血压低于 91 吗？年纪过了 62 吗？医生看得懂，所以肯用。"
+},
+{
+"n": "反向传播",
+"en": "Backpropagation",
+"y": 1986,
+"who": "鲁梅尔哈特、欣顿、威廉斯",
+"k": "法",
+"g": 18,
+"ph": [
+"backpropagation",
+"back propagation",
+"artificial neural network",
+"multilayer perceptron"
+],
+"cheng": [
+448,
+47
+],
+"bo": [],
+"t": "错在最后一层，把责任一层层往回分摊，每个旋钮都知道自己该拧多少。"
+},
+{
+"n": "偏差与方差",
+"en": "Bias–variance trade-off",
+"y": 1992,
+"who": "吉曼等",
+"k": "念",
+"g": 18,
+"ph": [
+"bias variance",
+"variance tradeoff",
+"variance trade off"
+],
+"cheng": [
+454,
+147
+],
+"bo": [],
+"t": "模型太笨，回回错得一样；太灵，回回错得不一样。最好的在中间。"
+},
+{
+"n": "过拟合",
+"en": "Overfitting",
+"y": 1974,
+"who": "众人",
+"k": "谬",
+"g": 18,
+"ph": [
+"overfit*",
+"over fitting"
+],
+"cheng": [
+430
+],
+"bo": [],
+"t": "把题目和答案一起背下来，考试换了题就不会了。"
+},
+{
+"n": "支持向量机",
+"en": "Support vector machine",
+"y": 1992,
+"who": "博泽、居永、瓦普尼克",
+"k": "法",
+"g": 18,
+"ph": [
+"support vector"
+],
+"cheng": [
+450,
+259
+],
+"bo": [],
+"t": "两堆点中间修一条路，越宽越好。路宽只由紧靠路边的那几个点决定。"
+},
+{
+"n": "提升法",
+"en": "Boosting",
+"y": 1995,
+"who": "弗罗因德、夏皮雷",
+"k": "法",
+"g": 18,
+"ph": [
+"boosting",
+"adaboost"
+],
+"cheng": [
+451
+],
+"bo": [],
+"t": "一群只比瞎猜强一点的人，后一个专攻前一个答错的题，凑在一起就成了高手。"
+},
+{
+"n": "LASSO",
+"en": "LASSO",
+"y": 1996,
+"who": "蒂布希拉尼",
+"k": "法",
+"g": 18,
+"ph": [
+"lasso",
+"l1 penalty",
+"l1 regulari*",
+"l1 penalized"
+],
+"cheng": [
+449
+],
+"bo": [
+239
+],
+"t": "把系数的绝对值一起捆紧，绳子一收，没用的直接变成零。估计和挑变量，一步做完。"
+},
+{
+"n": "两种文化",
+"en": "The two cultures",
+"y": 2001,
+"who": "布莱曼",
+"k": "念",
+"g": 18,
+"ph": [
+"two cultures",
+"algorithmic modeling"
+],
+"cheng": [
+459,
+451
+],
+"bo": [
+135
+],
+"t": "一派先假定数据怎样来，一派只管猜得准。布莱曼说统计学家百分之九十八都待在第一派，快把自己饿死了。考克斯和埃弗龙当场反驳。"
+},
+{
+"n": "随机森林",
+"en": "Random forest",
+"y": 2001,
+"who": "布莱曼",
+"k": "法",
+"g": 18,
+"ph": [
+"random forest*"
+],
+"cheng": [
+451,
+432
+],
+"bo": [],
+"t": "种五百棵树，每棵只给看一部分数据、一部分变量，然后投票。不用怎么调就很好用。"
+},
+{
+"n": "SCAD 与神谕性质",
+"en": "SCAD and the oracle property",
+"y": 2001,
+"who": "范剑青、李润泽",
+"k": "法",
+"g": 18,
+"ph": [
+"scad",
+"smoothly clipped",
+"oracle property",
+"nonconcave penal*",
+"adaptive lasso",
+"minimax concave penalty"
+],
+"cheng": [
+457
+],
+"bo": [
+457
+],
+"t": "LASSO 把大的系数也压小了。他们的办法对大的手下留情，像有神谕先告诉你哪些是真的。"
+},
+{
+"n": "梯度提升",
+"en": "Gradient boosting",
+"y": 2001,
+"who": "弗里德曼、陈天奇",
+"k": "法",
+"g": 18,
+"ph": [
+"gradient boosting",
+"gradient boosted",
+"xgboost",
+"lightgbm"
+],
+"cheng": [
+456
+],
+"bo": [],
+"t": "每一棵新树，只学上一轮剩下的误差。表格数据的比赛，十场有七八场是它赢。"
+},
+{
+"n": "主题模型",
+"en": "Topic model",
+"y": 2003,
+"who": "布雷、吴恩达、乔丹",
+"k": "型",
+"g": 18,
+"ph": [
+"latent dirichlet allocation",
+"topic model*"
+],
+"cheng": [
+198,
+50
+],
+"bo": [],
+"t": "一篇文章是几个话题掺起来的，一个话题是一把词。丢给它一百万篇，它自己分出门类。"
+},
+{
+"n": "弹性网",
+"en": "Elastic net",
+"y": 2005,
+"who": "邹晖、哈斯蒂",
+"k": "法",
+"g": 18,
+"ph": [
+"elastic net"
+],
+"cheng": [
+457,
+449
+],
+"bo": [],
+"t": "几个相像的变量，LASSO 随便留一个，它把一家子一起留下。"
+},
+{
+"n": "共形预测",
+"en": "Conformal prediction",
+"y": 2005,
+"who": "沃夫克等",
+"k": "法",
+"g": 18,
+"ph": [
+"conformal predict*",
+"conformal inference"
+],
+"cheng": [
+188,
+429
+],
+"bo": [],
+"t": "不管你的模型是什么，哪怕是黑箱，都能给它套上一个说话算数的区间：说九成，就是九成。"
+},
+{
+"n": "压缩感知",
+"en": "Compressed sensing",
+"y": 2006,
+"who": "坎代斯、龙伯格、陶哲轩、多诺霍",
+"k": "理",
+"g": 18,
+"ph": [
+"compressed sensing",
+"compressive sensing",
+"restricted isometry"
+],
+"cheng": [
+457
+],
+"bo": [],
+"t": "核磁共振只扫一部分，照样还原整张图，因为图里大半是空的。孩子不用憋那么久的气了。"
+},
+{
+"n": "图 LASSO",
+"en": "Graphical lasso",
+"y": 2008,
+"who": "弗里德曼、哈斯蒂、蒂布希拉尼",
+"k": "法",
+"g": 18,
+"ph": [
+"graphical lasso"
+],
+"cheng": [
+268,
+457
+],
+"bo": [],
+"t": "几千个基因，谁和谁直接相连？让多数的线断掉，只留几根。"
+},
+{
+"n": "确定独立筛选",
+"en": "Sure independence screening",
+"y": 2008,
+"who": "范剑青、吕金翅",
+"k": "法",
+"g": 18,
+"ph": [
+"sure independence screening",
+"sure screening",
+"feature screening",
+"variable screening"
+],
+"cheng": [
+460
+],
+"bo": [],
+"t": "一万个变量，先一个个单独看，粗粗筛到几百个，再细算。真的几乎必定留得下。"
+},
+{
+"n": "矩阵补全",
+"en": "Matrix completion",
+"y": 2009,
+"who": "坎代斯、雷希特",
+"k": "理",
+"g": 18,
+"ph": [
+"matrix completion",
+"netflix"
+],
+"cheng": [
+263,
+465
+],
+"bo": [],
+"t": "几十万人给几万部片子打分，九十九个格子是空的。奈飞悬赏一百万美元，看谁填得准。"
+},
+{
+"n": "高维推断",
+"en": "High-dimensional statistics",
+"y": 2006,
+"who": "比尔曼、范德吉尔、范剑青等",
+"k": "理",
+"g": 18,
+"ph": [
+"high dimensional data",
+"high dimensional regression",
+"high dimensional linear",
+"ultrahigh dimensional",
+"ultra high dimensional",
+"high dimensional inference",
+"debiased lasso"
+],
+"cheng": [
+457,
+276
+],
+"bo": [],
+"t": "基因两万个，病人一百个。教科书上的定理，条件一条都不满足。"
+},
+{
+"n": "深度学习",
+"en": "Deep learning",
+"y": 2012,
+"who": "克里热夫斯基、苏茨克维、欣顿",
+"k": "型",
+"g": 18,
+"ph": [
+"deep learning",
+"deep neural network",
+"convolutional neural"
+],
+"cheng": [
+452
+],
+"bo": [],
+"t": "一百二十万张图片，两块游戏显卡，错误率从 26% 掉到 15%。统计学界花了几年才肯相信。"
+},
+{
+"n": "仿冒变量",
+"en": "Knockoffs",
+"y": 2015,
+"who": "巴伯、坎代斯",
+"k": "法",
+"g": 18,
+"ph": [
+"knockoff"
+],
+"cheng": [
+179,
+457
+],
+"bo": [],
+"t": "给每个变量造一个假的替身，一起放进去比。真的比不过自己的替身，就淘汰。"
+},
+{
+"n": "选择之后的推断",
+"en": "Selective inference",
+"y": 2013,
+"who": "伯克、泰勒、蒂布希拉尼",
+"k": "理",
+"g": 18,
+"ph": [
+"selective inference",
+"post selection inference",
+"post selection"
+],
+"cheng": [
+457,
+172
+],
+"bo": [
+239
+],
+"t": "先挑出最好看的，再检验它好不好看，当然好看。要把挑过这件事也算进去。"
+},
+{
+"n": "算法公平",
+"en": "Algorithmic fairness",
+"y": 2016,
+"who": "克莱因伯格、丘德乔娃等",
+"k": "念",
+"g": 18,
+"ph": [
+"algorithmic fairness",
+"fair machine learning",
+"fairness in machine learning",
+"group fairness"
+],
+"cheng": [
+345
+],
+"bo": [],
+"t": "一个给犯人打分的程序，两边都说自己有理。后来证明：两种公平，除非两群人本来一样，否则不能同时满足。"
+},
+{
+"n": "沙普利解释值",
+"en": "SHAP values",
+"y": 2017,
+"who": "伦德伯格、李秀仁",
+"k": "法",
+"g": 18,
+"ph": [
+"shapley additive",
+"shap value",
+"shap",
+"shapley value"
+],
+"cheng": [
+461
+],
+"bo": [],
+"t": "黑箱说你贷不到款。拆开看：收入扣三分，年龄加一分。分账的办法来自合作博弈。"
+},
+{
+"n": "双重下降",
+"en": "Double descent",
+"y": 2019,
+"who": "贝尔金等",
+"k": "理",
+"g": 18,
+"ph": [
+"double descent",
+"benign overfitting",
+"overparameteri*",
+"over parameteri*"
+],
+"cheng": [
+454,
+453
+],
+"bo": [
+453
+],
+"t": "参数多到把每个点都背下来，照理该一败涂地，结果错误率又往下掉了。教科书那条 U 形曲线只画了左半边。"
+},
+{
+"n": "协变量漂移",
+"en": "Covariate shift",
+"y": 2000,
+"who": "下平英寿",
+"k": "念",
+"g": 18,
+"ph": [
+"covariate shift",
+"distribution shift",
+"domain adaptation",
+"transfer learning"
+],
+"cheng": [],
+"bo": [],
+"t": "在甲医院学的，搬到乙医院就不灵了，因为来看病的人不一样。"
+},
+{
+"n": "生成扩散模型",
+"en": "Diffusion models",
+"y": 2015,
+"who": "索尔-迪克斯坦、宋飏、何等",
+"k": "型",
+"g": 18,
+"ph": [
+"denoising diffusion",
+"score based generative",
+"diffusion probabilistic",
+"generative model",
+"generative adversarial"
+],
+"cheng": [
+479,
+478
+],
+"bo": [],
+"t": "往照片里一点点撒沙子，直到全是沙子，再学怎样一粒粒捡回来。学会了，就能从一把沙子里捡出没有存在过的照片。"
+},
+{
+"n": "得分匹配",
+"en": "Score matching",
+"y": 2005,
+"who": "许韦里宁",
+"k": "法",
+"g": 18,
+"ph": [
+"score matching"
+],
+"cheng": [
+137
+],
+"bo": [],
+"t": "概率的总量算不出来？只学它往哪个方向升得快，总量就消掉了。"
+},
+{
+"n": "朗之万动力学",
+"en": "Langevin dynamics",
+"y": 1996,
+"who": "罗伯茨、特威迪",
+"k": "法",
+"g": 18,
+"ph": [
+"langevin"
+],
+"cheng": [
+426,
+31
+],
+"bo": [],
+"t": "顺着坡往上走，每步再随便抖一下。走久了，就是在照那个分布抽样。"
+},
+{
+"n": "大语言模型",
+"en": "Large language model",
+"y": 2017,
+"who": "瓦斯瓦尼等",
+"k": "型",
+"g": 18,
+"ph": [
+"large language model",
+"language model",
+"chatgpt"
+],
+"cheng": [
+32,
+470
+],
+"bo": [],
+"t": "马尔可夫一百多年前数过普希金的字母，猜下一个是元音还是辅音。这是同一件事，只是数的字多了几万亿倍。"
+},
+{
+"n": "预测驱动的推断",
+"en": "Prediction-powered inference",
+"y": 2023,
+"who": "安杰洛普洛斯等",
+"k": "法",
+"g": 18,
+"ph": [
+"prediction powered"
+],
+"cheng": [
+385,
+480
+],
+"bo": [],
+"t": "让模型标一百万条，再请人标一千条。用人标的去算模型偏了多少，两样加起来，省钱，而且不骗人。"
+},
+{
+"n": "韦伯–费希纳定律",
+"en": "Weber–Fechner law",
+"y": 1860,
+"who": "韦伯、费希纳",
+"k": "理",
+"g": 19,
+"ph": [
+"weber fechner",
+"weber law",
+"psychophysic*",
+"just noticeable difference"
+],
+"cheng": [],
+"bo": [],
+"t": "手里一百克，添两克才觉得出；手里一公斤，要添二十克。感觉第一次有了刻度。"
+},
+{
+"n": "因子分析",
+"en": "Factor analysis",
+"y": 1904,
+"who": "斯皮尔曼",
+"k": "法",
+"g": 19,
+"ph": [
+"factor analy*"
+],
+"cheng": [
+230
+],
+"bo": [],
+"t": "法语好的孩子，数学多半也好。他说背后有个看不见的东西，叫 g。"
+},
+{
+"n": "信度",
+"en": "Reliability",
+"y": 1910,
+"who": "斯皮尔曼、布朗",
+"k": "念",
+"g": 19,
+"ph": [
+"spearman brown",
+"test retest",
+"reliability coefficient",
+"interrater reliability",
+"inter rater"
+],
+"cheng": [
+230,
+483
+],
+"bo": [],
+"t": "同一个人考两次，分数一样吗？不一样，就先别谈考的是什么。"
+},
+{
+"n": "智力测验",
+"en": "Intelligence test",
+"y": 1905,
+"who": "比内、西蒙",
+"k": "数",
+"g": 19,
+"ph": [
+"intelligence quotient",
+"intelligence test",
+"iq score",
+"binet"
+],
+"cheng": [],
+"bo": [],
+"t": "法国教育部要找出跟不上班的孩子，好帮他们。比内反复说，它量的不是一个固定的东西。后来的人没听。"
+},
+{
+"n": "比较判断律",
+"en": "Law of comparative judgment",
+"y": 1927,
+"who": "瑟斯顿",
+"k": "型",
+"g": 19,
+"ph": [
+"bradley terry",
+"thurston*",
+"paired comparison",
+"comparative judgment"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "“偷窃有多坏”打不出分，“偷窃和造谣哪个更坏”答得出来。比得够多，自己就排成一把尺。"
+},
+{
+"n": "李克特量表",
+"en": "Likert scale",
+"y": 1932,
+"who": "李克特",
+"k": "法",
+"g": 19,
+"ph": [
+"likert"
+],
+"cheng": [],
+"bo": [],
+"t": "非常同意、同意、不好说、不同意、非常不同意。你这辈子填得最多的统计学发明。"
+},
+{
+"n": "多因素分析与旋转",
+"en": "Factor rotation",
+"y": 1931,
+"who": "瑟斯顿、凯泽",
+"k": "法",
+"g": 19,
+"ph": [
+"varimax",
+"factor rotation",
+"multiple factor analysis",
+"oblique rotation",
+"simple structure"
+],
+"cheng": [
+483
+],
+"bo": [
+483
+],
+"t": "瑟斯顿说不是一个 g，是七种能力。把坐标轴转一转，两种说法都对得上数据。转到哪里算完？没有答案。"
+},
+{
+"n": "四种尺度",
+"en": "Levels of measurement",
+"y": 1946,
+"who": "史蒂文斯",
+"k": "念",
+"g": 19,
+"ph": [
+"ordinal scale",
+"level of measurement",
+"levels of measurement",
+"scale of measurement",
+"ordinal data"
+],
+"cheng": [],
+"bo": [],
+"t": "门牌号不能相加，名次不能取平均。听着有理，可是天天有人这么干，也没出什么大事。"
+},
+{
+"n": "潜类别分析",
+"en": "Latent class analysis",
+"y": 1950,
+"who": "拉扎斯菲尔德",
+"k": "型",
+"g": 19,
+"ph": [
+"latent class",
+"latent profile"
+],
+"cheng": [
+50,
+483
+],
+"bo": [],
+"t": "问卷后面藏着几种人？他们自己也不知道自己是哪一种。"
+},
+{
+"n": "克龙巴赫 α",
+"en": "Cronbach's alpha",
+"y": 1951,
+"who": "克龙巴赫",
+"k": "法",
+"g": 19,
+"ph": [
+"cronbach alpha",
+"coefficient alpha",
+"internal consistency"
+],
+"cheng": [
+484
+],
+"bo": [],
+"t": "一份问卷里的题是不是在问同一件事？几十万篇论文报过它。本人晚年说，它不怎么适合当信度用。"
+},
+{
+"n": "构念效度",
+"en": "Construct validity",
+"y": 1955,
+"who": "克龙巴赫、米尔",
+"k": "念",
+"g": 19,
+"ph": [
+"construct validity",
+"convergent validity",
+"discriminant validity"
+],
+"cheng": [
+484
+],
+"bo": [],
+"t": "你说你量的是焦虑，凭什么？没有原物可比，只能看它跟别的东西的关系对不对。"
+},
+{
+"n": "科恩 κ",
+"en": "Cohen's kappa",
+"y": 1960,
+"who": "科恩",
+"k": "法",
+"g": 19,
+"ph": [
+"cohen kappa",
+"kappa coefficient",
+"weighted kappa",
+"kappa statistic",
+"interrater agreement",
+"inter rater agreement"
+],
+"cheng": [
+484
+],
+"bo": [],
+"t": "两位医生看片子，八成说法一样。可是瞎猜也能碰上六成，要先扣掉。"
+},
+{
+"n": "拉希模型",
+"en": "Rasch model",
+"y": 1960,
+"who": "拉希",
+"k": "型",
+"g": 19,
+"ph": [
+"rasch"
+],
+"cheng": [
+238
+],
+"bo": [],
+"t": "人有本事，题有难度，两样摆在同一把尺子上。谁考都一样难，才算好题。"
+},
+{
+"n": "概化理论",
+"en": "Generalizability theory",
+"y": 1963,
+"who": "克龙巴赫等",
+"k": "理",
+"g": 19,
+"ph": [
+"generalizability theory"
+],
+"cheng": [
+484,
+210
+],
+"bo": [],
+"t": "分数晃动，多少怪题目，多少怪阅卷老师，多少怪那天肚子疼？"
+},
+{
+"n": "项目反应理论",
+"en": "Item response theory",
+"y": 1968,
+"who": "洛德、伯恩鲍姆",
+"k": "型",
+"g": 19,
+"ph": [
+"item response"
+],
+"cheng": [
+494
+],
+"bo": [],
+"t": "每道题有一条曲线：本事多大的人，有几成机会答对。托福、GRE 都靠它算分。"
+},
+{
+"n": "结构方程模型",
+"en": "Structural equation model",
+"y": 1970,
+"who": "约雷斯科格",
+"k": "型",
+"g": 19,
+"ph": [
+"structural equation"
+],
+"cheng": [
+483,
+372
+],
+"bo": [],
+"t": "看不见的焦虑影响看不见的成绩，各用几道题去够它们。画一张满是圈和箭头的图。"
+},
+{
+"n": "验证性因子分析",
+"en": "Confirmatory factor analysis",
+"y": 1969,
+"who": "约雷斯科格",
+"k": "法",
+"g": 19,
+"ph": [
+"confirmatory factor"
+],
+"cheng": [
+483
+],
+"bo": [],
+"t": "不再由着数据自己冒出因子。先说好哪几题归哪一个，再看对不对得上。"
+},
+{
+"n": "自适应测验",
+"en": "Adaptive testing",
+"y": 1971,
+"who": "洛德、韦斯",
+"k": "法",
+"g": 19,
+"ph": [
+"adaptive test*",
+"computerized adaptive"
+],
+"cheng": [
+496
+],
+"bo": [],
+"t": "答对了给难的，答错了给容易的。二十题抵得上六十题。"
+},
+{
+"n": "测验等值",
+"en": "Test equating",
+"y": 1971,
+"who": "安戈夫",
+"k": "法",
+"g": 19,
+"ph": [
+"test equating",
+"equating",
+"test score linking"
+],
+"cheng": [
+496
+],
+"bo": [],
+"t": "今年的卷子难，去年的卷子容易，考 600 分的人，本事一样吗？"
+},
+{
+"n": "埃洛等级分",
+"en": "Elo rating",
+"y": 1960,
+"who": "埃洛",
+"k": "型",
+"g": 19,
+"ph": [
+"elo rating"
+],
+"cheng": [
+486
+],
+"bo": [],
+"t": "赢了强的多加分，赢了弱的少加分。从国际象棋到交友软件，再到给 AI 模型排名。"
+},
+{
+"n": "弗林效应",
+"en": "Flynn effect",
+"y": 1984,
+"who": "弗林",
+"k": "数",
+"g": 19,
+"ph": [
+"flynn effect"
+],
+"cheng": [
+485
+],
+"bo": [],
+"t": "一代人比一代人聪明？照今天的标准，曾祖父那辈平均只有七十来分。变的多半不是脑子，是学会了抽象地想事。"
+},
+{
+"n": "认知诊断模型",
+"en": "Cognitive diagnosis model",
+"y": 2001,
+"who": "容克、谢茨马",
+"k": "型",
+"g": 19,
+"ph": [
+"cognitive diagnos*",
+"dina model",
+"diagnostic classification"
+],
+"cheng": [
+490,
+496
+],
+"bo": [],
+"t": "别只给一个 72 分。告诉他：分数会通分，不会约分。"
+},
+{
+"n": "增值评价",
+"en": "Value-added model",
+"y": 1994,
+"who": "桑德斯",
+"k": "型",
+"g": 19,
+"ph": [
+"value added model*",
+"value added estimat*",
+"teacher value added"
+],
+"cheng": [
+237
+],
+"bo": [],
+"t": "好老师不是班上分数高，是分数长得多。美国有的州拿它定去留，统计学会出来劝过。"
+},
+{
+"n": "控制图",
+"en": "Control chart",
+"y": 1924,
+"who": "休哈特",
+"k": "图",
+"g": 20,
+"ph": [
+"control chart",
+"statistical process control",
+"shewhart"
+],
+"cheng": [
+4
+],
+"bo": [],
+"t": "一张便条，一页纸，画了三条线。点落在线里是天生的晃动，别去管它；落到线外，才去找毛病。"
+},
+{
+"n": "抽样检验",
+"en": "Acceptance sampling",
+"y": 1929,
+"who": "道奇、罗米格",
+"k": "法",
+"g": 20,
+"ph": [
+"acceptance sampling",
+"sampling plan"
+],
+"cheng": [
+507
+],
+"bo": [],
+"t": "一箱灯泡，总不能一个个点到坏。抽几个，坏了几个就整箱退回？"
+},
+{
+"n": "二项的道理",
+"en": "Binomial distribution",
+"y": 1713,
+"who": "雅各布·伯努利",
+"k": "型",
+"g": 20,
+"ph": [
+"binomial distribution",
+"binomial proportion",
+"binomial"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "同样的事做许多次，每次只有成和不成。最简单的随机，后面一大半的检验都站在它上头。"
+},
+{
+"n": "战时质量标准",
+"en": "Wartime quality control",
+"y": 1941,
+"who": "美国标准协会",
+"k": "具",
+"g": 20,
+"ph": [
+"statistical quality control"
+],
+"cheng": [
+505,
+506
+],
+"bo": [],
+"t": "三万多名工程师和工头上了八天的课，学画控制图。教材战时管控，战后送到了日本。"
+},
+{
+"n": "德国坦克问题",
+"en": "German tank problem",
+"y": 1943,
+"who": "盟军经济战情处",
+"k": "法",
+"g": 20,
+"ph": [
+"german tank"
+],
+"cheng": [
+135
+],
+"bo": [],
+"t": "抄下缴获坦克上的编号，猜一个月造了多少辆。情报员说一千四，统计员说二百四十六，战后翻德国人的账本：二百四十五。"
+},
+{
+"n": "戴明在日本",
+"en": "Deming in Japan",
+"y": 1950,
+"who": "戴明",
+"k": "念",
+"g": 20,
+"ph": [
+"deming",
+"total quality"
+],
+"cheng": [
+508
+],
+"bo": [],
+"t": "他在箱根给日本的大老板们讲了一天课：别靠检验，把过程管住。三十年后美国人问，日本车为什么不坏？"
+},
+{
+"n": "帕累托图",
+"en": "Pareto chart",
+"y": 1951,
+"who": "朱兰",
+"k": "图",
+"g": 20,
+"ph": [
+"pareto chart",
+"pareto principle",
+"pareto diagram"
+],
+"cheng": [
+52,
+505
+],
+"bo": [],
+"t": "毛病有几十种，其中两三种占了八成。先修那两三种。"
+},
+{
+"n": "指数寿命",
+"en": "Life testing",
+"y": 1953,
+"who": "爱泼斯坦、索贝尔",
+"k": "型",
+"g": 20,
+"ph": [
+"life test*",
+"exponential life",
+"failure time data",
+"lifetime data",
+"lifetime distribution"
+],
+"cheng": [
+29
+],
+"bo": [],
+"t": "用过的灯泡和新的一样好，因为坏不坏全凭运气。电子管真有点像这样，人不像。"
+},
+{
+"n": "累积和图",
+"en": "CUSUM",
+"y": 1954,
+"who": "佩奇",
+"k": "图",
+"g": 20,
+"ph": [
+"cusum",
+"cumulative sum"
+],
+"cheng": [
+505,
+170
+],
+"bo": [],
+"t": "偏了一点点，单看哪天都不显眼，一天天加起来就藏不住了。"
+},
+{
+"n": "指数加权移动平均图",
+"en": "EWMA chart",
+"y": 1959,
+"who": "罗伯茨",
+"k": "图",
+"g": 20,
+"ph": [
+"ewma",
+"exponentially weighted moving average"
+],
+"cheng": [
+505,
+285
+],
+"bo": [],
+"t": "越久的越不算数，用来抓那种慢慢走偏的毛病。"
+},
+{
+"n": "田口方法",
+"en": "Taguchi method",
+"y": 1960,
+"who": "田口玄一",
+"k": "法",
+"g": 20,
+"ph": [
+"taguchi",
+"robust parameter design"
+],
+"cheng": [
+219
+],
+"bo": [],
+"t": "瓷砖烧出来大小不一，因为窑里有冷有热。与其改窑，不如改配方，让它冷热都不怕。统计学家嫌他算得糙，工厂照用。"
+},
+{
+"n": "加速寿命试验",
+"en": "Accelerated life testing",
+"y": 1970,
+"who": "纳尔逊",
+"k": "法",
+"g": 20,
+"ph": [
+"accelerated life",
+"accelerated test",
+"accelerated degradation"
+],
+"cheng": [
+60
+],
+"bo": [],
+"t": "要保证用十年，不能等十年。加热、加压、加电，让它三个月老死，再推回去。"
+},
+{
+"n": "过程能力指数",
+"en": "Process capability index",
+"y": 1974,
+"who": "朱兰、凯恩",
+"k": "法",
+"g": 20,
+"ph": [
+"process capability",
+"capability ind*",
+"cpk"
+],
+"cheng": [
+505
+],
+"bo": [],
+"t": "机器晃的宽窄，和图纸许可的宽窄，比一比。一个数就交差，所以人人爱用。"
+},
+{
+"n": "多元控制图",
+"en": "Multivariate control chart",
+"y": 1947,
+"who": "霍特林",
+"k": "图",
+"g": 20,
+"ph": [
+"multivariate control chart",
+"multivariate process"
+],
+"cheng": [
+505,
+258
+],
+"bo": [],
+"t": "轰炸瞄准器有十几个尺寸，个个合格，合在一起却不对劲。"
+},
+{
+"n": "六西格玛",
+"en": "Six Sigma",
+"y": 1986,
+"who": "史密斯",
+"k": "念",
+"g": 20,
+"ph": [
+"six sigma"
+],
+"cheng": [
+517
+],
+"bo": [],
+"t": "百万次里只许错三四次。严格照正态算，那其实是四点五个西格玛。"
+},
+{
+"n": "挑战者号的 O 形圈",
+"en": "Challenger O-rings",
+"y": 1986,
+"who": "达拉尔等",
+"k": "数",
+"g": 20,
+"ph": [
+"space shuttle challenger",
+"challenger disaster",
+"challenger accident",
+"challenger o ring"
+],
+"cheng": [
+238
+],
+"bo": [],
+"t": "发射前夜，工程师们看温度和漏气的图，只画了漏过的那七次，看不出名堂。把没漏的十六次添上去，谁都看得出来：天冷不能飞。"
+},
+{
+"n": "退化模型",
+"en": "Degradation model",
+"y": 1993,
+"who": "卢、米克",
+"k": "型",
+"g": 20,
+"ph": [
+"degradation model",
+"degradation data",
+"degradation process",
+"wiener process degradation"
+],
+"cheng": [
+516,
+31
+],
+"bo": [],
+"t": "不等它坏，看它一天天怎么旧下去。"
+},
+{
+"n": "轮廓监控",
+"en": "Profile monitoring",
+"y": 2004,
+"who": "伍德尔等",
+"k": "法",
+"g": 20,
+"ph": [
+"profile monitoring"
+],
+"cheng": [
+518,
+232
+],
+"bo": [],
+"t": "要管住的不是一个数，是一整条曲线。"
+},
+{
+"n": "测量系统分析",
+"en": "Gauge R&R",
+"y": 1960,
+"who": "美国汽车业",
+"k": "法",
+"g": 20,
+"ph": [
+"gauge repeatability",
+"gage repeatability",
+"gauge r r",
+"gage r r",
+"measurement system analysis",
+"repeatability and reproducibility"
+],
+"cheng": [
+210,
+505
+],
+"bo": [],
+"t": "零件不合格，先问问卡尺合不合格。"
+},
+{
+"n": "应力强度模型",
+"en": "Stress–strength model",
+"y": 1956,
+"who": "伯恩鲍姆",
+"k": "型",
+"g": 20,
+"ph": [
+"stress strength",
+"reliability estimat*",
+"system reliability"
+],
+"cheng": [
+401,
+60
+],
+"bo": [],
+"t": "力气比担子大的机会有多少？"
+},
+{
+"n": "优生学",
+"en": "Eugenics",
+"y": 1883,
+"who": "高尔顿",
+"k": "谬",
+"g": 21,
+"ph": [
+"eugenic*"
+],
+"cheng": [
+105
+],
+"bo": [],
+"t": "高尔顿、皮尔逊、费希尔，现代统计学的三位祖师都信它。相关、回归、方差分析，最初有一半是为了证明谁的血统更好。这笔账该记着。"
+},
+{
+"n": "双生子",
+"en": "Twin study",
+"y": 1875,
+"who": "高尔顿",
+"k": "法",
+"g": 21,
+"ph": [
+"twin study",
+"twin studies",
+"twin data",
+"monozygotic"
+],
+"cheng": [],
+"bo": [],
+"t": "同卵的一模一样，异卵的只像一半。两种双胞胎一比，先天后天就能拆开，至少看上去能。"
+},
+{
+"n": "哈迪–温伯格定律",
+"en": "Hardy–Weinberg law",
+"y": 1908,
+"who": "哈迪、温伯格",
+"k": "理",
+"g": 21,
+"ph": [
+"hardy weinberg"
+],
+"cheng": [
+1
+],
+"bo": [],
+"t": "显性的不会越来越多，比例一代就定下来，然后不动。哈迪一辈子以研究没用的数学为荣，偏偏这条到处用。"
+},
+{
+"n": "亲属之间的相关",
+"en": "Variance components in genetics",
+"y": 1918,
+"who": "费希尔",
+"k": "理",
+"g": 21,
+"ph": [
+"heritability",
+"variance component",
+"genetic variance",
+"genetic correlation"
+],
+"cheng": [
+230
+],
+"bo": [],
+"t": "孟德尔说一颗颗的，皮尔逊说连绵一片的，吵了十几年。费希尔算出：许多颗小的加在一起，就是连绵一片。“方差”这个词从这篇来。"
+},
+{
+"n": "孟德尔的数据太好",
+"en": "Too good to be true",
+"y": 1936,
+"who": "费希尔",
+"k": "谬",
+"g": 21,
+"ph": [
+"mendel data",
+"mendel experiment",
+"mendel pea",
+"fabricated data",
+"data fabrication"
+],
+"cheng": [
+158
+],
+"bo": [],
+"t": "孟德尔的豌豆数，和理论贴得太近了，近得靠运气只有几万分之一。费希尔猜是助手知道他想要什么。"
+},
+{
+"n": "连锁分析",
+"en": "Linkage analysis",
+"y": 1955,
+"who": "莫顿",
+"k": "法",
+"g": 21,
+"ph": [
+"lod score",
+"linkage analysis",
+"genetic linkage"
+],
+"cheng": [
+168,
+170
+],
+"bo": [],
+"t": "病和哪段染色体总是一起传下来？一家不够，加一家，加到一千比一为止。"
+},
+{
+"n": "育种值",
+"en": "Breeding value (BLUP)",
+"y": 1950,
+"who": "亨德森",
+"k": "法",
+"g": 21,
+"ph": [
+"blup",
+"best linear unbiased predict*",
+"breeding value",
+"genomic selection",
+"genomic prediction"
+],
+"cheng": [
+237,
+528
+],
+"bo": [],
+"t": "公牛不产奶，怎么知道它的女儿能产多少？看它一家子。奶牛的产量半个世纪翻了一番多，一半是这么算出来的。"
+},
+{
+"n": "系统发育似然",
+"en": "Phylogenetic likelihood",
+"y": 1981,
+"who": "费尔森斯坦",
+"k": "法",
+"g": 21,
+"ph": [
+"maximum likelihood phylogen*",
+"phylogenetic tree",
+"phylogenetic inference"
+],
+"cheng": [
+135,
+32
+],
+"bo": [],
+"t": "哪一棵进化树，最能让今天这些 DNA 显得不稀奇？"
+},
+{
+"n": "溯祖理论",
+"en": "Coalescent",
+"y": 1982,
+"who": "金曼",
+"k": "理",
+"g": 21,
+"ph": [
+"coalescent"
+],
+"cheng": [
+34
+],
+"bo": [],
+"t": "别从祖先往下看，从今天往回倒：你和我往上数，在哪一代碰到同一个人？"
+},
+{
+"n": "数量性状定位",
+"en": "QTL mapping",
+"y": 1989,
+"who": "兰德、博特斯坦",
+"k": "法",
+"g": 21,
+"ph": [
+"quantitative trait lo*",
+"qtl"
+],
+"cheng": [
+530,
+431
+],
+"bo": [],
+"t": "番茄的甜度由哪几段管？一段一段地试，哪里冒尖就在哪里。"
+},
+{
+"n": "序列比对的显著性",
+"en": "Alignment statistics",
+"y": 1990,
+"who": "卡林、阿特舒尔",
+"k": "理",
+"g": 21,
+"ph": [
+"blast search",
+"sequence alignment",
+"local alignment"
+],
+"cheng": [
+311
+],
+"bo": [],
+"t": "两段 DNA 这么像，是亲戚还是碰巧？在几十亿个字母里找最像的，碰巧也会很像，那是极值的事。"
+},
+{
+"n": "传递不平衡检验",
+"en": "Transmission disequilibrium test",
+"y": 1993,
+"who": "斯皮尔曼等",
+"k": "法",
+"g": 21,
+"ph": [
+"transmission disequilibrium",
+"family based association"
+],
+"cheng": [
+209
+],
+"bo": [],
+"t": "父母各有两份，传给病孩子的是哪一份？没传下去的那份，正好是最公道的对照。"
+},
+{
+"n": "隐马尔可夫找基因",
+"en": "Gene finding",
+"y": 1994,
+"who": "克罗格、伯奇",
+"k": "型",
+"g": 21,
+"ph": [
+"gene finding",
+"hidden markov model for",
+"profile hidden markov",
+"gene prediction"
+],
+"cheng": [
+43
+],
+"bo": [],
+"t": "三十亿个字母里没有标点，哪里开头，哪里结束？"
+},
+{
+"n": "微阵列",
+"en": "Microarray analysis",
+"y": 2001,
+"who": "埃弗龙、图舍、史密斯",
+"k": "法",
+"g": 21,
+"ph": [
+"microarray*",
+"differential expression",
+"differentially expressed",
+"gene expression data"
+],
+"cheng": [
+179,
+194
+],
+"bo": [],
+"t": "一万个基因，每组三个样本。方差估不准，就让一万个基因互相借。统计学家头一回被生物学家追着跑。"
+},
+{
+"n": "群体结构",
+"en": "Population stratification",
+"y": 2006,
+"who": "普里查德、普赖斯",
+"k": "法",
+"g": 21,
+"ph": [
+"population stratification",
+"population structure",
+"genomic control",
+"ancestry inference"
+],
+"cheng": [
+256,
+378
+],
+"bo": [],
+"t": "用筷子的“基因”找到了，其实只是亚洲人多。把基因的前两个主成分画出来，竟是一张欧洲地图。"
+},
+{
+"n": "全基因组关联",
+"en": "Genome-wide association",
+"y": 2007,
+"who": "威康信托病例对照协作组",
+"k": "法",
+"g": 21,
+"ph": [
+"genome wide association",
+"gwas"
+],
+"cheng": [
+172,
+539,
+348
+],
+"bo": [],
+"t": "把一百万个位点一个个比过去。门槛定在一亿分之五，从前那些“找到了某某基因”，十有八九过不了。"
+},
+{
+"n": "基因集富集",
+"en": "Gene set enrichment",
+"y": 2005,
+"who": "苏布拉马尼安等",
+"k": "法",
+"g": 21,
+"ph": [
+"gene set enrichment",
+"gene set analysis",
+"pathway analysis"
+],
+"cheng": [
+429,
+538
+],
+"bo": [],
+"t": "单看哪个基因都不显著，一条通路上的二十个却都往一边歪。"
+},
+{
+"n": "批次效应",
+"en": "Batch effects",
+"y": 2007,
+"who": "约翰逊、李、拉宾诺维奇",
+"k": "谬",
+"g": 21,
+"ph": [
+"batch effect"
+],
+"cheng": [
+538,
+211
+],
+"bo": [],
+"t": "星期一测的都是病人，星期四测的都是健康人。查出来的几千个差别，是星期一和星期四的差别。"
+},
+{
+"n": "缺失的遗传率",
+"en": "Missing heritability",
+"y": 2009,
+"who": "马诺里奥等",
+"k": "谬",
+"g": 21,
+"ph": [
+"missing heritability"
+],
+"cheng": [
+540,
+528
+],
+"bo": [],
+"t": "身高八成靠遗传，找到的基因加起来只解释得了百分之五。剩下的藏在成千上万个小得看不见的地方。"
+},
+{
+"n": "多基因评分",
+"en": "Polygenic score",
+"y": 2009,
+"who": "珀塞尔等",
+"k": "法",
+"g": 21,
+"ph": [
+"polygenic risk",
+"polygenic score*"
+],
+"cheng": [
+540,
+449
+],
+"bo": [],
+"t": "一百万个小小的加分减分，合成一个数。对欧洲人算得还准，换到非洲就不灵。"
+},
+{
+"n": "RNA 测序计数模型",
+"en": "RNA-seq count models",
+"y": 2010,
+"who": "鲁滨逊、安德斯、胡贝尔",
+"k": "型",
+"g": 21,
+"ph": [
+"rna seq",
+"rna sequencing",
+"deseq",
+"edger"
+],
+"cheng": [
+56,
+538
+],
+"bo": [],
+"t": "数到的是片段，一个一个的，又比泊松散得开。绕了一圈，用的还是军火厂女工那条曲线。"
+},
+{
+"n": "单细胞统计",
+"en": "Single-cell statistics",
+"y": 2015,
+"who": "众人",
+"k": "型",
+"g": 21,
+"ph": [
+"single cell rna",
+"scrna seq",
+"single cell transcriptom*"
+],
+"cheng": [
+545,
+65
+],
+"bo": [],
+"t": "一次测十万个细胞，每个细胞九成的格子是零。是真的没有，还是没捞着？"
+},
+{
+"n": "计量经济学会",
+"en": "Econometric Society",
+"y": 1930,
+"who": "弗里希、费雪",
+"k": "具",
+"g": 22,
+"ph": [
+"econometric*"
+],
+"cheng": [
+232
+],
+"bo": [],
+"t": "经济理论、统计、数学，三样要一起上。这个词是弗里希起的，“随机对照”之前，他们靠方程。"
+},
+{
+"n": "识别问题",
+"en": "Identification",
+"y": 1927,
+"who": "沃金、库普曼斯",
+"k": "念",
+"g": 22,
+"ph": [
+"identification problem",
+"identifiability",
+"partial identification",
+"partially identified",
+"nonidentifiab*",
+"unidentifiab*"
+],
+"cheng": [],
+"bo": [],
+"t": "价格和销量的一团点，画出来的那条线，是需求还是供给？可能都不是。数据再多也没用。"
+},
+{
+"n": "联立方程模型",
+"en": "Simultaneous equations",
+"y": 1943,
+"who": "哈维尔莫、考尔斯委员会",
+"k": "型",
+"g": 22,
+"ph": [
+"simultaneous equation*"
+],
+"cheng": [
+548,
+135
+],
+"bo": [
+232
+],
+"t": "收入决定消费，消费又变成收入。一条一条地回归，全是偏的。"
+},
+{
+"n": "托宾模型",
+"en": "Tobit model",
+"y": 1958,
+"who": "托宾",
+"k": "型",
+"g": 22,
+"ph": [
+"tobit"
+],
+"cheng": [
+234,
+324
+],
+"bo": [],
+"t": "多数家庭今年没买车，花的钱是零。零不是“少”，是没有到要买的地步。"
+},
+{
+"n": "设计效应与聚类误差",
+"en": "Clustered standard errors",
+"y": 1986,
+"who": "莫尔顿、梁赓义",
+"k": "法",
+"g": 22,
+"ph": [
+"clustered standard error",
+"cluster robust",
+"clustered data",
+"clustered error*"
+],
+"cheng": [
+244,
+119
+],
+"bo": [],
+"t": "全省同一个政策，一百万人的数据，其实只有三十一个样本。"
+},
+{
+"n": "离散选择模型",
+"en": "Discrete choice",
+"y": 1974,
+"who": "麦克法登",
+"k": "型",
+"g": 22,
+"ph": [
+"discrete choice",
+"multinomial logit",
+"conditional logit",
+"mixed logit"
+],
+"cheng": [
+238
+],
+"bo": [],
+"t": "坐车、开车还是走路？旧金山要修地铁，官方估 15% 的人会坐，他说 6.3%。开通以后，6.2%。"
+},
+{
+"n": "卢卡斯批判",
+"en": "Lucas critique",
+"y": 1976,
+"who": "卢卡斯",
+"k": "念",
+"g": 22,
+"ph": [
+"lucas critique"
+],
+"cheng": [
+549
+],
+"bo": [
+549
+],
+"t": "政策一变，人就改了打算，用老数据估的系数也跟着变。拿它来试算新政策，试的是空气。"
+},
+{
+"n": "随机前沿",
+"en": "Stochastic frontier",
+"y": 1977,
+"who": "艾格纳、洛弗尔、施密特",
+"k": "型",
+"g": 22,
+"ph": [
+"stochastic frontier",
+"technical efficiency"
+],
+"cheng": [],
+"bo": [],
+"t": "农场产量低，几分是运气，几分是懒？"
+},
+{
+"n": "面板数据",
+"en": "Panel data",
+"y": 1978,
+"who": "芒德拉克、豪斯曼",
+"k": "型",
+"g": 22,
+"ph": [
+"panel data",
+"fixed effects model",
+"hausman test",
+"individual effects",
+"fixed effects regression"
+],
+"cheng": [
+237,
+232
+],
+"bo": [],
+"t": "同一个人自己跟自己比，天生的聪明和懒就都消掉了。"
+},
+{
+"n": "样本选择模型",
+"en": "Sample selection",
+"y": 1979,
+"who": "赫克曼",
+"k": "型",
+"g": 22,
+"ph": [
+"sample selection",
+"heckman",
+"selection model"
+],
+"cheng": [
+550,
+234
+],
+"bo": [],
+"t": "只看得见上班的女人挣多少。不上班的，多半是因为给她的工钱太低。"
+},
+{
+"n": "广义矩方法",
+"en": "Generalized method of moments",
+"y": 1982,
+"who": "汉森",
+"k": "法",
+"g": 22,
+"ph": [
+"generalized method of moments",
+"generalised method of moments",
+"moment condition"
+],
+"cheng": [
+134,
+374
+],
+"bo": [],
+"t": "不必写出全部的分布，只要理论告诉你几样东西平均应该是零。"
+},
+{
+"n": "两重差分",
+"en": "Difference-in-differences",
+"y": 1994,
+"who": "斯诺、卡德、克鲁格",
+"k": "法",
+"g": 22,
+"ph": [
+"difference in difference*",
+"differences in differences",
+"event study"
+],
+"cheng": [
+559,
+555
+],
+"bo": [],
+"t": "新泽西涨了最低工资，隔河的宾州没涨。两州的快餐店前后各数一遍，差里再减一次差：雇的人没有变少。"
+},
+{
+"n": "自然实验",
+"en": "Natural experiment",
+"y": 1990,
+"who": "安格里斯特",
+"k": "法",
+"g": 22,
+"ph": [
+"natural experiment",
+"quasi experiment*"
+],
+"cheng": [
+374,
+209,
+560
+],
+"bo": [],
+"t": "越战征兵按生日抽签。老天爷替你做了实验，就看你认不认得出来。"
+},
+{
+"n": "断点回归",
+"en": "Regression discontinuity",
+"y": 1960,
+"who": "西斯尔思韦特、坎贝尔",
+"k": "法",
+"g": 22,
+"ph": [
+"regression discontinuity"
+],
+"cheng": [
+232
+],
+"bo": [],
+"t": "考 60 分的拿到奖学金，59 分的没有。这一分之差的两拨人，本来差不多。"
+},
+{
+"n": "弱工具变量",
+"en": "Weak instruments",
+"y": 1997,
+"who": "斯泰格、斯托克",
+"k": "谬",
+"g": 22,
+"ph": [
+"weak instrument",
+"weak identification",
+"many instruments"
+],
+"cheng": [
+374
+],
+"bo": [],
+"t": "拿出生的季度当工具，三十多万人的数据。有人把季度换成瞎编的，算出来一样漂亮。"
+},
+{
+"n": "合成控制法",
+"en": "Synthetic control",
+"y": 2003,
+"who": "阿巴迪、加德亚萨瓦尔",
+"k": "法",
+"g": 22,
+"ph": [
+"synthetic control"
+],
+"cheng": [
+558
+],
+"bo": [],
+"t": "加州禁烟，拿哪个州来比？哪个都不像。那就掺一个：几分犹他，几分内华达，几分科罗拉多。"
+},
+{
+"n": "实地随机实验",
+"en": "Randomized field experiments",
+"y": 2003,
+"who": "班纳吉、迪弗洛、克雷默",
+"k": "法",
+"g": 22,
+"ph": [
+"field experiment",
+"randomized evaluation",
+"randomised evaluation"
+],
+"cheng": [
+346
+],
+"bo": [],
+"t": "印度的村子里，打疫苗送一袋扁豆，来的人多出好几倍。经济学家也下田抽签了。"
+},
+{
+"n": "可信性革命",
+"en": "Credibility revolution",
+"y": 2010,
+"who": "安格里斯特、皮施克",
+"k": "念",
+"g": 22,
+"ph": [
+"credibility revolution",
+"mostly harmless"
+],
+"cheng": [
+560,
+558,
+559,
+563
+],
+"bo": [
+549
+],
+"t": "别再给我看一整套方程，先告诉我，你的数据凭什么像一场实验。"
+},
+{
+"n": "交错两重差分",
+"en": "Staggered difference-in-differences",
+"y": 2021,
+"who": "古德曼-贝肯、卡拉韦等",
+"k": "谬",
+"g": 22,
+"ph": [
+"staggered adoption",
+"staggered treatment",
+"two way fixed effect",
+"twoway fixed effect",
+"parallel trends"
+],
+"cheng": [
+558
+],
+"bo": [
+558
+],
+"t": "各地先后上马一项政策，大家照老办法算了二十年。拆开一看，早上马的被拿去给晚上马的当对照，正负号都可能反过来。"
+},
+{
+"n": "面板单位根",
+"en": "Panel unit roots",
+"y": 1992,
+"who": "莱文、林、佩萨兰",
+"k": "法",
+"g": 22,
+"ph": [
+"panel unit root",
+"panel cointegration",
+"cross sectional dependence",
+"interactive fixed effect",
+"factor model"
+],
+"cheng": [
+295,
+555
+],
+"bo": [],
+"t": "一国六十年的数据太短，那就三十国一起看。"
+}
+]
+}

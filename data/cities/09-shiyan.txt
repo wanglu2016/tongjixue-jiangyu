@@ -1,0 +1,21 @@
+洛桑的百年麦田|Broadbalk experiment|1843|劳斯、吉尔伯特|数|broadbalk;rothamsted|||英国洛桑，一块麦地分成几条，每条施不同的肥，年年种，年年称，到今天没停过。六十多年攒下的数，后来等来了费希尔。
+随机化|Randomization|1925|皮尔斯、费希尔|法|randomization;randomisation;randomized experiment;randomised experiment;random assignment;random allocation|潜在结果||哪块地施哪种肥，抽签来定。你想得到的、想不到的差别，一起交给签筒去摊平。
+方差分析|Analysis of variance|1918|费希尔|法|analysis of variance;anova;manova|最小二乘法||一堆数为什么有高有低？多少因为品种，多少因为地块，剩多少说不清。把“散”拆成一份一份的账。
+随机区组|Randomized blocks|1925|费希尔|法|randomized block;randomised block;blocking factor;block design|随机化,方差分析||地有肥瘦，先切成几块，每块里各种品种都种一份，自己跟自己比。
+拉丁方|Latin square|1925|欧拉、费希尔|法|latin square|随机区组||每行每列，每种都恰好出现一次。欧拉拿它做消遣，费希尔把它搬到土豆地里。
+析因设计|Factorial design|1926|费希尔、耶茨|法|factorial design;factorial experiment;full factorial|方差分析||老师教的是一次只变一样。费希尔说不对：自然喜欢一次被问好几个问题，几样一起变，才看得见它们互相帮忙还是互相拆台。
+协方差分析|Analysis of covariance|1932|费希尔|法|analysis of covariance;ancova|方差分析,最小二乘法||猪开头就有胖有瘦，先把这一截扣掉，再比饲料。
+裂区设计|Split-plot design|1935|耶茨|法|split plot|析因设计||犁地只能大块大块地犁，撒种可以小块小块地撒。大块里套小块，误差要分两笔记。
+女士品茶|Lady tasting tea|1935|费希尔|数|lady tasting tea;tea tasting|随机化||一位女士说，先放奶还是先放茶，她尝得出。八杯茶，打乱了端上来。《实验设计》这本书从这杯茶讲起。
+平衡不完全区组|Balanced incomplete block|1936|耶茨|法|incomplete block|随机区组||一个评委一次最多尝四种酒，酒有十三种。怎样排，能让每两种都碰面同样多次？
+部分析因设计|Fractional factorial|1945|芬尼|法|fractional factorial;fractional replication;screening design|析因设计||七个因素全试一遍要 128 次。挑出八次来，也能看出个大概。
+正交表|Orthogonal array|1947|拉奥|法|orthogonal array|拉丁方,部分析因设计||一张排好的表，任挑两列，各种搭配都一样多。工厂照着做就行，不必懂为什么。
+响应面法|Response surface methodology|1951|博克斯、威尔逊|法|response surface|析因设计||化工厂里找最好的温度和压力，像在大雾里爬山：先做几次试出坡向，走一段，再试。
+最优设计|Optimal design|1959|基弗|理|optimal design;d optimal;optimum design;optimality criteri*|费希尔信息||既然知道要估什么，就能算出数据该在哪里取。宣读论文那天，台下吵成一团。
+交叉设计|Crossover trial|1949|威廉斯|法|crossover design;crossover trial;cross over trial;cross over design;crossover study|拉丁方||同一个人，先吃甲药再吃乙药，另一半人倒过来。自己做自己的对照，只怕前一种药劲还没过。
+多臂老虎机|Multi-armed bandit|1933|汤普森、罗宾斯|型|multi armed bandit;thompson sampling;bandit problem;contextual bandit;adaptive randomi*|期望||几台老虎机，不知道哪台吐钱多。试得太少会错过好的，试得太多又白扔钱。
+霍桑效应|Hawthorne effect|1939|梅奥、罗特利斯伯格|谬|hawthorne effect|||工厂把灯调亮，女工干得更快；调暗，也更快。因为有人在看着她们。后来重查原始数据，效应其实没那么分明。
+计算机试验|Computer experiments|1989|萨克斯等|法|computer experiment;latin hypercube;space filling design;computer model calibration|响应面法,克里金法||撞一次车要跑一整天的模拟，只跑得起一百次。这一百次撒在哪里，别处又怎么猜？
+均匀设计|Uniform design|1980|方开泰、王元|法|uniform design|正交表||导弹设计要考虑五个因素、每个十八档，试验不能超过五十次。两位中国数学家用数论里的点，把试验匀匀地撒开。
+假重复|Pseudoreplication|1984|赫尔伯特|谬|pseudoreplicat*|随机化,随机区组||一个鱼缸里量二十条鱼，不是二十次重复，是一次。他翻了生态学论文，每四篇就有一篇犯这个错。
+在线对照实验|A/B testing|2000|谷歌、科哈维|法|a b testing;a b test;online controlled experiment;online experiment|随机化||一半人看见蓝一点的链接，另一半看见更蓝一点的。网站上每天有成千上万场，你多半正在其中几场里。

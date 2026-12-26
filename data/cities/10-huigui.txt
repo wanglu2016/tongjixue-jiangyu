@@ -1,0 +1,26 @@
+向平均回归|Regression to the mean|1886|高尔顿|谬|regression toward the mean;regression to the mean;regression towards the mean|高尔顿板||高个子父母的孩子也高，但没那么高。高尔顿以为是遗传在往回拉，其实只要两样东西不是完全绑死，就一定会这样。
+相关|Correlation|1888|高尔顿|念|correlation coefficient;coefficient of correlation;pearson correlation|向平均回归,多元正态分布||高尔顿躲雨时想到的：身高和前臂，两样单位不同的东西，牵连多紧也能给一个数。
+虚假相关|Spurious correlation|1897|皮尔逊|谬|spurious correlation|相关||皮尔逊把骨头随便配对，再都除以同一个数，不相干的也相关了。冰淇淋和溺水的老话，也属于这一路。
+多元回归|Multiple regression|1897|尤尔|法|multiple regression;multiple linear regression;linear regression;regression analysis|最小二乘法,相关||英国的穷人为什么多起来？尤尔把院外救济、老人比例、人口增减一起放进式子。社会科学从此有了主力兵器。
+决定系数|Coefficient of determination|1921|赖特|念|coefficient of determination;r squared|多元回归,相关||你的模型解释了多少？从零到一，给个分数。高了不一定对，低了不一定没用。
+概率单位模型|Probit model|1934|布利斯|型|probit|正态曲线||多大的药量能毒死一半的虫？每只虫有自己扛得住的线，那条线照正态分布。
+多重共线性|Multicollinearity|1934|弗里希|谬|multicollinearity;collinearity;collinear|多元回归||两个变量总是一起动，功劳就分不清是谁的。系数会忽正忽负，标准误大得吓人。
+生态谬误|Ecological fallacy|1950|鲁滨逊|谬|ecological fallacy;ecological correlation;ecological inference|相关,可变面元问题||移民多的州，识字率高；可移民自己识字的反而少，他们只是爱往识字的州搬。整体的相关，不能套到个人头上。
+混合效应模型|Mixed-effects model|1950|亨德森、莱尔德、韦尔|型|mixed model;mixed effect;random effect;mixed effects model;linear mixed|方差分析||同一个学校的孩子像，同一头牛的几次产奶像。给每个学校、每头牛一个自己的偏差，再说这些偏差从同一口钟里来。
+逻辑斯谛回归|Logistic regression|1958|伯克森、考克斯|法|logistic regression;logistic model;logit model|概率单位模型||答案只有是和否，直线会冲到零以下、一以上，就把它掰成一条 S。医学论文里用得最多的模型之一。
+逐步回归|Stepwise regression|1960|埃弗罗伊姆森|谬|stepwise regression;stepwise selection;stepwise procedure;forward selection;backward elimination|多元回归||让机器替你挑变量，进一个出一个，直到全都显著。省事，挑出来的 p 值却全是虚的。
+博克斯–考克斯变换|Box–Cox transformation|1964|博克斯、考克斯|法|box cox|对数正态分布,最大似然法||该取对数还是开方？让数据自己挑。两人合写，据说一半是因为名字押韵。
+对数线性模型|Log-linear model|1970|古德曼、毕晓普|型|loglinear model;log linear model;log linear;loglinear|卡方检验,泊松分布||性别、阶级、投票，三张四张表叠在一起，谁和谁有牵连，一层层拆。
+广义线性模型|Generalized linear model|1972|内尔德、韦德伯恩|型|generalized linear model;generalised linear model|指数族,概率单位模型,逻辑斯谛回归,对数线性模型||回归、逻辑斯谛、泊松、方差分析，原来是一家人，一个算法全管。
+泊松回归|Poisson regression|1972|内尔德、韦德伯恩|法|poisson regression;poisson model;overdispersion;count data|广义线性模型,泊松分布||次数怎么回归？每万人多少起，跟着什么翻倍。
+加权最小二乘与稳健标准误|Sandwich variance|1967|胡贝尔、怀特|法|heteroskedasticity consistent;sandwich estimator;robust standard error;robust variance estimat*;heteroscedasticity|最小二乘法||误差散得不匀，系数还能信，标准误不能信。两片面包夹一层肉，把它修好。
+回归诊断|Regression diagnostics|1977|库克|法|regression diagnostic;cook distance;influential observation;influential point|多元回归||拿掉这一个点，结论会不会翻？一个点说了算的回归，不该拿出来见人。
+分位数回归|Quantile regression|1978|科恩克、巴西特|法|quantile regression;regression quantile|中位数与百分位,最小二乘法||教育让平均工资涨多少，是一个问题；让最穷的一成涨多少，是另一个。
+比例优势模型|Proportional odds model|1980|麦卡拉|型|proportional odds;ordinal regression;ordinal logistic;cumulative logit;ordered probit;ordered logit|逻辑斯谛回归||不好、一般、好、很好。有先后，没有间距，不能当 1234 来算。
+多层模型|Multilevel model|1986|戈德斯坦、布赖克|型|multilevel model;hierarchical linear model;multilevel analysis;multilevel modelling;multilevel modeling|混合效应模型||学生在班里，班在校里，校在县里。一层有一层的差别。
+广义估计方程|Generalized estimating equations|1986|梁赓义、泽格|法|generalized estimating equation;generalised estimating equation|拟似然,加权最小二乘与稳健标准误||一个人来复诊五次，五次之间有牵连。牵连猜错了也不要紧，结论照样对。
+广义可加模型|Generalized additive model|1986|哈斯蒂、蒂布希拉尼|型|generalized additive model;generalised additive model;generalized additive mixed|广义线性模型,样条平滑||不再假定是直线，每个变量给一条自己弯的曲线，再加起来。
+函数型数据分析|Functional data analysis|1991|拉姆齐|型|functional data;functional linear model;functional regression;functional principal component|主成分分析,样条平滑||一个孩子的长高，不是十个数，是一条曲线。把整条曲线当成一个样本。
+变系数模型|Varying-coefficient model|1993|哈斯蒂、蒂布希拉尼|型|varying coefficient|广义可加模型||药的效果随年龄变，那就让系数自己随年龄走。
+纵向数据分析|Longitudinal data analysis|1982|莱尔德、韦尔|型|longitudinal data;repeated measure;panel count data;growth curve|混合效应模型||同一批人，一年一年量下去。看的不是人和人差多少，是每个人怎样变。
+测量误差模型|Measurement error model|1987|富勒、卡罗尔|型|measurement error;errors in variables|多元回归||量得不准，斜率就被压平。先弄清尺子有多不准，再把它扳回来。

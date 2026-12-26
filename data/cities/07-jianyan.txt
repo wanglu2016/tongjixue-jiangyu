@@ -1,0 +1,28 @@
+阿巴思诺特的男婴|Arbuthnot's test|1710|阿巴思诺特|法|sign test;arbuthnot|死亡公报的观察||伦敦连着八十二年，男孩都生得比女孩多。全凭碰巧的话，机会是二的八十二次方分之一。他说，那就是上帝安排的。
+卡方检验|Chi-squared test|1900|皮尔逊|法|chi square test;chi squared test;chi square statistic;chi square;chi squared;χ2 test;goodness of fit|卡方分布||数据和理论差成这样，能算碰巧吗？蒙特卡洛赌场的轮盘记录，被他拿来一算，说不是碰巧。
+t 检验|Student's t-test|1908|戈塞特|法|t test;student t;two sample t|正态曲线||戈塞特在吉尼斯啤酒厂管大麦，样本总是只有几个。公司不许员工发论文，他署名“学生”。
+p 值|p-value|1925|皮尔逊、费希尔|念|p value|卡方检验||假定什么都没发生，碰巧看到这么怪、甚至更怪的数据，机会有多大？它不是“结论为假的机会”。大半的人都弄反。
+显著与 0.05|Significance level|1925|费希尔|念|significance level;statistically significant;statistical significance;significantly different|p 值||费希尔随口说，二十分之一是个方便的界线。后来全世界的论文都来挤这道门。
+贝伦斯–费希尔问题|Behrens–Fisher problem|1929|贝伦斯、费希尔、韦尔奇|法|behrens fisher;welch test;welch t|t 检验||两组人的平均数一样吗？偏偏两组散得不一样。看着最简单的题，没有公认的精确答案。
+拟合检验|Kolmogorov–Smirnov test|1933|柯尔莫哥洛夫、斯米尔诺夫|法|kolmogorov smirnov;anderson darling;cramer von mises|格里文科–坎泰利定理||样本的阶梯线，和理论的曲线，最远处差多少？
+内曼–皮尔逊引理|Neyman–Pearson lemma|1933|内曼、小皮尔逊|理|neyman pearson;most powerful test|卡方检验|p 值|冤枉好人和放走坏人，两种错不能都压到最小。先定好冤枉人的上限，再想办法少放走坏人。检验成了一门生意经。
+检验功效|Statistical power|1933|内曼、小皮尔逊、科恩|念|statistical power;power analysis;sample size calculation;sample size determination|内曼–皮尔逊引理||真有这回事，你的实验看得见吗？科恩翻了一本心理学杂志，看得见的机会平均还不到一半。
+费希尔精确检验|Fisher's exact test|1934|费希尔|法|fisher exact|卡方检验||人太少，近似靠不住，就把所有可能的表一张张数过来。
+零假设|Null hypothesis|1935|费希尔|念|null hypothesis|女士品茶||先假定没这回事，再看数据肯不肯答应。它永远不会被证明，只会一次次没被推翻。
+似然比检验|Likelihood ratio test|1938|威尔克斯|法|likelihood ratio|最大似然法,内曼–皮尔逊引理||放宽条件以后，数据能多解释多少？乘上二，恰好服从卡方。
+沃尔德检验|Wald test|1943|瓦尔德|法|wald test;wald statistic|似然比检验||估出来的数离零有几个标准误那么远。
+序贯检验|Sequential analysis|1943|瓦尔德|法|sequential probability ratio;sequential analysis;sequential test;sequential testing|内曼–皮尔逊引理||验炮弹很贵，何必先定好打多少发？打一发看一发，够了就停。省下一半炮弹，战时列为机密。
+得分检验|Score test|1948|拉奥|法|score test;lagrange multiplier test;rao score|费希尔信息,沃尔德检验||站在零假设那一点，看脚下的坡陡不陡。不用真的爬过去。
+多重比较|Multiple comparisons|1949|图基、谢费|法|multiple comparison;tukey test;tukey hsd;honestly significant;scheffe;post hoc test|方差分析||七个品种两两相比是二十一次，总有一对会碰巧“显著”。图基给出一次管住全部的尺子。
+林德利悖论|Lindley's paradox|1957|杰弗里斯、林德利|谬|lindley paradox|p 值,贝叶斯因子|p 值|同一份数据，p 值说“推翻它”，贝叶斯说“更该信它”。样本越大，两边差得越远。
+抽屉问题|Publication bias|1959|斯特林、罗森塔尔|谬|publication bias;file drawer|显著与 0.05|显著与 0.05|斯特林翻了四种心理学杂志，97% 的检验都是显著的。没成的那些在哪里？在抽屉里。
+邦费罗尼校正|Bonferroni correction|1961|邦费罗尼、邓恩|法|bonferroni|多重比较||做一百次检验，门槛就除以一百。粗暴，管用，常常过严。
+效应量|Effect size|1962|科恩|念|effect size;cohen d|检验功效|显著与 0.05|别只问有没有，要问有多大。样本够大，一毫米的差别也能“极其显著”。
+正态性检验|Normality test|1965|夏皮罗、威尔克|法|shapiro wilk;normality test;test for normality;tests for normality;test of normality|概率纸,拟合检验||数据是不是钟形的？人少的时候它看不出来，人多的时候它什么都嫌。
+生物等效性|Equivalence testing|1987|舒尔曼|法|equivalence test;bioequivalence;tost|置信区间,非劣效试验||仿制药要证明的不是“有差别”，是“差得不多”。没找到差别，不等于证明了一样。
+错误发现率|False discovery rate|1995|本雅明尼、霍赫贝格|法|false discovery rate;benjamini hochberg;false discover*|多重比较|邦费罗尼校正|不求一个都不错，只求挑出来的一百个里，错的不超过五个。投稿被拒了几回，碰上基因组时代，成了引用最多的统计论文之一。
+高阶批判|Higher criticism|2004|图基、多诺霍、金加顺|法|higher criticism|错误发现率||一万个检验里混着几十个很弱的信号，挑不出是哪几个，但能知道有。
+研究结果多半为假|Why most published findings are false|2005|约安尼迪斯|谬|replication crisis;reproducibility crisis;irreproducib*;replicability;replication crises|抽屉问题,检验功效||样本小，效应小，试的人多，又只有显著的能发表。他一算，发表出来的多半是错的。十年后大规模重做，果然塌了一片。
+p 值操纵|p-hacking|2011|西蒙斯等|谬|p hacking;questionable research practice;researcher degrees of freedom;garden of forking paths|研究结果多半为假,多重比较||多量几个指标，再加二十个人，去掉两个怪的。他们照这套合规的做法，“证明”了听一首歌能让人年轻一岁半。
+美国统计学会的声明|ASA statement on p-values|2016|瓦瑟斯坦、拉扎尔|念|asa statement;retire statistical significance;abandon statistical significance|p 值操纵|显著与 0.05|学会一百七十多年来头一回，专门出来说一个工具不该怎么用。三年后，八百多位科学家签名，要“显著”这个词退休。
+随时有效的推断|Anytime-valid inference|2019|沃夫克、格林瓦尔德、拉姆达斯|法|anytime valid;e process;test martingale;safe testing;confidence sequence;e values|序贯检验,鞅|p 值|边看数据边决定停不停，p 值就作废了。换成一场赌局来记账：赢到二十倍，随时可以收手。
