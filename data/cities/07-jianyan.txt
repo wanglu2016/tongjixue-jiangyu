@@ -25,4 +25,4 @@ p 值|p-value|1925|皮尔逊、费希尔|念|p value|卡方检验||假定什么�
 研究结果多半为假|Why most published findings are false|2005|约安尼迪斯|谬|replication crisis;reproducibility crisis;irreproducib*;replicability;replication crises|抽屉问题,检验功效||样本小，效应小，试的人多，又只有显著的能发表。他一算，发表出来的多半是错的。十年后大规模重做，果然塌了一片。
 p 值操纵|p-hacking|2011|西蒙斯等|谬|p hacking;questionable research practice;researcher degrees of freedom;garden of forking paths|研究结果多半为假,多重比较||多量几个指标，再加二十个人，去掉两个怪的。他们照这套合规的做法，“证明”了听一首歌能让人年轻一岁半。
 美国统计学会的声明|ASA statement on p-values|2016|瓦瑟斯坦、拉扎尔|念|asa statement;retire statistical significance;abandon statistical significance|p 值操纵|显著与 0.05|学会一百七十多年来头一回，专门出来说一个工具不该怎么用。三年后，八百多位科学家签名，要“显著”这个词退休。
-随时有效的推断|Anytime-valid inference|2019|沃夫克、格林瓦尔德、拉姆达斯|法|anytime valid;e process;test martingale;safe testing;confidence sequence;e values|序贯检验,鞅|p 值|边看数据边决定停不停，p 值就作废了。换成一场赌局来记账：赢到二十倍，随时可以收手。
+随时有效的推断|Anytime-valid inference|2019|沃夫克、格林瓦尔德、拉姆达斯|法|anytime valid;test martingale;safe testing;confidence sequence|序贯检验,鞅|p 值|边看数据边决定停不停，p 值就作废了。换成一场赌局来记账：赢到二十倍，随时可以收手。

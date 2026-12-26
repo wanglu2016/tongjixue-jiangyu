@@ -21,7 +21,7 @@
 鞅|Martingale|1939|维尔、杜布|型|martingale|柯尔莫哥洛夫公理||公平赌局的数学：明天的期望，就是今天的手头。任你换什么下注法，也赢不了公平。
 贝里–埃森定理|Berry–Esseen theorem|1941|贝里、埃森|理|berry esseen|林德伯格条件||正态近似差多少？误差按样本量的平方根往下掉，样本翻四倍，误差才减一半。
 经验过程|Empirical process|1952|杜布、东斯克|理|empirical process|格里文科–坎泰利定理,布朗运动||把样本的阶梯线减去真的那条，放大了看，剩下的是一座两头拴住的布朗桥。
-混合条件|Mixing conditions|1956|罗森布拉特|念|strong mixing;alpha mixing;mixing condition;beta mixing|中心极限定理||数据前后有牵连，定理还能用吗？只要隔得越远越不相干，就还能用。
+混合条件|Mixing conditions|1956|罗森布拉特|念|strong mixing;alpha mixing;beta mixing;phi mixing|中心极限定理||数据前后有牵连，定理还能用吗？只要隔得越远越不相干，就还能用。
 集中不等式|Concentration inequality|1963|霍夫丁|理|hoeffding inequality;concentration inequality;bernstein inequality|切比雪夫不等式||不必等样本趋于无穷。就这一百个数，平均数跑偏超过一点的机会最多多大，当场给上限。机器学习的地基。
 斯坦因方法|Stein's method|1972|斯坦因|理|stein method|贝里–埃森定理||要证一堆东西近似正态，不去算它的分布，只验一个小等式差多少。
 蒙提霍尔问题|Monty Hall problem|1975|塞尔文|谬|monty hall|期望||三扇门后有一辆车，主持人开掉一扇空门，你换不换？换。1990 年专栏作家莎凡特这样说，收到上万封信，许多是博士写来骂她的。

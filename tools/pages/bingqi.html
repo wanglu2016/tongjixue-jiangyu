@@ -1,0 +1,14 @@
+<!-- 兵器 · 统计学疆域图|一百来样统计工具，五十多年里在一亿四千万篇摘要中怎样起落，哪一行爱用哪一样。 -->
+<div class="mm"><div class="wrap">
+<section class="lead"><h2>十八般兵器</h2><p>统计学自己的地盘不大，家伙却借遍了天下。把所有学科的摘要逐篇读过去，看提到哪一样：一样一道山脊，从 1970 年走到 2026 年。老的在上，新的在下。</p></section>
+<div class="sheet"><div class="ctl"><label>学科 <select id="fs"></select></label><span id="ord"></span><span id="sca"></span></div><canvas id="rg" role="img" aria-label="各样统计工具历年被提到的比率"></canvas></div>
+<div class="sheet det" id="det"></div></div></div>
+<section class="sec"><div class="wrap"><h3>各行的看家兵器</h3><p>左边是这一行近十年提得最多的，右边是这一行格外偏爱的：跟全体相比，多用了多少倍。</p><div class="tb" id="tb"></div></div></section>
+<section class="sec"><div class="wrap"><h3>说话的口气</h3><p>不光兵器，口气也能数。每一小格是一个说法，每万篇摘要里有多少篇用到。</p><div class="mini" id="mini"></div>
+<div class="txt" id="msay"></div></div></section>
+<section class="sec"><div class="wrap"><h3>怎么数的</h3><div class="txt small" style="font-size:14px;margin-top:6px"><p>每样兵器配了一组英文词，例如“t 检验”是 t-test、Student’s t；标题或摘要里出现一次就算一篇。词表在<a href="data/bingqi.csv">这张表</a>里。分母是当年所有带摘要的成果，再除以一万。</p><p>提到不等于用了，用了不提的更多。摘要越写越长，所以几乎样样都在涨，要看谁涨得比谁快。非英文的摘要多半数不进来。2026 年只到秋天。</p></div></div></section>
+<style>#rg{touch-action:pan-y;cursor:pointer}.det{border-top:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px 34px;padding:16px 20px;font-size:14px}.det h3{font-size:24px}.det .k{color:var(--ink2);margin:4px 0 0}.bars{display:grid;grid-template-columns:6.5em 1fr 4.4em;gap:3px 10px;align-items:center;font-size:13px}.bars i{display:block;height:11px;background:var(--blue)}.bars b{font:400 14px var(--num)}
+.tb{border:1.5px solid var(--ink)}.tb>div{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,1.25fr);gap:14px;padding:8px 16px;border-top:1px solid var(--rule);font-size:14px;line-height:1.7}.tb>div:first-child{border:0;color:var(--ink3);font-size:13px}.tb b{font-weight:700}.tb em{font:400 13px var(--num);color:var(--red);margin-left:3px}.tb a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}.tb a:hover{color:var(--red)}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));border:1.5px solid var(--ink);border-right:0;border-bottom:0}.mini div{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink)}.mini canvas{display:block;width:100%;height:130px}
+@media(max-width:760px){.det{grid-template-columns:1fr;padding:14px}.tb>div{grid-template-columns:1fr;gap:0;padding:10px 14px}.tb>div:first-child{display:none}.mini{grid-template-columns:1fr 1fr}.mini canvas{height:112px}}</style>
+<script src="assets/d-bingqi.js"></script><script src="assets/bingqi.js"></script>

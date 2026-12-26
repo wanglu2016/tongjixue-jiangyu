@@ -1,7 +1,8 @@
 """断崖与数目两页的数据。raw/agg1.npz（第一遍普查的合计）→ assets/d-duanya.js、assets/d-shumu.js、data/*.csv"""
 import numpy as np,json,sys,os,base64,zlib,csv
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));a=dict(np.load(sys.argv[1]+'/agg1.npz'))
-F='农学,艺术与人文,生化与分子,商学,化学工程,化学,计算机,决策科学,地球科学,经济与金融,能源,工程,环境科学,免疫与微生物,材料,数学与统计,医学,神经科学,护理,药理,物理,心理学,社会科学,兽医,牙科,健康职业,未分'.split(',')
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from lingyu import F
+a=dict(np.load(sys.argv[1]+'/agg1.npz'))
 z64=lambda x,t:base64.b64encode(zlib.compress(x.astype(t).tobytes(),9)).decode()
 ci,cv=a['ci'],a['cv'];e,l,h=cv.T.astype(float);w=np.log(np.maximum(h,1e-9))-np.log(np.maximum(l,1e-9))
 ok=(l>0)&(e>0)&(h>l)&(np.abs(np.log(np.maximum(e,1e-9))-(np.log(np.maximum(h,1e-9))+np.log(np.maximum(l,1e-9)))/2)<np.maximum(.12*w,.02))
